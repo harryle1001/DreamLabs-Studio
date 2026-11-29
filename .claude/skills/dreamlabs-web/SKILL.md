@@ -8,7 +8,7 @@ description: Dream Labs brand + website rules. Use for ANY work on the Dream Lab
 Skill này nằm trong vault Obsidian (`D:\CLAUDE CODE\notes\skills\dreamlabs-web\SKILL.md`), nối vào `~/.claude/skills/dreamlabs-web` bằng junction. Sửa trong Obsidian là Claude dùng bản mới ngay; vault đồng bộ git nên máy khác cũng có.
 
 ## Repo
-- Mã nguồn: `D:\CLAUDE CODE\DreamLabs-Studio` (GitHub harryle1001/DreamLabs-Studio, riêng tư). GitHub Pages phục vụ thẳng nhánh `main` của repo này (không có Actions; README nhắc `deploy.yml`/`dreamlabs-web` là cũ) → đẩy `main` là ~1 phút sau lên https://dreamlabs.vn. Nên phải `node build.js` và commit cả file build ra (`index.html`, `css/app.min.css`, `js/app.min.js`, trang con) trước khi đẩy.
+- Mã nguồn: `D:\CLAUDE CODE\DreamLabs-Studio` (GitHub harryle1001/DreamLabs-Studio, CÔNG KHAI — ai cũng xem được mã, không để email/SĐT riêng, khóa API hay ghi chú nội bộ trong repo). GitHub Pages phục vụ thẳng nhánh `main` của repo này (không có Actions; README nhắc `deploy.yml`/`dreamlabs-web` là cũ) → đẩy `main` là ~1 phút sau lên https://dreamlabs.vn. Nên phải `node build.js` và commit cả file build ra (`index.html`, `css/app.min.css`, `js/app.min.js`, trang con) trước khi đẩy.
 - Bản sao skill này + ui-ux-pro-max, design-system, frontend-design nằm trong repo `.claude/skills/` cho phiên cloud (claude.ai/code); sửa skill ở đây thì chép lại sang đó.
 - Trang tĩnh HTML/CSS/JS. Đọc `README.md` (bảng "Muốn sửa → File") trước khi sửa.
 - Sửa ở `src/` (partials, pages, blog, lab), `css/`, `js/` — KHÔNG sửa `index.html`, `css/app.min.css`, `js/app.min.js` (do build tạo).
