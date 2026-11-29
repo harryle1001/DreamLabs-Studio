@@ -6,14 +6,15 @@ Trang tĩnh thuần HTML/CSS/JS, không cần máy chủ hay bước cài đặt
 
 ## Đưa lên mạng
 
-Repo này (riêng tư) chứa mã nguồn. Mỗi lần đẩy code lên `main`, GitHub Actions (`.github/workflows/deploy.yml`) tự đóng gói bản nén bằng `npm run dist` rồi đẩy sang repo công khai `dreamlabs-web`, nơi GitHub Pages phục vụ https://dreamlabs.vn sau khoảng 1–2 phút.
+Repo này (công khai) vừa là mã nguồn vừa là trang chạy thật: GitHub Pages phục vụ thẳng nhánh `main` (thư mục gốc, tên miền trong file `CNAME`) tại https://dreamlabs.vn. Không có GitHub Actions; đẩy lên `main` là khoảng 1 phút sau trang mới lên mạng.
 
-Cần cài một lần:
-1. Repo công khai `dreamlabs-web` (trống). Đổi tên khác thì khai báo biến `SITE_REPO` trong Settings → Secrets and variables → Actions → Variables.
-2. Secret `DEPLOY_TOKEN` trong repo này: fine-grained token chỉ cho repo `dreamlabs-web`, quyền Contents: Read and write.
-3. Trong `dreamlabs-web`: Settings → Pages → Deploy from a branch → `main` / `/ (root)`, Custom domain `dreamlabs.vn`.
+Vì Pages đọc thẳng file trong repo, trước khi đẩy phải:
+1. `npm ci` (một lần) rồi `node build.js` để dựng lại `index.html`, `css/app.min.css`, `js/app.min.js`, trang dịch vụ, bài viết, `sitemap.xml`.
+2. Commit cả file nguồn lẫn file vừa dựng.
 
-Đóng gói thử trên máy: `npm install` rồi `npm run dist`, kết quả nằm ở thư mục `dist/`.
+Repo công khai: không để email/số điện thoại riêng, khóa API hay ghi chú nội bộ trong repo.
+
+`npm run dist` (đóng gói bản nén vào thư mục `dist/`) vẫn chạy được nếu cần, nhưng không dùng để đưa trang lên mạng.
 
 ## Sửa nội dung
 
