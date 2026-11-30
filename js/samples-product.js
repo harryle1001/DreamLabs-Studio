@@ -179,14 +179,14 @@
  },
  {
   id: 'product-real-headphone-white',
-  title: 'Vân Bạch — Ảnh chụp thật',
+  title: 'Vân Bạch — Tai nghe chụp tai',
   industry: 'Thiết bị âm thanh',
-  desc: 'Tai nghe chụp tai không dây màu trắng nhám, đệm tai mềm, gọng gập được. Bốn góc chụp: chính diện, nghiêng, mặt bên và khi gập gọn. Ảnh chụp sản phẩm thật từ thư viện Pexels; tách nền, dựng độ sâu và trình xem do Dream Labs làm: di chuột hoặc kéo để nghiêng sản phẩm, đổi góc chụp, soi chi tiết bằng kính phóng.',
-  tags: ['Ảnh chụp thật', 'Hiệu ứng 2.5D', 'Nhiều góc chụp'],
+  desc: 'Tai nghe chụp tai không dây màu trắng nhám, đệm tai da mềm có nếp gấp, gọng đệm êm, thanh trượt chỉnh cỡ, nút bấm và cổng sạc ở mép chụp. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với softbox, nền liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Bốn ảnh chụp thật từ thư viện Pexels ở hàng ảnh phụ.',
+  tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
   pkg: 'Thiết kế sản phẩm — Chuyên nghiệp',
   cover: 'img/real/headphone-white/01-p.webp',
   kind: 'product',
-  spin: {dir: 'img/real/headphone-white/', depth: true, frames: 4, loop: false, tone: 'light', bg: '#d5d9e0', shots: [{name: 'Chính diện', ground: [86.1, 70.0]}, {name: 'Nghiêng', ground: [75.9, 72.0]}, {name: 'Mặt bên', ground: [70.4, 72.0]}, {name: 'Gập gọn', ground: [86.0, 32.2]}]},
+  spin: {dir: 'img/real/headphone-white-360/', frames: 72, turntable: true, small: 'm/', tone: 'light'},
   variants: [
    {name: 'Chính diện', swatch: '#d5d9e0', img: 'img/real/headphone-white/01-p.webp'},
    {name: 'Nghiêng', swatch: '#d5d9e0', img: 'img/real/headphone-white/02-p.webp'},
