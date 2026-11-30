@@ -20,3 +20,17 @@ Dựng lại: `node tools/realcut/overlays.mjs` rồi `node tools/realcut/cut.mj
 | video-merandis | [7102288](https://www.pexels.com/video/7102288/) · [20243314](https://www.pexels.com/video/20243314/) · [19826636](https://www.pexels.com/video/19826636/) · [10163756](https://www.pexels.com/video/10163756/) | 3840×2160 (7102288, 19826636: 1920×1080) | cộng tác viên Pexels |
 
 Các phim mẫu khác (orvele, valmere, calvente, navelia, lamky, belmora, nere, halden, vandinh, serac): nguồn ở `tools/reel3/CREDITS.md`.
+
+## Nhạc nền (thêm 2026-11-30)
+
+Nhạc từ thư viện nhạc miễn phí bản quyền của HeyGen (Astral Generated Music), dùng qua tài khoản HyperFrames. Đã cắt theo độ dài clip, fade 0,262 s vào / 1,11 s ra, chuẩn hóa -16 LUFS.
+
+| Video | Bản nhạc |
+|---|---|
+| sm-motion-ophelise | Astral Generated Music: df9d4a8f (elegant minimal piano) |
+| sm-motion-clemora | Astral Generated Music: 88ceb18d (minimal chic fashion ambient) |
+| sm-motion-hienmoc | Astral Generated Music: 5842dac9 (calm light ambient) |
+| sm-motion-lyseve | Astral Generated Music: 351644da (botanical cosmetics ambient) |
+| sm-video-suongmoc | Astral Generated Music: b1220701 (acoustic lo-fi café) |
+| sm-video-hienlam | Astral Generated Music: 4decfd93 (relaxing tropical chill) |
+| sm-video-merandis | Astral Generated Music: 7fac4336 (elegant lounge jazz) |
