@@ -226,14 +226,14 @@
  },
  {
   id: 'product-real-vase-white',
-  title: 'Bạch Sứ — Ảnh chụp thật',
+  title: 'Bạch Sứ — Bộ ba bình gốm',
   industry: 'Gốm & trang trí',
-  desc: 'Bộ ba bình gốm men trắng mờ: bình vai tròn, bình cổ cao và bình bầu thấp. Hai góc chụp. Ảnh chụp sản phẩm thật từ thư viện Pexels; tách nền, dựng độ sâu và trình xem do Dream Labs làm: di chuột hoặc kéo để nghiêng sản phẩm, đổi góc chụp, soi chi tiết bằng kính phóng.',
-  tags: ['Ảnh chụp thật', 'Hiệu ứng 2.5D', 'Nhiều góc chụp'],
+  desc: 'Bộ ba bình gốm men trắng mờ: bình vai tròn, bình cổ cao và bình bầu thấp, vân tay tiện và chấm men li ti như gốm thủ công. Bản xoay 360° gồm 36 khung dựng 3D và render trong studio ảo (Blender) với softbox, nền liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Hai ảnh chụp thật từ thư viện Pexels ở hàng ảnh phụ.',
+  tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
   pkg: 'Thiết kế sản phẩm — Chuyên nghiệp',
   cover: 'img/real/vase-white/01-p.webp',
   kind: 'product',
-  spin: {dir: 'img/real/vase-white/', depth: true, frames: 2, loop: false, tone: 'light', bg: '#cfd2d6', shots: [{name: 'Bộ ba', ground: [78.9, 72.0]}, {name: 'Cận', ground: [83.3, 72.1]}]},
+  spin: {dir: 'img/real/vase-white-360/', frames: 36, turntable: true, small: 'm/', tone: 'light'},
   variants: [
    {name: 'Bộ ba', swatch: '#cfd2d6', img: 'img/real/vase-white/01-p.webp'},
    {name: 'Cận', swatch: '#cfd2d6', img: 'img/real/vase-white/02-p.webp'}
