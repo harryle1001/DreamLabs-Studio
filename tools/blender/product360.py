@@ -366,7 +366,7 @@ def vessel(name, prof_out, wall, mats, loc, seg=192, lip=0.0, inner_mat=None, de
     return ob
 
 
-def facet_mug(V, r0, h0, h1, n=10, tilt=0.27, depth=0.06):
+def facet_mug(V, r0, h0, h1, n=9, tilt=0.16, depth=0.02):
     """cắt giác mặt ngoài tách: giao các mặt phẳng nghiêng xen kẽ → mảng tam giác/thoi như ảnh gốc."""
     planes = []
     rows = 3
@@ -385,8 +385,6 @@ def facet_mug(V, r0, h0, h1, n=10, tilt=0.27, depth=0.06):
         d = np.array([V[i, 0] / r[i], V[i, 1] / r[i], 0.0])
         best = r[i]
         for nn, pt, lo, hi in planes:
-            if not (lo <= V[i, 2] <= hi):
-                continue
             den = nn @ d
             if den <= 1e-4:
                 continue
@@ -466,7 +464,7 @@ elif item == 'vase-blue':
            0.32, BLUE, (-3.8, 1.6, 0))
     mug((4.6, -1.6, 0), MUGC, PINK, rot=math.radians(-20))
     ground, look = (0.155, 0.19, 0.235), -0.15
-    tgt_z, frame_w, S = 11.0, 34.0, 2.2
+    tgt_z, frame_w, S = 12.0, 37.0, 2.2
 
 # ------------------------------------------------------------------ studio (như watch360, phóng theo S)
 GROUND = principled('backdrop', ground, rough=0.9, spec=0.2, bump=(3, 0.04))
