@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Lavrène — Xưởng túi da thủ công (Concept)</title>
+<title>Concept Túi da 01 — xưởng túi da thủ công</title>
 <meta name="description" content="Website concept do Dream Labs thiết kế cho một xưởng túi da thủ công: mục lục tám mẫu túi, sáu màu da, hẹn riêng tại xưởng.">
 <style>
 @font-face{font-family:"Playfair Display";font-weight:400 900;font-style:normal;font-display:swap;src:url(fonts/playfair-display-vietnamese-wght-normal.woff2) format("woff2");unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
@@ -62,7 +62,8 @@ h2{font-family:var(--fd);font-size:clamp(33px,5.4vw,68px);line-height:1.14;lette
 /* đầu trang */
 .hd{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--ink)}
 .hd .w{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:68px;gap:16px}
-.lg{font-family:var(--fd);font-size:26px;letter-spacing:.26em;padding-left:.26em;text-transform:uppercase;min-height:42px;display:flex;align-items:center}
+.lg{font-family:var(--fd);font-size:26px;letter-spacing:.26em;padding-left:.26em;text-transform:uppercase;min-height:42px;display:flex;flex-direction:column;justify-content:center;align-items:center;white-space:nowrap}
+.lo-s{display:block;font:400 10px/1.62 var(--fb);letter-spacing:.16em;text-transform:uppercase;opacity:.618;padding:0;white-space:nowrap}
 .hd nav{display:flex;gap:26px;justify-self:end}
 .hd nav a,.mb{font-size:13px;min-height:42px;display:inline-flex;align-items:center;position:relative}
 .hd nav a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform 424ms var(--ease)}
@@ -236,7 +237,7 @@ footer{border-top:1px solid var(--ink);padding:42px 0 110px;overflow:hidden}
 <div class="cur" aria-hidden="true"><i></i></div>
 <header class="hd"><div class="w">
  <p class="cap">Tập 07 · Thu Đông</p>
- <a class="lg" href="#top" aria-label="Lavrène — về đầu trang">Lavrène</a>
+ <a class="lg" href="#top" aria-label="Concept · Túi da thủ công — về đầu trang">CONCEPT<small class="lo-s">Túi da thủ công</small></a>
  <nav aria-label="Chính"><a href="#muc-luc">Mục lục túi</a><a href="#xuong">Xưởng</a><a href="#hen">Hẹn riêng</a></nav>
  <button class="mb" data-nav aria-expanded="false" aria-controls="mn">Mục lục</button>
 </div></header>
@@ -246,7 +247,7 @@ footer{border-top:1px solid var(--ink);padding:42px 0 110px;overflow:hidden}
 <section class="cv" id="top"><div class="w cvg">
  <div class="cvl"><p class="cap">Xưởng túi da thủ công · Sài Gòn</p>
   <h1><span class="ln"><span>Một chiếc túi,</span></span><span class="ln"><span><em>mười tám giờ,</em></span></span><span class="ln"><span>một đôi tay.</span></span></h1>
-  <div class="cvb"><p>Lavrène làm túi theo cách chậm nhất còn lại: mỗi chiếc do một người thợ khâu từ mũi đầu đến mũi cuối, rồi ký tên ở mặt trong.</p><div><a class="bt" href="#muc-luc">Mở mục lục túi <i>→</i></a></div></div></div>
+  <div class="cvb"><p>Xưởng làm túi theo cách chậm nhất còn lại: mỗi chiếc do một người thợ khâu từ mũi đầu đến mũi cuối, rồi ký tên ở mặt trong.</p><div><a class="bt" href="#muc-luc">Mở mục lục túi <i>→</i></a></div></div></div>
  <figure class="cvr"><div class="cvk"><span class="kb" data-px=".05"><img src="../img/photo/tui-xach-6650009.webp" width="1066" height="1600" alt="Đôi tay đặt một chiếc túi da màu nâu bò lên giá gỗ, phía sau là những chiếc cặp da" decoding="async" fetchpriority="high"></span><span class="cvs" aria-hidden="true"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i></span></div>
   <figcaption><span class="cap">Hình 2 · Tại xưởng</span><b>Lần kiểm cuối, <em>trước khi rời giá.</em></b><span class="pe-n">Mỗi chiếc được kiểm lần cuối bằng tay: khóa, đường khâu, cạnh da. Rồi mới vào hộp.</span></figcaption>
   <div class="cvc" data-px="-.07"><div class="cvi"><div class="cvp" id="cvp"></div><span>Hình bìa · Túi Hiên, da bê màu Hổ phách</span><b class="num" aria-hidden="true">07</b></div></div></figure>
@@ -279,7 +280,7 @@ footer{border-top:1px solid var(--ink);padding:42px 0 110px;overflow:hidden}
 
 <!--PH-LB-->
 <section class="pg" id="lookbook" aria-label="Phụ bản ảnh"><div class="pgs"><div class="pgi"><p class="cap" data-r>02b · Phụ bản ảnh</p><h2 data-r="lines"><span class="ln"><span>Da, dưới</span></span><span class="ln" style="--j:1"><span><em>ánh sáng ban ngày.</em></span></span></h2><p data-r>Năm trang ảnh về chất liệu và dáng túi. Ảnh minh họa không khí, không phải ảnh sản phẩm của xưởng.</p></div>
-<div class="pgx"><div class="pgw" aria-hidden="true"><span>Lavrène</span><span>da thuộc thảo mộc</span><span>khâu tay hai kim</span></div>
+<div class="pgx"><div class="pgw" aria-hidden="true"><span>Concept</span><span>da thuộc thảo mộc</span><span>khâu tay hai kim</span></div>
 <div class="pgt" id="pgt"><figure class="ph"><span class="pk"><img src="../img/photo/tui-xach-22434775.webp" width="1132" height="1600" alt="Ba chiếc túi tote da vân cá sấu màu xám, be và nâu đặt chồng lên nhau trên nền trắng" decoding="async" loading="lazy"></span><figcaption><b>01</b>Hình 3a · Ba sắc tote</figcaption></figure><figure class="ph sq"><span class="pk"><img src="../img/photo/tui-xach-27046146.webp" width="1600" height="1600" alt="Hai chiếc túi da vân cá sấu màu đen và nâu đỏ nằm trên nền trắng cạnh lá cọ" decoding="async" loading="lazy"></span><figcaption><b>02</b>Hình 3b · Vân da</figcaption></figure><figure class="ph"><span class="pk"><img src="../img/photo/tui-xach-23223837.webp" width="1132" height="1600" alt="Túi da xanh rêu và xanh da trời đặt trên bục tròn trước tường hồng" decoding="async" loading="lazy"></span><figcaption><b>03</b>Hình 3c · Hai sắc độ</figcaption></figure><figure class="ph sq"><span class="pk"><img src="../img/sm-web-ph-tui-xach-27100522.webp" width="1600" height="1600" alt="Túi tote da hạt màu xanh rêu với quai và dây đeo màu kem" decoding="async" loading="lazy"></span><figcaption><b>04</b>Hình 3d · Quai kem</figcaption></figure><figure class="ph"><span class="pk"><img src="../img/sm-web-ph-tui-xach-7953286.webp" width="1067" height="1600" alt="Ba chiếc túi đỏ rượu, đen và xanh navy bày trên khối trắng giữa nền xám" decoding="async" loading="lazy"></span><figcaption><b>05</b>Hình 3e · Bày mẫu</figcaption></figure></div></div>
 <p class="pgc" aria-hidden="true"><b id="pgn">01</b>/ 05<i class="st pgl"></i>Lật trang</p></div></section>
 <!--/PH-LB-->
@@ -313,10 +314,10 @@ footer{border-top:1px solid var(--ink);padding:42px 0 110px;overflow:hidden}
 </main>
 
 <footer><div class="w">
- <div class="fw" aria-hidden="true" data-r="wipe">Lavrène</div>
+ <div class="fw" aria-hidden="true" data-r="wipe">Concept</div>
  <div class="fg"><div><h4>Trong số này</h4><a href="#thu">Thư từ xưởng</a><a href="#muc-luc">Mục lục túi</a><a href="#xuong">Xưởng</a></div>
   <div><h4>Liên hệ</h4><a href="#hen">Hẹn riêng tại xưởng</a><a href="#hen">Bảo dưỡng &amp; sửa chữa</a></div>
-  <div><h4>Ghi chú xuất bản</h4><p>Lavrène là thương hiệu concept do <a href="../index.html" target="_top">Dream Labs</a> tự nghĩ và thiết kế để làm mẫu website. Sản phẩm, giá, số liệu và địa chỉ đều là minh họa, ảnh chụp lấy từ thư viện Pexels để minh họa không khí; trang không bán hàng thật.</p></div></div>
+  <div><h4>Ghi chú xuất bản</h4><p>Đây là mẫu concept do <a href="../index.html" target="_top">Dream Labs</a> thiết kế để làm mẫu website. Sản phẩm, giá, số liệu và địa chỉ đều là minh họa, ảnh chụp lấy từ thư viện Pexels để minh họa không khí; trang không bán hàng thật.</p></div></div>
 </div></footer>
 
 <div class="qv" id="qv" aria-hidden="true"><div class="qv-bg" data-x></div><div class="qv-p" role="dialog" aria-modal="true" aria-label="Chi tiết mẫu túi"><button class="qv-x" data-x aria-label="Đóng">×</button><div id="qvc"></div></div></div>

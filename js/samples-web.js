@@ -2,7 +2,7 @@
 (window.DL_SAMPLES = window.DL_SAMPLES || {}).web = [
   {
     id: 'web-ombreve',
-    title: 'Ombrève',
+    title: 'Concept Nước hoa 03',
     industry: 'Nước hoa',
     desc: 'Website nhà nước hoa niche tông đen và vàng champagne: tám mùi hương có chai tự vẽ, xem nhanh tầng hương, đổi dung tích và đặt lịch thử hương.',
     tags: ['Tối giản', 'Xem nhanh', 'Đặt lịch'],
@@ -15,7 +15,7 @@
   },
   {
     id: 'web-lavrene',
-    title: 'Lavrène',
+    title: 'Concept Túi da 01',
     industry: 'Túi xách',
     desc: 'Website xưởng túi da thủ công dàn trang kiểu tạp chí: mục lục tám dáng túi, đổi sáu màu da cho cả bộ, ngăn kéo chi tiết và hẹn riêng tại xưởng.',
     tags: ['Biên tập', 'Đổi màu da', 'Mục lục'],
@@ -28,7 +28,7 @@
   },
   {
     id: 'web-halvesse',
-    title: 'Halvesse',
+    title: 'Concept Giày 01',
     industry: 'Giày',
     desc: 'Website nhà đóng giày đo chân tông xanh rêu và đồng thau: sáu dáng giày đổi màu da trên từng đôi, bản vẽ chín số đo, quy trình mười hai tuần và hẹn buổi đo.',
     tags: ['Cổ điển', 'Đổi màu da', 'Quy trình'],
@@ -41,7 +41,7 @@
   },
   {
     id: 'web-orvanthe',
-    title: 'Orvanthe',
+    title: 'Concept Đồng hồ 02',
     industry: 'Đồng hồ',
     desc: 'Website nhà chế tác đồng hồ cơ đơn sắc, chữ lớn: mặt đồng hồ chạy theo giờ thật, sơ đồ bộ máy chuyển động, chọn sáu tham chiếu với ba kiểu dây và bảng thông số toàn màn hình.',
     tags: ['Chữ lớn', 'Giờ thật', 'Chọn cấu hình'],
@@ -54,7 +54,7 @@
   },
   {
     id: 'web-ysmarene',
-    title: 'Ysmarène',
+    title: 'Concept Trang sức 04',
     industry: 'Trang sức',
     desc: 'Website nhà kim hoàn tông xanh đêm và ánh băng: viên kim cương tự vẽ lấp lánh ở đầu trang, công cụ thử cỡ carat và cấp màu, tám thiết kế đổi ba chất liệu kim loại, hẹn riêng tại salon.',
     tags: ['Tương tác', 'Đổi kim loại', 'Thử carat'],
@@ -67,7 +67,7 @@
   },
   {
     id: 'web-vaurelys',
-    title: 'Vaurelys',
+    title: 'Concept Champagne 01',
     industry: 'Rượu & ẩm thực',
     desc: 'Website nhà champagne độc lập trên nền giấy ngà và đỏ rượu vang: kệ tám cuvée có chai tự vẽ, đổi ba cỡ chai để xem giá, thẻ hầm ghi chú nếm thử và thư xin phân bổ.',
     tags: ['Sổ hầm', 'Đổi cỡ chai', 'Phân bổ'],
@@ -80,7 +80,7 @@
   },
   {
     id: 'web-gac-khoi',
-    title: 'Gác Khói Roastery',
+    title: 'Concept Cà phê 01',
     industry: 'Khác',
     desc: 'Website xưởng rang cà phê thủ công: bảng hạt theo mẻ rang, biểu đồ đường cong rang và công thức pha theo từng dụng cụ. Mẫu tầm trung cho cửa hàng nhỏ.',
     tags: ['Bán hàng', 'Tầm trung'],
@@ -93,7 +93,7 @@
   },
   {
     id: 'web-mien-thao',
-    title: 'Miên Thảo Botanics',
+    title: 'Concept Mỹ phẩm 02',
     industry: 'Khác',
     desc: 'Website mỹ phẩm thuần thực vật: bốn sản phẩm, bảng thành phần và liệu trình chọn theo loại da. Mẫu tầm trung, nhẹ và dễ tự cập nhật.',
     tags: ['Mỹ phẩm', 'Tầm trung'],
@@ -106,7 +106,7 @@
   },
   {
     id: 'web-cerelle',
-    title: 'Cérelle',
+    title: 'Concept Nước hoa 01',
     industry: 'Nước hoa',
     desc: 'Website maison nước hoa niche tông giấy ngà và đỏ gạch như tập mẫu ép hoa: lọc tám mùi theo họ hương, tháp hương động đổi theo mùi, chọn 10/50/100 ml và giỏ hàng lưu lại.',
     tags: ['Tháp hương', 'Lọc họ hương', 'Giỏ hàng'],
@@ -119,7 +119,7 @@
   },
   {
     id: 'web-gravene',
-    title: 'Gravène',
+    title: 'Concept Nước hoa 02',
     industry: 'Nước hoa',
     desc: 'Website quà tặng nước hoa khắc tên tông xanh chai và đồng thau: chọn mùi, dung tích, khắc chữ xem trước trên chai, nắp hoặc hộp vẽ SVG với ba kiểu chữ, chọn hộp, thiệp, ngày giao và giỏ quà.',
     tags: ['Khắc tên', 'Xem trước', 'Giỏ quà'],
@@ -132,7 +132,7 @@
   },
   {
     id: 'web-kestrane',
-    title: 'Kestrane',
+    title: 'Concept Xe sang 01',
     industry: 'Xe sang',
     desc: 'Website showroom xe sang phong cách Thụy Sĩ chữ rộng: cấu hình màu sơn, mâm, nội thất ra giá ngay, tính trả góp dư nợ giảm dần hoặc trả đều, so sánh hai mẫu và đặt lái thử tại TP.HCM, Hà Nội.',
     tags: ['Cấu hình xe', 'Trả góp', 'So sánh'],
@@ -145,7 +145,7 @@
   },
   {
     id: 'web-torvik',
-    title: 'Torvik',
+    title: 'Concept Xe sang 02',
     industry: 'Xe sang',
     desc: 'Website câu lạc bộ siêu xe kiểu poster đen và xanh chanh, chữ khổng lồ, dải chữ chạy theo cuộn: lịch sự kiện lọc theo tháng và loại, giữ chỗ, so sánh ba hạng thành viên và đơn xin gia nhập.',
     tags: ['Lịch sự kiện', 'Hạng thành viên', 'Poster'],
@@ -158,7 +158,7 @@
   },
   {
     id: 'web-obsidra',
-    title: 'Obsidra',
+    title: 'Concept Chăm sóc xe 01',
     industry: 'Xe sang',
     desc: 'Website xưởng detailing tông than chì và đồng, khung ảnh kiểu ống ngắm: chọn cỡ xe và gói ceramic, PPF, nội thất ra giá cùng thời gian, kéo so sánh trước sau bằng chuột hoặc ngón tay và đặt lịch.',
     tags: ['Báo giá theo xe', 'Trước / sau', 'Đặt lịch'],
@@ -171,7 +171,7 @@
   },
   {
     id: 'web-amaurelle',
-    title: 'Amaurelle',
+    title: 'Concept Trang sức 01',
     industry: 'Trang sức',
     desc: 'Website nhẫn cưới tông kem và vàng hồng, khung ảnh hình vòm: trình tạo nhẫn đổi kim loại, kiểu ổ, dáng viên chủ, carat ngay trên hình vẽ, cặp nhẫn cưới chọn size riêng, công cụ đo size và đặt lịch thử nhẫn.',
     tags: ['Tạo nhẫn', 'Đo size', 'Đặt lịch'],
@@ -184,7 +184,7 @@
   },
   {
     id: 'web-vesmira',
-    title: 'Vesmira',
+    title: 'Concept Trang sức 03',
     industry: 'Trang sức',
     desc: 'Website kim cương nền đen, chữ serif lớn kiểu tạp chí: lọc bộ sưu tập theo loại, soi cận bằng kính lúp theo chuột hoặc ngón tay, phóng to chụm hai ngón, chọn kim loại và 4C để giá cập nhật, hẹn xem riêng.',
     tags: ['Kính lúp', 'Chọn 4C', 'Lọc sản phẩm'],
@@ -197,7 +197,7 @@
   },
   {
     id: 'web-lac-kim',
-    title: 'Lạc Kim',
+    title: 'Concept Trang sức 02',
     industry: 'Trang sức',
     desc: 'Website vàng ta thủ công tông sơn mài đỏ đen và vàng, mặt trống đồng tự vẽ xoay chậm: họa tiết sen, mây hiện theo nét vẽ, tính giá theo tuổi vàng và chỉ, phân, đo size nhẫn, lắc, vòng, xem cận và đặt lịch.',
     tags: ['Họa tiết Việt', 'Tính giá vàng', 'Đo size'],
@@ -210,7 +210,7 @@
   },
   {
     id: 'web-an-lam',
-    title: 'An Lam Residences',
+    title: 'Concept Bất động sản 01',
     industry: 'Bất động sản',
     desc: 'Dự án biệt thự biển tông cát và xanh biển, chữ serif lớn trên ảnh flycam. Lọc căn ngay trên mặt bằng SVG theo loại, phòng ngủ, diện tích, hướng; bản đồ tiện ích, tính trả góp dư nợ giảm dần và đặt lịch xem nhà.',
     tags: ['Lọc căn trên mặt bằng', 'Bản đồ tiện ích', 'Tính trả góp'],
@@ -223,7 +223,7 @@
   },
   {
     id: 'web-thach-ngan',
-    title: 'Thạch Ngân Tower',
+    title: 'Concept Bất động sản 03',
     industry: 'Bất động sản',
     desc: 'Tháp penthouse về đêm, nền than chì, chữ condensed và điểm nhấn champagne. Chọn tầng trên mặt đứng toà nhà, đổi hướng view bằng ảnh thật, so sánh tối đa ba căn, tính trả góp theo tỷ lệ và hẹn xem căn.',
     tags: ['Chọn tầng', 'Hướng view', 'So sánh căn'],
@@ -236,7 +236,7 @@
   },
   {
     id: 'web-orlanne',
-    title: 'Orlanne Estates',
+    title: 'Concept Bất động sản 02',
     industry: 'Bất động sản',
     desc: 'Sàn môi giới villa sáng sủa, khung ảnh vòm và serif thanh. Lọc theo khu vực Thảo Điền, Tây Hồ, Đà Nẵng, Phú Quốc, Đà Lạt, khoảng giá, phòng ngủ, hồ bơi; sắp xếp, lưu yêu thích trên máy và đặt lịch xem.',
     tags: ['Lọc bất động sản', 'Lưu yêu thích', 'Đặt lịch xem'],
@@ -249,7 +249,7 @@
   },
   {
     id: 'web-ky-van',
-    title: 'Kỳ Vân Resort',
+    title: 'Concept Resort 01',
     industry: 'Nghỉ dưỡng',
     desc: 'Website resort biển chữ serif mảnh trên ảnh vịnh tràn màn hình: lịch chọn khoảng ngày nhận và trả phòng, số người lớn và trẻ em, hạng phòng còn trống theo từng đêm, thêm gói lặn, du thuyền, spa, bữa tối và nhận mã đặt.',
     tags: ['Đặt phòng trực tiếp', 'Lịch chọn ngày', 'Gói trải nghiệm'],
@@ -262,7 +262,7 @@
   },
   {
     id: 'web-saranel',
-    title: 'Saranel Hotel',
+    title: 'Concept Khách sạn 01',
     industry: 'Nghỉ dưỡng',
     desc: 'Website khách sạn 5 sao trung tâm tông than chì và đồng thau, chữ Garamond: đặt phòng kèm bữa sáng và xe đón sân bay, so sánh tối đa ba hạng phòng, đặt bàn nhà hàng theo khung giờ và gửi yêu cầu hội nghị, sự kiện.',
     tags: ['Khách sạn thành phố', 'So sánh hạng phòng', 'Đặt bàn nhà hàng'],
@@ -275,7 +275,7 @@
   },
   {
     id: 'web-lang-suong',
-    title: 'Làng Sương Retreat',
+    title: 'Concept Wellness 01',
     industry: 'Nghỉ dưỡng',
     desc: 'Website retreat trên núi tông sương xám và xanh rêu, chữ Spectral thanh mảnh: chọn chương trình wellness 3, 5 hoặc 7 đêm để lịch hoạt động từng ngày hiện ra, chọn kiểu nhà gỗ, nhà sàn hay villa bồn nóng rồi giữ chỗ.',
     tags: ['Wellness retreat', 'Lịch từng ngày', 'Chọn chương trình'],
@@ -288,7 +288,7 @@
   },
   {
     id: 'web-thu-lan',
-    title: 'Thu Lan',
+    title: 'Concept Spa 01',
     industry: 'Spa & mỹ phẩm',
     desc: 'Website day spa tông kem và đất nung, chữ serif mảnh, ảnh khung mái vòm: đặt lịch theo bốn bước chọn liệu trình, thời lượng, chuyên viên, ngày và giờ còn trống, tóm tắt giá tức thì, kèm thẻ quà tặng xem trước lời nhắn.',
     tags: ['Đặt lịch liệu trình', 'Thẻ quà tặng', 'Day spa'],
@@ -301,7 +301,7 @@
   },
   {
     id: 'web-vireya',
-    title: 'Vireya',
+    title: 'Concept Mỹ phẩm 01',
     industry: 'Spa & mỹ phẩm',
     desc: 'Website skincare tối giản tông sữa và xanh ngọc, chữ Italiana cao thanh, ảnh khung viên nang: quiz loại da sáu câu gợi ý quy trình sáng và tối, lọc sản phẩm theo nỗi bận tâm của da và giỏ hàng lưu trên máy.',
     tags: ['Quiz loại da', 'Quy trình sáng tối', 'Giỏ hàng'],
@@ -314,7 +314,7 @@
   },
   {
     id: 'web-oriselle',
-    title: 'Orisèlle',
+    title: 'Concept Clinic da 01',
     industry: 'Spa & mỹ phẩm',
     desc: 'Website phòng chăm sóc da chuyên sâu kiểu bảng kỹ thuật xám xanh, lưới đường mảnh: chạm vùng da trên sơ đồ khuôn mặt SVG để nhận liệu trình gợi ý, chọn gói theo số buổi ra giá trọn gói và đặt lịch tư vấn.',
     tags: ['Sơ đồ khuôn mặt', 'Gói theo buổi', 'Đặt lịch tư vấn'],
@@ -327,7 +327,7 @@
   },
   {
     id: 'web-velquist',
-    title: 'Velquist',
+    title: 'Concept Đồng hồ 04',
     industry: 'Đồng hồ',
     desc: 'Website nhà chế tác đồng hồ tông xanh chai và vàng sâm banh: xem đồng hồ qua bốn góc ảnh chụp thật (mặt số, ba phần tư, cạnh núm, bộ máy), chọn mặt số và dây da, cá sấu vân, thép, cao su kèm giá, hẹn xem riêng.',
     tags: ['Ảnh chụp thật', 'Chọn dây', 'Đặt lịch xem'],
@@ -340,7 +340,7 @@
   },
   {
     id: 'web-thalmere',
-    title: 'Thalmère',
+    title: 'Concept Đồng hồ 03',
     industry: 'Đồng hồ',
     desc: 'Website xưởng bộ máy đồng hồ theo phong cách bản vẽ kỹ thuật trên giấy kẻ ô: so sánh hai đến ba calibre theo tần số, trữ cót, chân kính, độ dày; kim trữ cót chạy theo giờ và sơ đồ sáu tầng tách lớp.',
     tags: ['Bản vẽ kỹ thuật', 'So sánh calibre', 'Tách lớp'],
@@ -353,7 +353,7 @@
   },
   {
     id: 'web-marcenne',
-    title: 'Marcenne',
+    title: 'Concept Đồng hồ 01',
     industry: 'Đồng hồ',
     desc: 'Website boutique đồng hồ cổ điển đã qua kiểm định, trình bày như catalogue đấu giá: lọc mười hai lô theo cỡ mặt, chất liệu, bộ máy, khoảng giá; nhập chu vi cổ tay để ướm cỡ trên hình vẽ đúng tỉ lệ và hẹn xem.',
     tags: ['Catalogue', 'Bộ lọc', 'Ướm cỡ cổ tay'],

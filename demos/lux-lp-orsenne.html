@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Orsenne Vela — đặt lịch lái thử trước ngày ra mắt (Concept)</title>
+<title>Concept Landing Xe sang 01 — Vela, đặt lịch lái thử trước ngày ra mắt</title>
 <meta name="description" content="Landing page concept do Dream Labs thiết kế cho chiến dịch ra mắt một mẫu SUV hybrid hạng sang: chọn phiên bản, showroom TP.HCM hoặc Hà Nội, ngày và khung giờ còn trống, kèm bảng giá lăn bánh tham khảo.">
 <style>
 @font-face{font-family:"Unbounded";font-weight:200 900;font-style:normal;font-display:swap;src:url(fonts/unbounded-vietnamese-wght-normal.woff2) format("woff2");unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
@@ -136,6 +136,7 @@ img{display:block;width:100%;height:100%;object-fit:cover}picture{display:block;
 footer{border-top:1px solid var(--ln);padding:var(--s6) 0;color:var(--mu);font-size:14px}
 footer .w{display:flex;justify-content:space-between;gap:var(--s4);flex-wrap:wrap;align-items:flex-end}
 footer .lo{font-size:22px;color:var(--tx)}
+.lo .lo-s{display:block;font-family:var(--fb);font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:400;line-height:1.62;opacity:.618}
 footer a{color:var(--tx);text-decoration:underline}
 .js .rv{opacity:0;transform:translateY(36px);transition:opacity 1.2s var(--e),transform 1.4s var(--e)}
 .js .rv.in{opacity:1;transform:none}
@@ -155,7 +156,7 @@ footer a{color:var(--tx);text-decoration:underline}
 <body>
 <header class="tp"><div class="w">
  <a class="back" href="../index.html" target="_top">← Dream Labs</a>
- <a class="lo" href="#top" aria-label="Orsenne">ORSENNE</a>
+ <a class="lo" href="#top" aria-label="Concept · Lái thử"><span>CONCEPT<small class="lo-s">Lái thử</small></span></a>
  <a class="btn" href="#lai-thu">Đăng ký lái thử</a>
 </div></header>
 
@@ -164,7 +165,7 @@ footer a{color:var(--tx);text-decoration:underline}
  <div class="glow" aria-hidden="true"></div><div class="glow b" aria-hidden="true"></div>
  <div class="hx">
   <span class="tag"><i></i>Ra mắt 12.12.2026 · Concept</span>
-  <h1 class="dsp">Orsenne <b class="gr">Vela</b></h1>
+  <h1 class="dsp">SUV <b class="gr">Vela</b></h1>
   <p class="sub">SUV hybrid sạc ngoài, bảy chỗ. Lái thử trước ngày ra mắt tại TP.HCM và Hà Nội.</p>
   <div class="cd" id="cd" aria-label="Thời gian còn lại đến ngày ra mắt"><div><b id="cD">00</b><span>ngày</span></div><div><b id="cH">00</b><span>giờ</span></div><div><b id="cM">00</b><span>phút</span></div><div><b id="cS">00</b><span>giây</span></div></div>
   <div style="display:flex;gap:var(--s3);flex-wrap:wrap"><a class="btn gl" href="#lai-thu">Chọn lịch lái thử</a><a class="btn" style="background:transparent;color:var(--tx);box-shadow:inset 0 0 0 1px var(--ln)" href="#lan-banh">Giá lăn bánh</a></div>
@@ -197,7 +198,7 @@ footer a{color:var(--tx);text-decoration:underline}
  <div class="bk">
   <div class="pn rv">
    <div class="blk"><p class="st"><i>1</i>Phiên bản</p><div class="seg v3" id="bV"></div></div>
-   <div class="blk"><p class="st"><i>2</i>Showroom</p><div class="seg" id="bS"><button type="button" data-v="0" aria-pressed="true">TP.HCM<small>Orsenne Studio Quận 1 (minh họa)</small></button><button type="button" data-v="1" aria-pressed="false">Hà Nội<small>Orsenne Studio Hoàn Kiếm (minh họa)</small></button></div></div>
+   <div class="blk"><p class="st"><i>2</i>Showroom</p><div class="seg" id="bS"><button type="button" data-v="0" aria-pressed="true">TP.HCM<small>Showroom Quận 1 (minh họa)</small></button><button type="button" data-v="1" aria-pressed="false">Hà Nội<small>Showroom Hoàn Kiếm (minh họa)</small></button></div></div>
    <div class="blk cal"><p class="st"><i>3</i>Ngày</p>
      <div class="ch"><button type="button" id="pM" aria-label="Tháng trước">‹</button><b id="mT"></b><button type="button" id="nM" aria-label="Tháng sau">›</button></div>
      <div class="gd" id="gd"></div>
@@ -240,7 +241,7 @@ footer a{color:var(--tx);text-decoration:underline}
 </main>
 
 <footer><div class="w">
- <div><p class="lo">ORSENNE</p><p style="max-width:56ch;margin-top:var(--s2)">Orsenne là thương hiệu concept do <a href="../index.html" target="_top">Dream Labs</a> thiết kế; mẫu xe, thông số, giá, phí lăn bánh và showroom chỉ để minh họa. Ảnh: Pexels (đã làm mờ logo hãng).</p></div>
+ <div><p class="lo"><span>CONCEPT<small class="lo-s">Lái thử</small></span></p><p style="max-width:56ch;margin-top:var(--s2)">Đây là mẫu concept do <a href="../index.html" target="_top">Dream Labs</a> thiết kế; mẫu xe, thông số, giá, phí lăn bánh và showroom chỉ để minh họa. Ảnh: Pexels (đã làm mờ logo hãng).</p></div>
  <p>Ra mắt 12.12.2026 · Concept</p>
 </div></footer>
 
@@ -293,11 +294,11 @@ const fd=d=>`${DW[d.getDay()]}, ${d.getDate()}/${d.getMonth()+1}/${d.getFullYear
 const slots=()=>{if(!S.d){$('#sl').innerHTML='';$('#slH').textContent='Chọn ngày trước.';return}const tk=taken(S.d);$('#slH').textContent=fd(S.d)+' · '+tk.filter(x=>!x).length+' khung còn trống';
  $('#sl').innerHTML=TIMES.map((t,i)=>`<button type="button" data-t="${t}" ${tk[i]?'disabled aria-label="'+t+', đã có người đặt"':''} aria-pressed="${S.t===t}">${t}</button>`).join('')};
 $('#sl').addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(!b||b.disabled)return;S.t=b.dataset.t;$$('#sl button').forEach(x=>x.setAttribute('aria-pressed',x===b));sum()});
-const SR=['Orsenne Studio Quận 1, TP.HCM (minh họa)','Orsenne Studio Hoàn Kiếm, Hà Nội (minh họa)'];
+const SR=['Showroom Quận 1, TP.HCM (minh họa)','Showroom Hoàn Kiếm, Hà Nội (minh họa)'];
 const sum=()=>{$('#smr').innerHTML=[['Phiên bản','Vela '+V[S.v][0]],['Showroom',SR[S.s]],['Ngày',S.d?fd(S.d):'Chưa chọn'],['Giờ',S.t||'Chưa chọn']].map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join('')};
 $('#go').addEventListener('click',()=>{const m=$('#msg'),n=$('#fN').value.trim(),p=$('#fP').value.trim();
  if(!S.d){m.textContent='Bạn chọn ngày lái thử trước nhé.';return}if(!S.t){m.textContent='Bạn chọn một khung giờ còn trống nhé.';return}if(!n||!/^[0-9 +.]{9,}$/.test(p)){m.textContent='Bạn điền họ tên và số điện thoại đúng giúp nhé.';return}
- m.textContent='';const code='OV-'+String(hash(S.d,S.s+TIMES.indexOf(S.t)+7)%9000+1000);$('#okC').textContent=code;$('#okT').textContent=`${n} · Vela ${V[S.v][0]} · ${S.t}, ${fd(S.d)} · ${SR[S.s]}`;
+ m.textContent='';const code='VL-'+String(hash(S.d,S.s+TIMES.indexOf(S.t)+7)%9000+1000);$('#okC').textContent=code;$('#okT').textContent=`${n} · Vela ${V[S.v][0]} · ${S.t}, ${fd(S.d)} · ${SR[S.s]}`;
  $('#bkF').hidden=true;$('#ok').classList.add('on');$('#bkR').scrollIntoView({block:'nearest',behavior:RM?'auto':'smooth'})});
 $('#again').addEventListener('click',()=>{$('#ok').classList.remove('on');$('#bkF').hidden=false;S.t=null;slots();sum()});
 /* rolling price — tham khảo */

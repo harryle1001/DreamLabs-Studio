@@ -11,32 +11,32 @@ const txt=(x,s,px,py,font,fill,ls=0,mw=0)=>{const m=/(\d+(?:\.\d+)?)px/.exec(fon
  x.fillStyle=fill;x.textAlign='center';x.fillText(s,px,py);if(ok)x.letterSpacing='0px'};
 /* ---- nhãn (vẽ bằng canvas 2D) ---- */
 const L={
- /* Miên Thảo: nhãn chai / hũ (flat) / mặt hộp. Bố cục tính theo đơn vị u để không méo khi nhãn quấn rộng. */
+ /* Mỹ phẩm 02: nhãn chai / hũ (flat) / mặt hộp. Bố cục tính theo đơn vị u để không méo khi nhãn quấn rộng. */
  mt(o){const W=o.w||768,H=o.h||768,c=cv(W,H),x=c.getContext('2d'),cx=W/2,bg=o.bg||'#F6F2E9',ink=o.ink||'#2E3A2C',acc=o.accent||'#B9785A',u=Math.min(H,W*1.3),mw=Math.min(W*.82,u*1.25);
   x.fillStyle=bg;x.fillRect(0,0,W,H);x.fillStyle=acc;
   if(o.flat){phy(x,cx-u*1.5,H*.5,34,u*.045,u*.01,u*.026);
-   txt(x,'Miên Thảo',cx,H*.56,`italic 400 ${u*.42}px 'Playfair Display',serif`,ink);
+   txt(x,'Concept',cx,H*.56,`italic 400 ${u*.42}px 'Playfair Display',serif`,ink);
    txt(x,o.sub||'KEM ĐÊM CÁM GẠO',cx,H*.82,`500 ${u*.1}px "Be Vietnam Pro",sans-serif`,'#6B7466',u*.04);return c}
   if(o.v){x.fillRect(0,0,W,H*.382);x.fillStyle=bg;phy(x,cx,H*.191,34,u*.024,u*.004,u*.014)}else phy(x,cx,H*.27,55,u*.021,u*.004,u*.013);
-  txt(x,'Miên Thảo',cx,H*.62,`italic 400 ${u*.16}px 'Playfair Display',serif`,ink,0,mw);
+  txt(x,'Concept',cx,H*.62,`italic 400 ${u*.16}px 'Playfair Display',serif`,ink,0,mw);
   x.fillStyle=ink;x.fillRect(cx-u*.1,H*.675,u*.2,Math.max(1.5,u*.004));
   txt(x,o.sub||'TINH CHẤT RAU MÁ',cx,H*.77,`500 ${u*.042}px "Be Vietnam Pro",sans-serif`,'#6B7466',u*.014,mw);
   txt(x,o.vol||'30 ml',cx,H*.89,`500 ${u*.038}px "Be Vietnam Pro",sans-serif`,'#6B7466',u*.01);
   if(o.frame){x.strokeStyle=acc;x.lineWidth=Math.max(2,W*.004);x.strokeRect(W*.07,W*.07,W*.86,H-W*.14)}
   return c},
- /* Gác Khói: toàn bộ mặt trước túi */
+ /* Cà phê 01: toàn bộ mặt trước túi */
  gk(o){const W=1024,H=1600,c=cv(W,H),x=c.getContext('2d'),bag=o.color||'#1F1612',acc=o.accent||'#E4572E',pp='#F1E9DA',dark='#1F1612';
   x.fillStyle=bag;x.fillRect(0,0,W,H);
   x.fillStyle='rgba(255,255,255,.07)';x.fillRect(0,0,W,170);x.strokeStyle='rgba(0,0,0,.28)';x.lineWidth=3;for(let i=0;i<7;i++){x.beginPath();x.moveTo(0,18+i*22);x.lineTo(W,18+i*22);x.stroke()}
   x.setLineDash([14,14]);x.strokeStyle=pp;x.lineWidth=4;x.beginPath();x.moveTo(40,196);x.lineTo(W-40,196);x.stroke();x.setLineDash([]);
   if(o.v){ /* biến thể B: chữ lớn in thẳng lên túi */
-   txt(x,'GÁC',W/2,650,`400 380px Anton,Impact,sans-serif`,pp,0,W-240);txt(x,'KHÓI',W/2,1030,`400 380px Anton,Impact,sans-serif`,acc===bag?pp:acc,0,W-240);
+   txt(x,'CON',W/2,650,`400 380px Anton,Impact,sans-serif`,pp,0,W-240);txt(x,'CEPT',W/2,1030,`400 380px Anton,Impact,sans-serif`,acc===bag?pp:acc,0,W-240);
    x.fillStyle=pp;x.fillRect(120,1100,W-240,6);
    txt(x,o.name||'CẦU ĐẤT · ARABICA',W/2,1190,`400 54px "Space Mono",monospace`,pp,4,W-260);
    txt(x,'RANG TƯƠI MỖI THỨ BA · 250G',W/2,1266,`400 38px "Space Mono",monospace`,pp,3,W-260)
   }else{
    x.fillStyle=pp;x.fillRect(150,400,W-300,860);
-   txt(x,'GÁC KHÓI',W/2,650,`400 230px Anton,Impact,sans-serif`,dark,0,W-420);
+   txt(x,'CONCEPT',W/2,650,`400 230px Anton,Impact,sans-serif`,dark,0,W-420);
    x.fillStyle=dark;x.fillRect(220,700,W-440,7);
    txt(x,o.name||'CẦU ĐẤT · ARABICA',W/2,790,`400 46px "Space Mono",monospace`,dark,3,W-440);
    x.fillStyle=acc===pp?bag:acc;x.fillRect(220,860,W-440,180);
@@ -53,11 +53,11 @@ const L={
   x.fillStyle='#3a2a1a';x.beginPath();x.ellipse(W/2,880,70,46,-.5,0,7);x.fill();x.strokeStyle='#fff';x.lineWidth=7;x.beginPath();x.moveTo(W/2-50,905);x.quadraticCurveTo(W/2,880,W/2+50,855);x.stroke();
   txt(x,'NGUYÊN CHẤT 100%',W/2,1010,'700 46px Arial,sans-serif','#8a1f1f');txt(x,'Khối lượng tịnh: 500g',W/2,1066,'400 34px Arial,sans-serif','#3a2a1a');
   return c},
- /* VƯƠN: nhãn quấn quanh hũ (2 mặt lặp lại) */
+ /* Phòng tập: nhãn quấn quanh hũ (2 mặt lặp lại) */
  vu(o){const W=o.w||2048,H=o.h||640,c=cv(W,H),x=c.getContext('2d'),bg=o.color||'#C8FF2E',ink=o.ink||'#0A0A0B',mw=Math.min(W*.4,H*1.5);
   x.fillStyle=o.v?ink:bg;x.fillRect(0,0,W,H);const fg=o.v?bg:ink;
   for(let k=0;k<3;k++){const cx=W*k*.5;
-   txt(x,'VƯƠN',cx,H*.6,`900 ${H*.36}px Unbounded,"Arial Black",sans-serif`,fg,-H*.012,mw);
+   txt(x,'CONCEPT',cx,H*.6,`900 ${H*.36}px Unbounded,"Arial Black",sans-serif`,fg,-H*.012,mw);
    txt(x,o.sub||'WHEY PROTEIN · VỊ CA CAO',cx,H*.75,`700 ${H*.056}px Unbounded,"Arial Black",sans-serif`,fg,2,mw);
    txt(x,o.vol||'908 G · 34 LẦN DÙNG',cx,H*.86,`500 ${H*.044}px "Be Vietnam Pro",sans-serif`,fg,H*.01,mw);
    x.fillStyle=o.v?bg:'#FF5A1F';x.beginPath();x.arc(cx+mw*.36,H*.21,H*.095,0,7);x.fill();txt(x,'21G',cx+mw*.36,H*.222,`900 ${H*.058}px Unbounded,"Arial Black",sans-serif`,ink);txt(x,'ĐẠM',cx+mw*.36,H*.268,`700 ${H*.03}px Unbounded,"Arial Black",sans-serif`,ink)}
@@ -139,39 +139,39 @@ const loadFont=f=>fontP[f]||(fontP[f]=(FONT[f]&&window.FontFace?Promise.all(Obje
 
 /* ── dữ liệu dự án (thương hiệu concept do Dream Labs tự nghĩ) ── */
 const P={
- 'gac-khoi':{name:'Gác Khói Roastery',cat:'web',catName:'Website',tier:'Chuyên nghiệp',ind:'Cà phê rang xay',img:'img/wk-gac-khoi.webp',demo:'gac-khoi',
+ 'gac-khoi':{name:'Concept Cà phê 01',cat:'web',catName:'Website',tier:'Chuyên nghiệp',ind:'Cà phê rang xay',img:'img/wk-gac-khoi.webp',demo:'gac-khoi',
   lead:'Website bán hàng cho một xưởng rang nhỏ: kể chuyện mẻ rang mỗi tuần và để khách đặt túi tiếp theo trong vài chạm.',
-  ctx:'Gác Khói chỉ rang một mẻ mỗi tuần. Khách cần hiểu vì sao cà phê tươi đáng chờ, biết tuần này rang gì và đặt hàng ngay trên điện thoại. Chúng tôi chọn giọng nói thẳng, chữ lớn, màu than hồng của lò rang.',
+  ctx:'Xưởng chỉ rang một mẻ mỗi tuần. Khách cần hiểu vì sao cà phê tươi đáng chờ, biết tuần này rang gì và đặt hàng ngay trên điện thoại. Chúng tôi chọn giọng nói thẳng, chữ lớn, màu than hồng của lò rang.',
   did:['Nhận diện số: chữ Anton khổ hẹp, nền giấy kraft, cam than hồng.','Trang chủ đi theo nhịp mẻ rang: tuần này rang gì, khi nào giao.','Thẻ sản phẩm có mức rang, ghi chú vị, thêm vào giỏ ngay.','Biểu đồ đường cong rang tương tác với 3 mức rang.','Hướng dẫn pha 3 kiểu, menu quán và form đăng ký gói định kỳ.'],
   pal:['#F1E9DA','#1F1612','#E4572E','#C9A27A','#7F8E93'],fonts:[['Anton','Tiêu đề'],['Space Mono','Nhãn, số liệu'],['Be Vietnam Pro','Nội dung']]},
- 'mien-thao':{name:'Miên Thảo Botanics',cat:'web',catName:'Website',tier:'Chuyên nghiệp',ind:'Mỹ phẩm thiên nhiên',img:'img/wk-mien-thao.webp',demo:'mien-thao',
+ 'mien-thao':{name:'Concept Mỹ phẩm 02',cat:'web',catName:'Website',tier:'Chuyên nghiệp',ind:'Mỹ phẩm thiên nhiên',img:'img/wk-mien-thao.webp',demo:'mien-thao',
   lead:'Website thương hiệu cho dòng dưỡng da thuần thực vật: ít chữ, nhiều khoảng thở, thành phần minh bạch.',
-  ctx:'Miên Thảo chỉ có bốn sản phẩm và mười ba thành phần. Website phải cho thấy đúng sự tinh gọn đó, đồng thời giúp người mới biết nên bắt đầu từ đâu. Hình vòm, màu xô thơm và đất nung gợi một hiệu thuốc nam thời nay.',
+  ctx:'Thương hiệu chỉ có bốn sản phẩm và mười ba thành phần. Website phải cho thấy đúng sự tinh gọn đó, đồng thời giúp người mới biết nên bắt đầu từ đâu. Hình vòm, màu xô thơm và đất nung gợi một hiệu thuốc nam thời nay.',
   did:['Nhận diện số: chữ Cormorant mảnh, khung vòm, bảng màu xô thơm và đất nung.','Minh họa sản phẩm và hình thực vật vẽ hoàn toàn bằng code, nhẹ và sắc nét.','Mục thành phần: bấm từng nguyên liệu, hình vẽ tự hiện từng nét.','Liệu trình sáng và tối đổi qua lại trong một chạm.','Gợi ý bộ dưỡng theo loại da, kèm form nhận mẫu thử.'],
   pal:['#F6F2E9','#2E3A2C','#93A88D','#EBCFC2','#B9785A'],fonts:[['Cormorant','Tiêu đề'],['Be Vietnam Pro','Nội dung']]},
- 'doi-lang':{name:'Đồi Lặng Villas',cat:'landing',catName:'Landing Page',tier:'Cao cấp',ind:'Bất động sản nghỉ dưỡng',img:'img/wk-doi-lang.webp',demo:'doi-lang',
+ 'doi-lang':{name:'Concept Landing Bất động sản 01',cat:'landing',catName:'Landing Page',tier:'Cao cấp',ind:'Bất động sản nghỉ dưỡng',img:'img/wk-doi-lang.webp',demo:'doi-lang',
   lead:'Landing page thu khách quan tâm cho dự án biệt thự bên vịnh: một trang, một mục tiêu là để lại số điện thoại.',
   ctx:'Người mua biệt thự nghỉ dưỡng quyết định bằng cảm xúc trước, con số sau. Trang mở bằng cảnh hoàng hôn dựng từ nhiều lớp SVG, rồi trả lời lần lượt: ở đâu, căn nào, giá bao nhiêu, trả thế nào. Nút đăng ký có mặt ở mọi chặng.',
   did:['Cảnh hoàng hôn nhiều lớp có chiều sâu khi cuộn, cửa sổ biệt thự sáng đèn.','Sơ đồ vị trí tự vẽ tuyến đường, kèm thời gian di chuyển.','Mặt bằng 3 loại biệt thự vẽ tương tác, bấm để xem từng phòng.','Tiến độ thanh toán 6 đợt và bảng giá rõ ràng.','Form đăng ký tự chọn sẵn loại biệt thự khách vừa xem.'],
   pal:['#0C1B22','#12303A','#1E5560','#C9A66B','#E8D9BC'],fonts:[['Playfair','Tiêu đề'],['Be Vietnam Pro','Nội dung']]},
- 'vuon-club':{name:'VƯƠN Club',cat:'landing',catName:'Landing Page',tier:'Chuyên nghiệp',ind:'Phòng tập',img:'img/wk-vuon-club.webp',demo:'vuon-club',
+ 'vuon-club':{name:'Concept Landing Phòng tập 01',cat:'landing',catName:'Landing Page',tier:'Chuyên nghiệp',ind:'Phòng tập',img:'img/wk-vuon-club.webp',demo:'vuon-club',
   lead:'Landing page cho chiến dịch tập thử 7 ngày: năng lượng cao, đọc nhanh, đăng ký trong một màn hình.',
   ctx:'Khách xem quảng cáo trên điện thoại và quyết định trong vài giây. Trang dùng chữ khổ rộng, nền đen, vàng chanh neon và những công cụ nhỏ để khách tự thử: đồng hồ tập ngắt quãng, lịch lớp, tính vùng nhịp tim.',
   did:['Tiêu đề chữ Unbounded cỡ lớn, đường nhịp tim chạy liên tục.','Đồng hồ tập ngắt quãng chạy thật ngay trong màn hình đầu.','Lịch lớp cả tuần, lọc theo kiểu lớp, vuốt ngang trên điện thoại.','Công cụ tính vùng nhịp tim theo tuổi.','Bảng giá đổi tháng và năm, form giữ chỗ tập thử.'],
   pal:['#0A0A0B','#F3F3EC','#C8FF2E','#FF5A1F','#7C6CF2'],fonts:[['Unbounded','Tiêu đề'],['Be Vietnam Pro','Nội dung']]},
- 'mt-pack':{name:'Miên Thảo · bộ bao bì',cat:'product',catName:'Bao bì & 3D',tier:'Chuyên nghiệp',ind:'Mỹ phẩm thiên nhiên',img:'img/wk-3d-mt.webp',view:'bottle',
+ 'mt-pack':{name:'Concept Mỹ phẩm 02 · bộ bao bì',cat:'product',catName:'Bao bì & 3D',tier:'Chuyên nghiệp',ind:'Mỹ phẩm thiên nhiên',img:'img/wk-3d-mt.webp',view:'bottle',
   lead:'Bộ nhãn cho chai tinh chất, hũ kem và hộp giấy, dựng mockup 3D để duyệt trước khi in.',
   ctx:'Sản phẩm đứng trên kệ cạnh rất nhiều nhãn hàng nhiều màu. Chúng tôi đi hướng ngược lại: nền ngà, một họa tiết hoa văn lấy cảm hứng từ hoa hướng dương, tên thương hiệu viết nghiêng. Màu chai phân biệt từng dòng sản phẩm.',
   did:['Họa tiết thương hiệu vẽ bằng thuật toán, dùng lại được ở mọi kích thước.','Nhãn quấn vừa đủ quanh chai để chữ luôn nằm gọn trong tầm mắt.','Ba cỡ bao bì: chai 30 ml, hũ 50 g, hộp giấy.','Mockup 3D chiếu sáng kiểu studio, xuất ảnh cho quảng cáo.','File in tách màu, có đường bế và vùng an toàn.'],
   pal:['#F6F2E9','#C98F73','#93A88D','#E9DFC8','#2A3328'],fonts:[['Cormorant','Tên thương hiệu'],['Be Vietnam Pro','Thông tin']]},
- 'gk-pack':{name:'Gác Khói · túi cà phê',cat:'product',catName:'Bao bì & 3D',tier:'Chuyên nghiệp',ind:'Cà phê rang xay',img:'img/wk-3d-gk.webp',view:'bag',
+ 'gk-pack':{name:'Concept Cà phê 01 · túi cà phê',cat:'product',catName:'Bao bì & 3D',tier:'Chuyên nghiệp',ind:'Cà phê rang xay',img:'img/wk-3d-gk.webp',view:'bag',
   lead:'Thiết kế lại túi cà phê 250g: từ nhãn dán chung chung sang một hệ bao bì nhận ra ngay từ xa.',
   ctx:'Túi cũ dùng giấy kraft và nhãn dán giống mọi xưởng rang khác. Bản mới giữ đúng ba thứ khách cần đọc: tên xưởng, vùng trồng, số mẻ rang. Mỗi loại hạt một màu túi để nhân viên và khách đều lấy đúng.',
   did:['Hệ màu theo loại hạt: đen cho Arabica, xanh rêu cho Robusta, cam cho blend.','Nhãn chính in số mẻ và ngày rang, đổi mỗi tuần mà không cần in lại túi.','Phiên bản chữ lớn in thẳng lên túi cho dòng blend.','Dựng túi 3D từ lưới tự tính, có độ phồng và đường hàn miệng.','So sánh trước và sau để chủ xưởng dễ quyết định.'],
   pal:['#1F1612','#F1E9DA','#E4572E','#3E4A3C','#C9A27A'],fonts:[['Anton','Tên, số mẻ'],['Space Mono','Vùng trồng, ngày rang']]},
- 'vu-pack':{name:'VƯƠN · hũ và lon',cat:'product',catName:'Bao bì & 3D',tier:'Chuyên nghiệp',ind:'Thể thao',img:'img/wk-3d-vu.webp',view:'tub',
+ 'vu-pack':{name:'Concept Phòng tập · hũ và lon',cat:'product',catName:'Bao bì & 3D',tier:'Chuyên nghiệp',ind:'Thể thao',img:'img/wk-3d-vu.webp',view:'tub',
   lead:'Dòng sản phẩm bán tại quầy phòng tập: hũ protein và lon nước điện giải cùng một ngôn ngữ thiết kế.',
-  ctx:'Sản phẩm bán ngay tại quầy lễ tân nên phải hút mắt trong vài giây giữa hai hiệp tập. Chúng tôi kéo nguyên tinh thần của landing page vào bao bì: chữ VƯƠN khổ rộng, sọc cảnh báo, vàng chanh trên nền đen.',
+  ctx:'Sản phẩm bán ngay tại quầy lễ tân nên phải hút mắt trong vài giây giữa hai hiệp tập. Chúng tôi kéo nguyên tinh thần của landing page vào bao bì: chữ CONCEPT khổ rộng, sọc cảnh báo, vàng chanh trên nền đen.',
   did:['Logo chữ lặp quanh thân để nhìn từ hướng nào cũng đọc được.','Dải sọc chéo làm dấu nhận diện chung cho cả dòng.','Đổi màu nền theo hương vị, giữ nguyên bố cục.','Con dấu tròn nêu lượng đạm, đọc được từ xa.','Mockup 3D hũ và lon dùng cho bảng giá tại quầy.'],
   pal:['#0A0A0B','#C8FF2E','#FF5A1F','#F3F3EC','#7C6CF2'],fonts:[['Unbounded','Logo, tiêu đề'],['Be Vietnam Pro','Thông tin']]}
 };

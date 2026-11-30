@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Perlune · Ngọc trai ba vùng biển (Concept)</title>
+<title>Concept Landing Trang sức 01 — ngọc trai ba vùng biển</title>
 <meta name="description" content="Landing page concept do Dream Labs thiết kế cho một nhà ngọc trai: chọn Akoya, South Sea hay Tahiti, cỡ hạt, độ dài chuỗi và khóa, xem cận ánh xà cừ, đặt lịch xem tại boutique.">
 <style>
 @font-face{font-family:"Spectral";font-weight:300;font-style:normal;font-display:swap;src:url(fonts/spectral-vietnamese-300-normal.woff2) format("woff2");unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
@@ -152,10 +152,12 @@ textarea.fld{grid-column:1/-1;min-height:70px;resize:vertical}
 .toast{position:fixed;left:50%;bottom:90px;z-index:90;transform:translate(-50%,20px);opacity:0;pointer-events:none;transition:opacity .5s,transform .5s var(--ease);background:var(--ink);color:var(--bg);padding:13px 22px 10px;font-size:13px;max-width:calc(100vw - 32px);text-align:center;border-radius:2px}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.js [data-r]{opacity:1;transform:none}}
+.lo-t{display:flex;flex-direction:column;line-height:1.1;white-space:nowrap}
+.lo-s{display:block;font-family:var(--fb);font-size:10px;font-weight:400;letter-spacing:.16em;text-transform:uppercase;line-height:1.62;opacity:.618;margin-top:6px}
 </style>
 </head>
 <body>
-<header class="hd"><div class="w"><a class="lg" href="#top"><i></i>PERLUNE</a><a class="btn" href="#hen">Hẹn xem ngọc</a></div></header>
+<header class="hd"><div class="w"><a class="lg" href="#top" aria-label="Concept · Ngọc trai"><i></i><span class="lo-t">CONCEPT<small class="lo-s">Ngọc trai</small></span></a><a class="btn" href="#hen">Hẹn xem ngọc</a></div></header>
 <a class="back" href="../index.html" target="_top">← Dream Labs</a>
 <main id="top">
 <section class="hero"><div class="w">
@@ -232,7 +234,7 @@ textarea.fld{grid-column:1/-1;min-height:70px;resize:vertical}
  </form>
 </div></section>
 </main>
-<footer class="ftr"><div class="w"><p class="lg" style="color:var(--ink)"><i></i>PERLUNE</p><p>Perlune là thương hiệu concept do <a href="../index.html" target="_top">Dream Labs</a> thiết kế; thiết kế, giá chỉ để minh họa. Ảnh: Pexels (cottonbro studio, Lisa Fotios, Nastia Ligrain, Svetlana B).</p></div></footer>
+<footer class="ftr"><div class="w"><p class="lg" style="color:var(--ink)"><i></i><span class="lo-t">CONCEPT<small class="lo-s">Ngọc trai</small></span></p><p>Đây là mẫu concept do <a href="../index.html" target="_top">Dream Labs</a> thiết kế; thiết kế, giá chỉ để minh họa. Ảnh: Pexels (cottonbro studio, Lisa Fotios, Nastia Ligrain, Svetlana B).</p></div></footer>
 <div class="stk" id="stk"><p>Chuỗi bạn chọn<b id="stkp">—</b></p><a class="btn" href="#hen">Hẹn xem</a></div>
 
 <div class="zm" id="zm" aria-hidden="true" role="dialog" aria-label="Xem cận ánh xà cừ">

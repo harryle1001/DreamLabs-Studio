@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Gravène — Quà tặng nước hoa khắc tên (Concept)</title>
+<title>Concept Nước hoa 02 — Quà tặng nước hoa khắc tên</title>
 <meta name="description" content="Website concept do Dream Labs thiết kế cho nhãn quà tặng nước hoa khắc tên: chọn mùi và dung tích, khắc chữ xem trước trực tiếp trên chai, nắp hoặc hộp, chọn hộp và thiệp, ngày giao và giỏ hàng mẫu.">
 <meta name="theme-color" content="#16302A">
 <style>
@@ -41,6 +41,8 @@ header .w{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;hei
 .hr nav{display:flex;gap:18px;font-size:14px}.hr nav a{min-height:44px;display:flex;align-items:center}
 .cb{min-height:44px;min-width:44px;display:inline-flex;align-items:center;gap:8px;font-size:14px}
 .cb b{min-width:24px;height:24px;display:inline-grid;place-items:center;background:var(--br);color:var(--gr);font-weight:500;font-size:12px;border-radius:50%}
+.lg{flex-direction:column;justify-content:center;line-height:1}
+.lo-s{display:block;font-family:var(--fb);font-size:10px;font-weight:400;letter-spacing:.16em;line-height:1.62;text-transform:uppercase;opacity:.618;margin-top:6px}
 @media(max-width:900px){.hr nav{display:none}.bk span{display:none}.lg{font-size:19px}}
 /* hero */
 .hero{background:var(--gr);color:var(--cr);padding:120px 0 80px;position:relative;overflow:hidden}
@@ -134,7 +136,7 @@ input[type=date]{font:300 17px var(--fb)!important}
 @media(max-width:800px){.dl ol{grid-template-columns:1fr 1fr}}
 footer{background:var(--gr);color:var(--mc);padding:50px 0 70px;font-size:14px}
 footer .w{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:baseline}
-footer .lg{color:var(--cr);padding:0}
+footer .lg{color:var(--cr);padding:0;align-items:flex-start}
 footer p{max-width:72ch}
 /* cart */
 .scrim{position:fixed;inset:0;background:rgba(19,36,31,.45);opacity:0;pointer-events:none;transition:opacity .5s;z-index:50}
@@ -165,7 +167,7 @@ body.co .scrim{opacity:1;pointer-events:auto}body.co .cart{transform:none;visibi
 <body>
 <header><div class="w">
  <a class="bk" href="../index.html" target="_top" aria-label="Quay lại Dream Labs">←&nbsp;<span>Dream Labs</span></a>
- <a class="lg" href="#top">GRAVÈNE</a>
+ <a class="lg" href="#top" aria-label="Concept · Quà tặng nước hoa">CONCEPT<small class="lo-s">Quà tặng nước hoa</small></a>
  <div class="hr"><nav aria-label="Mục chính"><a href="#khac">Khắc tên</a><a href="#hop">Hộp quà</a><a href="#giao">Giao hàng</a></nav><button class="cb" id="cb" aria-label="Mở giỏ hàng">Giỏ <b id="cn">0</b></button></div>
 </div></header>
 
@@ -209,7 +211,7 @@ body.co .scrim{opacity:1;pointer-events:auto}body.co .cart{transform:none;visibi
         <rect id="liq" x="70" y="160" width="160" height="214" rx="10" fill="#D9B46A"/>
         <rect x="62" y="130" width="176" height="252" rx="16" fill="url(#gl)"/>
         <text class="eg" id="tb" x="150" y="270" text-anchor="middle" filter="url(#en)"></text>
-        <text id="tl" x="150" y="346" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="9" letter-spacing="3" fill="rgba(255,255,255,.75)">GRAVÈNE · 50 ML</text>
+        <text id="tl" x="150" y="346" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="9" letter-spacing="3" fill="rgba(255,255,255,.75)">CONCEPT · 50 ML</text>
        </g>
       </g>
       <g class="vw off" id="vx">
@@ -219,7 +221,7 @@ body.co .scrim{opacity:1;pointer-events:auto}body.co .cart{transform:none;visibi
        <path d="M150 120c-40-40-70-10-44 4 12 6 30 2 44-4zm0 0c40-40 70-10 44 4-12 6-30 2-44-4z" fill="var(--rb)"/>
        <rect x="62" y="228" width="176" height="64" fill="rgba(255,255,255,.08)" stroke="var(--rb)" stroke-opacity=".6"/>
        <text class="eg" id="tx" x="150" y="268" text-anchor="middle" filter="url(#en)"></text>
-       <text x="150" y="350" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="8" letter-spacing="3" fill="rgba(255,255,255,.6)" id="bxl">GRAVÈNE</text>
+       <text x="150" y="350" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="8" letter-spacing="3" fill="rgba(255,255,255,.6)" id="bxl">CONCEPT</text>
       </g>
      </svg>
     </div>
@@ -273,7 +275,7 @@ body.co .scrim{opacity:1;pointer-events:auto}body.co .cart{transform:none;visibi
 </section>
 </main>
 
-<footer><div class="w"><span class="lg">GRAVÈNE</span><p>Gravène là thương hiệu concept do <a href="../index.html" target="_top"><u>Dream Labs</u></a> thiết kế; mùi hương, giá chỉ để minh họa. Ảnh: Pexels (Max Fischer, Laura Chouette, Maria Verkhoturtseva, MART PRODUCTION). Trang mẫu, không bán hàng thật.</p></div></footer>
+<footer><div class="w"><span class="lg">CONCEPT<small class="lo-s">Quà tặng nước hoa</small></span><p>Đây là mẫu concept do <a href="../index.html" target="_top"><u>Dream Labs</u></a> thiết kế; mùi hương, giá chỉ để minh họa. Ảnh: Pexels (Max Fischer, Laura Chouette, Maria Verkhoturtseva, MART PRODUCTION). Trang mẫu, không bán hàng thật.</p></div></footer>
 
 <div class="scrim" id="scrim"></div>
 <aside class="cart" id="cart" aria-label="Giỏ hàng">
@@ -335,7 +337,7 @@ dd.addEventListener('change',()=>{st.d=dd.value;up()});
 const total=()=>{const s=SC[st.s];return Math.round(SZ[st.z][1]*s.x/1e4)*1e4+(st.t.trim()?ENG:0)+BX[st.b][1]+CR[st.c][1]};
 const tt=$('#tt');let pv=0;
 function up(){const s=SC[st.s],z=SZ[st.z],b=BX[st.b],t=st.t.trim();
- $('#liq').setAttribute('fill',s.c);$('#btl').style.transform=`scale(${z[2]})`;$('#tl').textContent=`GRAVÈNE · ${z[0]} ML`;
+ $('#liq').setAttribute('fill',s.c);$('#btl').style.transform=`scale(${z[2]})`;$('#tl').textContent=`CONCEPT · ${z[0]} ML`;
  const svg=$('#svg');svg.style.setProperty('--bx1',b[2]);svg.style.setProperty('--bx2',b[3]);svg.style.setProperty('--rb',b[4]);
  const cls='eg f'+st.f;const p=POS[st.p][0];
  const tb=$('#tb'),tc=$('#tc'),tx=$('#tx');tb.setAttribute('class',cls);tc.setAttribute('class',cls+' dk');tx.setAttribute('class',cls);
