@@ -4,6 +4,11 @@ exclude:
   - tools/
   - node_modules/
   - dist/
+  - CLAUDE.md
+  - README.md
+  - build.js
+  - package.json
+  - package-lock.json
 require_front_matter: true
 readme_index:
   enabled: false
