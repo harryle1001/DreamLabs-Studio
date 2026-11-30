@@ -6,6 +6,7 @@
    - cũ: dir/NNN.webp nền liền (ảnh quay thật, mẫu quét): vẫn có nội suy khung và kính phóng, không bồng bềnh.
    - dir: thư mục khung (kết thúc bằng /) · frames: số khung · loop: vòng kín (false = xoay qua lại, arc = số độ quét được)
    - rev: true nếu khung tăng dần làm mặt trước trôi sang trái · tone: 'dark' | 'light' (màu chữ phủ trên ảnh)
+   - turntable: true → thanh điều khiển ghi "Kéo để xoay 360°" (bàn xoay dựng 3D, vd tools/blender/watch360.py) · small: thư mục con khung nhỏ (vd 'm/') dùng khi khung hiển thị ≤ 780px điểm ảnh (điện thoại)
    - hotspots: [{a: góc 0..1, w: nửa bề rộng 0..1 (mặc định .1), x, y: vị trí %, p: [[góc,x,y]…] nếu điểm trôi theo góc, t: nhãn, d: mô tả ngắn, side: 'l' | 'r'}]
    Kéo chuột / vuốt ngang (vẫn cuộn dọc được) có quán tính, hai khung kề nhau được hòa vào nhau nên xoay liền mạch, tự xoay tới khi chạm,
    dừng thì trượt nhẹ về khung nét gần nhất, giữ chuột / chạm giữ để soi kính phóng, phím mũi tên, thanh góc, chỉ tải khung khi vào khung nhìn. */
@@ -24,9 +25,9 @@ D.spin=function(host,o){
   o=o||{};
   if(o.depth&&D.real)return D.real(host,o);                                  /* ảnh chụp thật 2.5D: js/real.js */
   const N=Math.max(2,o.frames|0),loop=o.loop!==false,arc=loop?360:(+o.arc||120),sgn=o.rev?-1:1,dir=String(o.dir||''),RM=RMQ.matches;
-  const V2=!!o.v2,HS=V2?Math.max(1,o.hiStep|0||2):0,GR=Array.isArray(o.ground)?o.ground:[78,40],light=o.tone==='light';
+  const TT=!!o.turntable&&loop,V2=!!o.v2,HS=V2?Math.max(1,o.hiStep|0||2):0,GR=Array.isArray(o.ground)?o.ground:[78,40],light=o.tone==='light';
   const name=String(o.title||'').split(/\s[—–-]\s/)[0].trim(),hs=(Array.isArray(o.hotspots)?o.hotspots:[]).filter(h=>h&&h.t);
-  const node=document.createElement('div');node.className='spin is-load'+(V2?' is-v2':'');node.tabIndex=0;node.dataset.tone=light?'light':'dark';
+  const node=document.createElement('div');node.className='spin is-load'+(V2?' is-v2':'')+(TT?' is-tt':'');node.tabIndex=0;node.dataset.tone=light?'light':'dark';
   node.setAttribute('role','group');const T=(window.DL&&DL.t)||(s=>s);node.setAttribute('aria-roledescription',T('trình xem 360 độ'));
   node.setAttribute('aria-label',(o.title?o.title+'. ':'')+T('Kéo ngang hoặc dùng phím mũi tên trái, phải để xoay sản phẩm.'));
   node.innerHTML=`${V2?'<i class="spin-bgp" aria-hidden="true"></i><i class="spin-aura" aria-hidden="true"></i><i class="spin-shadow" aria-hidden="true"></i>':''}<canvas class="spin-cv" role="img" aria-label="${esc((o.title||T('Sản phẩm'))+', '+T(loop?'ảnh xoay 360 độ':'ảnh xoay nhiều góc'))}"></canvas>
@@ -39,7 +40,7 @@ D.spin=function(host,o){
    <p class="spin-msg" hidden>${T('Bộ ảnh xoay chưa tải được ở đây.')}</p>
    <div class="spin-prog" aria-hidden="true"><i></i></div>
    <div class="spin-bar"><button class="spin-pp" type="button" aria-label="${T('Tự xoay')}" aria-pressed="false">${PLAY}</button>
-    <div class="spin-track" role="slider" tabindex="0" aria-label="${T('Góc xoay')}" aria-valuemin="0" aria-valuemax="${arc}" aria-valuenow="0" aria-valuetext="${T('{d} độ',{d:0})}"><i class="spin-thumb"></i></div>
+    <div class="spin-track" role="slider" tabindex="0" aria-label="${T('Góc xoay')}" aria-valuemin="0" aria-valuemax="${arc}" aria-valuenow="0" aria-valuetext="${T('{d} độ',{d:0})}">${TT?`<span class="spin-lbl" aria-hidden="true">${HAND}${T('Kéo để xoay 360°')}</span>`:''}<i class="spin-thumb"></i></div>
     <output class="spin-deg" aria-hidden="true">0°</output>
     <button class="spin-zb" type="button" aria-pressed="false" aria-label="${T('Kính phóng')}">${LENS}</button></div>`;
   host.append(node);
@@ -54,13 +55,15 @@ D.spin=function(host,o){
   const coarse=window.matchMedia&&matchMedia('(pointer: coarse)').matches;
   const wrap=p=>loop?((p%N)+N)%N:clamp(p,0,N-1);
   const pad=i=>String(i+1).padStart(3,'0');
-  const src=i=>dir+(V2?'l/':'')+pad(i)+'.webp';
+  let sub='';                                                                 /* turntable: màn nhỏ tải bộ khung nhỏ */
+  const src=i=>dir+(V2?'l/':'')+sub+pad(i)+'.webp';
   const hasHi=i=>V2&&i%HS===0;
 
   /* ── tải khung: nền + khung đầu trước, rồi thưa tới dày để kéo sớm vẫn có khung gần nhất ── */
   const order=()=>{const out=[F0],seen=new Set([F0]);for(let s=8;s>=1;s>>=1)for(let i=0;i<N;i+=s)if(!seen.has(i)){seen.add(i);out.push(i)}return out};
   function load(){
     if(started)return;started=true;const queue=order();let active=0;
+    if(o.small&&!V2){const w=node.clientWidth*Math.min(window.devicePixelRatio||1,2);if(w&&w<=780){sub=String(o.small);CAP=Math.min(CAP,780)}}
     const tally=()=>{prog.style.transform=`scaleX(${(count+fail)/TOTAL})`;
       if(count+fail===TOTAL){node.classList.remove('is-load');node.classList.add('is-ready');ready()}dirty=true;kick()};
     const first=()=>{if(imgs[F0]&&(!V2||bg))node.classList.add('is-first')};
