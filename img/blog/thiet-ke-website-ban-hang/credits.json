@@ -1,26 +1,26 @@
 {
  "a1": {
-  "author": "Dream Labs (ảnh AI)",
-  "page": "https://dreamlabs.vn/",
-  "site": "ComfyUI · Z-Image Turbo",
-  "ai": true,
-  "w": 3840,
-  "h": 2373
+  "author": "Kampus Production",
+  "page": "https://www.pexels.com/photo/7857523/",
+  "site": "Pexels",
+  "src": "https://images.pexels.com/photos/7857523/pexels-photo-7857523.jpeg",
+  "w": 6016,
+  "h": 4016
  },
  "a2": {
-  "author": "Dream Labs (ảnh AI)",
-  "page": "https://dreamlabs.vn/",
-  "site": "ComfyUI · Z-Image Turbo",
-  "ai": true,
-  "w": 3840,
-  "h": 2373
+  "author": "Duc Nguyen",
+  "page": "https://www.pexels.com/photo/33411898/",
+  "site": "Pexels",
+  "src": "https://images.pexels.com/photos/33411898/pexels-photo-33411898.jpeg",
+  "w": 6576,
+  "h": 4540
  },
  "cover": {
-  "author": "Dream Labs (ảnh AI)",
-  "page": "https://dreamlabs.vn/",
-  "site": "ComfyUI · Z-Image Turbo",
-  "ai": true,
-  "w": 3840,
-  "h": 2373
+  "author": "Kampus Production",
+  "page": "https://www.pexels.com/photo/7857557/",
+  "site": "Pexels",
+  "src": "https://images.pexels.com/photos/7857557/pexels-photo-7857557.jpeg",
+  "w": 5676,
+  "h": 3789
  }
 }

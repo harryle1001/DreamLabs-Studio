@@ -202,7 +202,7 @@ document.addEventListener('click',async e=>{
 });
 
 /* ═════════ NÚT NỔI: icon Zalo cố định góc phải, bấm là mở Zalo (không còn thẻ bật lên) ═════════ */
-});
+function setFab(){}
 
 /* ═════════ CLICK TOÀN TRANG: data-pick + anchor (capture, chạy trước kit) ═════════ */
 document.addEventListener('click',e=>{

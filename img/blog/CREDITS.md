@@ -19,36 +19,36 @@
 | [Website thương hiệu xa xỉ tại Việt Nam](https://dreamlabs.vn/blog/website-thuong-hieu-xa-xi-tai-viet-nam/) | a2 | aksinfo7 universe | Pexels | https://www.pexels.com/photo/modern-luxury-villa-with-pool-exterior-at-twilight-30781823/ |
 | [Website thương hiệu xa xỉ tại Việt Nam](https://dreamlabs.vn/blog/website-thuong-hieu-xa-xi-tai-viet-nam/) | cover | Rana Matloob Hussain | Pexels | https://www.pexels.com/photo/luxurious-jewelry-store-interior-with-elegant-display-33257668/ |
 | [Website thương hiệu xa xỉ tại Việt Nam](https://dreamlabs.vn/blog/website-thuong-hieu-xa-xi-tai-viet-nam/) | a1 | Karola G (Kaboompics) | Pexels | https://www.pexels.com/photo/clear-glass-perfume-bottle-on-white-sand-8361539/ |
-| [Thiết kế website bán hàng](https://dreamlabs.vn/blog/thiet-ke-website-ban-hang/) | a1 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Thiết kế website bán hàng](https://dreamlabs.vn/blog/thiet-ke-website-ban-hang/) | a2 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Thiết kế website bán hàng](https://dreamlabs.vn/blog/thiet-ke-website-ban-hang/) | cover | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Website không lên Google](https://dreamlabs.vn/blog/website-khong-len-google/) | a1 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Website không lên Google](https://dreamlabs.vn/blog/website-khong-len-google/) | a2 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Website không lên Google](https://dreamlabs.vn/blog/website-khong-len-google/) | cover | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Đưa doanh nghiệp lên Google Maps](https://dreamlabs.vn/blog/dua-doanh-nghiep-len-google-maps/) | a1 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Đưa doanh nghiệp lên Google Maps](https://dreamlabs.vn/blog/dua-doanh-nghiep-len-google-maps/) | a2 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Đưa doanh nghiệp lên Google Maps](https://dreamlabs.vn/blog/dua-doanh-nghiep-len-google-maps/) | cover | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Cấu trúc landing page bán hàng](https://dreamlabs.vn/blog/cau-truc-landing-page-ban-hang/) | a1 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Cấu trúc landing page bán hàng](https://dreamlabs.vn/blog/cau-truc-landing-page-ban-hang/) | a2 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Cấu trúc landing page bán hàng](https://dreamlabs.vn/blog/cau-truc-landing-page-ban-hang/) | cover | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Bộ nhận diện thương hiệu gồm những gì](https://dreamlabs.vn/blog/bo-nhan-dien-thuong-hieu-gom-nhung-gi/) | a1 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Bộ nhận diện thương hiệu gồm những gì](https://dreamlabs.vn/blog/bo-nhan-dien-thuong-hieu-gom-nhung-gi/) | a2 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Bộ nhận diện thương hiệu gồm những gì](https://dreamlabs.vn/blog/bo-nhan-dien-thuong-hieu-gom-nhung-gi/) | cover | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Thiết kế hồ sơ năng lực công ty](https://dreamlabs.vn/blog/thiet-ke-ho-so-nang-luc-cong-ty/) | a1 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Thiết kế hồ sơ năng lực công ty](https://dreamlabs.vn/blog/thiet-ke-ho-so-nang-luc-cong-ty/) | a2 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Thiết kế hồ sơ năng lực công ty](https://dreamlabs.vn/blog/thiet-ke-ho-so-nang-luc-cong-ty/) | cover | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Video giới thiệu doanh nghiệp](https://dreamlabs.vn/blog/video-gioi-thieu-doanh-nghiep/) | a1 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Video giới thiệu doanh nghiệp](https://dreamlabs.vn/blog/video-gioi-thieu-doanh-nghiep/) | a2 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Video giới thiệu doanh nghiệp](https://dreamlabs.vn/blog/video-gioi-thieu-doanh-nghiep/) | cover | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Kịch bản video ngắn bán hàng](https://dreamlabs.vn/blog/kich-ban-video-ngan-ban-hang/) | a1 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Kịch bản video ngắn bán hàng](https://dreamlabs.vn/blog/kich-ban-video-ngan-ban-hang/) | a2 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Kịch bản video ngắn bán hàng](https://dreamlabs.vn/blog/kich-ban-video-ngan-ban-hang/) | cover | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Chatbot AI tư vấn bán hàng trên website](https://dreamlabs.vn/blog/chatbot-ai-tu-van-ban-hang-tren-website/) | a1 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Chatbot AI tư vấn bán hàng trên website](https://dreamlabs.vn/blog/chatbot-ai-tu-van-ban-hang-tren-website/) | a2 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Chatbot AI tư vấn bán hàng trên website](https://dreamlabs.vn/blog/chatbot-ai-tu-van-ban-hang-tren-website/) | cover | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Chăm sóc khách sau mua tự động](https://dreamlabs.vn/blog/cham-soc-khach-hang-sau-mua-tu-dong/) | a1 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Chăm sóc khách sau mua tự động](https://dreamlabs.vn/blog/cham-soc-khach-hang-sau-mua-tu-dong/) | a2 | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
-| [Chăm sóc khách sau mua tự động](https://dreamlabs.vn/blog/cham-soc-khach-hang-sau-mua-tu-dong/) | cover | Dream Labs (ảnh AI) | ComfyUI · Z-Image Turbo | https://dreamlabs.vn/ |
+| [Thiết kế website bán hàng](https://dreamlabs.vn/blog/thiet-ke-website-ban-hang/) | a1 | Kampus Production | Pexels | https://www.pexels.com/photo/7857523/ |
+| [Thiết kế website bán hàng](https://dreamlabs.vn/blog/thiet-ke-website-ban-hang/) | a2 | Duc Nguyen | Pexels | https://www.pexels.com/photo/33411898/ |
+| [Thiết kế website bán hàng](https://dreamlabs.vn/blog/thiet-ke-website-ban-hang/) | cover | Kampus Production | Pexels | https://www.pexels.com/photo/7857557/ |
+| [Website không lên Google](https://dreamlabs.vn/blog/website-khong-len-google/) | a1 | Sergei Starostin | Pexels | https://www.pexels.com/photo/6466141/ |
+| [Website không lên Google](https://dreamlabs.vn/blog/website-khong-len-google/) | a2 | Diva Plavalaguna | Pexels | https://www.pexels.com/photo/6937932/ |
+| [Website không lên Google](https://dreamlabs.vn/blog/website-khong-len-google/) | cover | SHVETS production | Pexels | https://www.pexels.com/photo/9743168/ |
+| [Đưa doanh nghiệp lên Google Maps](https://dreamlabs.vn/blog/dua-doanh-nghiep-len-google-maps/) | a1 | Margo Evardson | Pexels | https://www.pexels.com/photo/38015230/ |
+| [Đưa doanh nghiệp lên Google Maps](https://dreamlabs.vn/blog/dua-doanh-nghiep-len-google-maps/) | a2 | Faheem Ahamad | Pexels | https://www.pexels.com/photo/40407949/ |
+| [Đưa doanh nghiệp lên Google Maps](https://dreamlabs.vn/blog/dua-doanh-nghiep-len-google-maps/) | cover | Margarita K | Pexels | https://www.pexels.com/photo/35981266/ |
+| [Cấu trúc landing page bán hàng](https://dreamlabs.vn/blog/cau-truc-landing-page-ban-hang/) | a1 | Tima Miroshnichenko | Pexels | https://www.pexels.com/photo/6612235/ |
+| [Cấu trúc landing page bán hàng](https://dreamlabs.vn/blog/cau-truc-landing-page-ban-hang/) | a2 | KATRIN BOLOVTSOVA | Pexels | https://www.pexels.com/photo/4049424/ |
+| [Cấu trúc landing page bán hàng](https://dreamlabs.vn/blog/cau-truc-landing-page-ban-hang/) | cover | Tima Miroshnichenko | Pexels | https://www.pexels.com/photo/6614748/ |
+| [Bộ nhận diện thương hiệu gồm những gì](https://dreamlabs.vn/blog/bo-nhan-dien-thuong-hieu-gom-nhung-gi/) | a1 | Леся Терехова | Pexels | https://www.pexels.com/photo/9421350/ |
+| [Bộ nhận diện thương hiệu gồm những gì](https://dreamlabs.vn/blog/bo-nhan-dien-thuong-hieu-gom-nhung-gi/) | a2 | PNW Production | Pexels | https://www.pexels.com/photo/9218540/ |
+| [Bộ nhận diện thương hiệu gồm những gì](https://dreamlabs.vn/blog/bo-nhan-dien-thuong-hieu-gom-nhung-gi/) | cover | Kaboompics.com | Pexels | https://www.pexels.com/photo/4466116/ |
+| [Thiết kế hồ sơ năng lực công ty](https://dreamlabs.vn/blog/thiet-ke-ho-so-nang-luc-cong-ty/) | a1 | Galib Rahman Nadim | Pexels | https://www.pexels.com/photo/39351225/ |
+| [Thiết kế hồ sơ năng lực công ty](https://dreamlabs.vn/blog/thiet-ke-ho-so-nang-luc-cong-ty/) | a2 | Mikhail Nilov | Pexels | https://www.pexels.com/photo/8730981/ |
+| [Thiết kế hồ sơ năng lực công ty](https://dreamlabs.vn/blog/thiet-ke-ho-so-nang-luc-cong-ty/) | cover | Ron Lach | Pexels | https://www.pexels.com/photo/10347136/ |
+| [Video giới thiệu doanh nghiệp](https://dreamlabs.vn/blog/video-gioi-thieu-doanh-nghiep/) | a1 | Ben Khatry | Pexels | https://www.pexels.com/photo/36917952/ |
+| [Video giới thiệu doanh nghiệp](https://dreamlabs.vn/blog/video-gioi-thieu-doanh-nghiep/) | a2 | Orlando Allo | Pexels | https://www.pexels.com/photo/8770513/ |
+| [Video giới thiệu doanh nghiệp](https://dreamlabs.vn/blog/video-gioi-thieu-doanh-nghiep/) | cover | MENG MEDIA | Pexels | https://www.pexels.com/photo/38383640/ |
+| [Kịch bản video ngắn bán hàng](https://dreamlabs.vn/blog/kich-ban-video-ngan-ban-hang/) | a1 | John Diez | Pexels | https://www.pexels.com/photo/7578518/ |
+| [Kịch bản video ngắn bán hàng](https://dreamlabs.vn/blog/kich-ban-video-ngan-ban-hang/) | a2 | Ashford Marx | Pexels | https://www.pexels.com/photo/5607796/ |
+| [Kịch bản video ngắn bán hàng](https://dreamlabs.vn/blog/kich-ban-video-ngan-ban-hang/) | cover | Kampus Production | Pexels | https://www.pexels.com/photo/7514815/ |
+| [Chatbot AI tư vấn bán hàng trên website](https://dreamlabs.vn/blog/chatbot-ai-tu-van-ban-hang-tren-website/) | a1 | Max Vakhtbovych | Pexels | https://www.pexels.com/photo/13068378/ |
+| [Chatbot AI tư vấn bán hàng trên website](https://dreamlabs.vn/blog/chatbot-ai-tu-van-ban-hang-tren-website/) | a2 | Ron Lach | Pexels | https://www.pexels.com/photo/8681899/ |
+| [Chatbot AI tư vấn bán hàng trên website](https://dreamlabs.vn/blog/chatbot-ai-tu-van-ban-hang-tren-website/) | cover | Max Vakhtbovych | Pexels | https://www.pexels.com/photo/6969830/ |
+| [Chăm sóc khách sau mua tự động](https://dreamlabs.vn/blog/cham-soc-khach-hang-sau-mua-tu-dong/) | a1 | Betül Üstün | Pexels | https://www.pexels.com/photo/37539928/ |
+| [Chăm sóc khách sau mua tự động](https://dreamlabs.vn/blog/cham-soc-khach-hang-sau-mua-tu-dong/) | a2 | Rahime Gül | Pexels | https://www.pexels.com/photo/29859712/ |
+| [Chăm sóc khách sau mua tự động](https://dreamlabs.vn/blog/cham-soc-khach-hang-sau-mua-tu-dong/) | cover | Ron Lach | Pexels | https://www.pexels.com/photo/8429800/ |
 | [Website doanh nghiệp cần những trang gì](https://dreamlabs.vn/blog/website-doanh-nghiep-can-nhung-trang-gi/) | a2 | Christina Morillo | Pexels | https://www.pexels.com/photo/1181310/ |
 | [Website doanh nghiệp cần những trang gì](https://dreamlabs.vn/blog/website-doanh-nghiep-can-nhung-trang-gi/) | cover | picjumbo.com | Pexels | https://www.pexels.com/photo/196644/ |
 | [Website doanh nghiệp cần những trang gì](https://dreamlabs.vn/blog/website-doanh-nghiep-can-nhung-trang-gi/) | a1 | Kaboompics.com | Pexels | https://www.pexels.com/photo/7680058/ |
