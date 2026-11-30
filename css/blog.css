@@ -296,3 +296,18 @@ body.bl{overflow-x:clip}
 .bl-pager{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s2);margin-top:var(--s6)}
 .bl-pager button{min-width:var(--hit);padding:0}
 .bl-card[hidden]{display:none}
+
+/* nút Zalo nổi góc phải (giống trang chủ) */
+.fab{position:fixed;right:max(var(--s3),env(safe-area-inset-right,0px));bottom:max(var(--s3),env(safe-area-inset-bottom,0px));z-index:45;display:flex;align-items:center;gap:var(--s2);
+  border-radius:50%;transition:transform var(--d3) var(--ease)}
+.fab-z{display:block;width:var(--t3h);height:var(--t3h);border-radius:50%;box-shadow:0 var(--s2) var(--s4) calc(var(--s2)*-1) rgba(0,40,120,.45)}
+.fab::before{content:"";position:absolute;right:0;bottom:0;width:var(--t3h);height:var(--t3h);border-radius:50%;border:2px solid #0068FF;opacity:0;pointer-events:none;animation:fab-ping var(--d6) var(--ease) 3 var(--d5)}
+@keyframes fab-ping{0%{opacity:var(--op-major);transform:scale(1)}100%{opacity:0;transform:scale(1.62)}}
+.fab:hover{transform:translateY(calc(var(--s0)*-1))}
+.fab:focus-visible{outline:2px solid var(--accent);outline-offset:var(--s0)}
+.fab-tip{padding:var(--s1) var(--s3);border-radius:999px;background:var(--paper);color:var(--ink);border:1px solid var(--line);font-size:var(--t0h);white-space:nowrap;
+  box-shadow:0 var(--s2) var(--s4) calc(var(--s2)*-1) var(--shadow);opacity:0;transform:translateX(var(--s2));pointer-events:none;transition:opacity var(--d2) var(--ease),transform var(--d3) var(--ease)}
+.fab-tip b{font-weight:600;color:#0068FF}
+@media (hover:hover){.fab:hover .fab-tip,.fab:focus-visible .fab-tip{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.fab::before{display:none}}
+@media (max-width:860px){.fab{right:max(var(--s2),env(safe-area-inset-right,0px));bottom:max(var(--s2),env(safe-area-inset-bottom,0px))}}

@@ -201,21 +201,7 @@ document.addEventListener('click',async e=>{
   b.textContent=ok?T('Đã chép'):T('Đã bôi chọn');setTimeout(()=>{b.textContent=label;delete b.dataset.busy},1618);
 });
 
-/* ═════════ NÚT NỔI ═════════ */
-const fab=$('#fab'),fabBtn=$('#fabBtn'),fabCard=$('#fabCard');
-function setFab(open){if(!fab||fab.classList.contains('open')===open)return;fab.classList.toggle('open',open);fabBtn.setAttribute('aria-expanded',String(open));fabCard.inert=!open}
-safe('fab',()=>{
-  if(!fab)return;fabCard.hidden=false;fabCard.inert=true;
-  fabBtn.addEventListener('click',()=>setFab(!fab.classList.contains('open')));
-  document.addEventListener('pointerdown',e=>{if(fab.classList.contains('open')&&!fab.contains(e.target))setFab(false)});
-  if(ST){let past=false,atEnd=false;const upd=()=>{fab.classList.toggle('show',past&&!atEnd);if(!past||atEnd)setFab(false)};
-    const a=s=>{past=s.progress>0;upd()},b=s=>{atEnd=s.progress>0;upd()};
-    ST.create({start:()=>innerHeight*.618,end:'max',onToggle:a,onUpdate:a,onRefresh:a});
-    const c=$('#lien-he');if(c)ST.create({trigger:c,start:'top 61.8%',end:'max',onToggle:b,onUpdate:b,onRefresh:b});
-  }else fab.classList.add('show');
-  /* điện thoại: cuộn xuống thì tạm ẩn để không che mẫu, cuộn lên hoặc dừng thì hiện lại */
-  let ly=scrollY,tm=0;addEventListener('scroll',()=>{const y=scrollY,dn=y>ly+4,up=y<ly-4;if(dn||up){fab.classList.toggle('away',dn);ly=y}
-    clearTimeout(tm);tm=setTimeout(()=>fab.classList.remove('away'),900)},{passive:true});
+/* ═════════ NÚT NỔI: icon Zalo cố định góc phải, bấm là mở Zalo (không còn thẻ bật lên) ═════════ */
 });
 
 /* ═════════ CLICK TOÀN TRANG: data-pick + anchor (capture, chạy trước kit) ═════════ */

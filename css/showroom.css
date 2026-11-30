@@ -171,11 +171,7 @@
 
 /* nút Zalo nổi trên điện thoại: tròn nhỏ, chừa vùng an toàn, ẩn khi đang cuộn xuống */
 @media (max-width:860px){
-  .fab{right:max(12px,env(safe-area-inset-right,0px));bottom:max(12px,env(safe-area-inset-bottom,0px))}
-  .fab-btn{width:48px;height:48px;padding:0;justify-content:center}
-  .fab-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-  .fab-btn::before{width:48px;height:48px}
-  .fab.show.away:not(.open){transform:translateY(calc(100% + 24px))}
+  .fab{right:max(var(--s2),env(safe-area-inset-right,0px));bottom:max(var(--s2),env(safe-area-inset-bottom,0px))}
   .foot-bot{padding-right:64px}
 }
 

@@ -152,10 +152,11 @@ ${main}
   <nav aria-label="Dịch vụ"><b>Dịch vụ</b>${CATS.map(c=>`<a href="${svcHref(c.id,up)}">${esc((pageFor(c.id)||{}).short||c.name)}</a>`).join('')}${HUBS.filter(p=>!p.cat_id).map(p=>`<a href="${up}${p.slug}/">${esc(p.short||p.h1)}</a>`).join('')}</nav>
   <nav aria-label="Khám phá"><b>Khám phá</b><a href="${up}#mau-gia">Mẫu &amp; giá</a><a href="${up}bang-gia/">Bảng giá, tự tính giá, hỏi đáp</a><a href="${up}lab/">Lab: demo tương tác</a><a href="${up}giai-phap-theo-nganh/">Giải pháp theo ngành</a><a href="${up}blog/">Tất cả bài viết</a></nav>
   <nav aria-label="Bài viết"><b>Bài viết</b>${POSTS.slice(0,6).map(p=>`<a href="${up}blog/${p.slug}/">${esc(p.short||p.h1)}</a>`).join('')}<a href="${up}blog/">Tất cả bài viết</a></nav>
-  <div><b>Liên hệ</b><a href="tel:+84${PHONE.replace(/\D/g,'').replace(/^0/,'')}">Gọi ${esc(PHONE)}</a>${EMAIL?`<span class="sel">${esc(EMAIL)}</span>`:''}<a href="${ZALO}" target="_blank" rel="noopener">Nhắn Zalo</a><span>T2–T7 · 8:30–18:00</span><span>TP. Hồ Chí Minh</span></div>
+  <div><b>Liên hệ</b>${EMAIL?`<span class="sel">${esc(EMAIL)}</span>`:''}<a href="${ZALO}" target="_blank" rel="noopener">Nhắn Zalo</a><span>T2–T7 · 8:30–18:00</span><span>TP. Hồ Chí Minh</span></div>
  </div>
  <div class="bl-wrap bl-foot-bot"><span>© 2026 Dream Labs</span><a href="${up}">dreamlabs.vn</a></div>
 </footer>
+<a class="fab" href="${ZALO}" target="_blank" rel="noopener" aria-label="Nhắn Zalo ${esc(PHONE)}"><span class="fab-tip" aria-hidden="true">Zalo <b>${esc(PHONE)}</b></span><svg class="fab-z" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#0068FF"/><path fill="#fff" d="M24 10.5c-8.6 0-15.5 5.9-15.5 13.2 0 4.2 2.3 7.9 5.9 10.3l-1.3 5.3 6-3.1c1.6.4 3.2.6 4.9.6 8.6 0 15.5-5.9 15.5-13.1S32.6 10.5 24 10.5z"/><text x="24" y="27.6" text-anchor="middle" font-family="Be Vietnam Pro,Arial,sans-serif" font-weight="700" font-size="10" fill="#0068FF">Zalo</text></svg></a>
 <script>(function(){var c=document.querySelector('.bl-toc details');if(c&&innerWidth<1024)c.open=false;var r=document.documentElement,m=matchMedia('(prefers-color-scheme: dark)');function d(){return r.dataset.theme?r.dataset.theme==='dark':m.matches}
 document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.setAttribute('aria-pressed',String(d()));b.addEventListener('click',function(){var t=d()?'light':'dark';r.dataset.theme=t;try{localStorage.setItem('dl-theme',t)}catch(e){}b.setAttribute('aria-pressed',String(t==='dark'))})})})();</script>
 </body>
