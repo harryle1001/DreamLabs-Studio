@@ -78,9 +78,7 @@ h2{font-size:clamp(42px,7.4vw,110px)}
 .mn a span{font:400 10px var(--fm);letter-spacing:.1em}
 @media(max-width:900px){.hd nav{display:none}.mb{display:inline-flex}}
 /* đồng hồ */
-.wt{display:block;height:100%;width:auto;overflow:visible}
-.wt .hh,.wt .hm,.wt .hs,.wt .hg{transform-box:view-box;transform-origin:150px 210px}
-.wt .s6{transform-origin:150px 258px}
+.wt{display:block;height:100%;width:auto;aspect-ratio:3/4;object-fit:cover;background:#d9d9d4}
 .gw{transform-box:fill-box;transform-origin:center;animation:sp 60s linear infinite}
 @keyframes sp{to{transform:rotate(360deg)}}
 /* hero */
@@ -383,43 +381,21 @@ try{parent!==window&&parent.postMessage({wkDemo:H.dataset.slug},'*')}catch(e){}
 const MET={st:['#f6f6f4','#9a9a96','#deded9','Thép không gỉ'],ti:['#b6b6b1','#5c5c59','#8c8c88','Titan cấp 5'],dlc:['#4c4c4c','#0c0c0c','#2b2b2b','Thép phủ DLC đen'],wg:['#ffffff','#bdbdb7','#efefeb','Vàng trắng 18K']};
 const ST=[['Da bê đen','#151515'],['Nubuck xám','#8a8a85'],['Vòng thép','#cfcfca']];
 const W=[
- {r:'OR-01',n:'Kinh Tuyến',g:'Ba kim',m:'st',dl:'#efefea',ix:0,cp:'ss',d:'39,5',t:'9,8',wr:'50 m',p:42e7,x:'Chiếc đầu tiên của nhà. Mặt số bạc phun cát, cọc số thép đánh bóng, kim giây nhỏ ở vị trí 6 giờ.'},
+ {r:'OR-01',n:'Kinh Tuyến',g:'Ba kim',m:'st',dl:'#efefea',ix:0,cp:'ss',d:'39,5',t:'9,8',wr:'50 m',p:42e7,x:'Chiếc đầu tiên của nhà. Mặt số bạc vân tia, cọc số La Mã xanh thép, vỏ thép đánh bóng.'},
  {r:'OR-02',n:'Dạ Khúc',g:'Ba kim',m:'dlc',dl:'#0d0d0d',ix:2,cp:'',d:'39,5',t:'9,8',wr:'50 m',p:468e6,x:'Bản đen toàn phần. Vỏ phủ DLC, mặt số men đen, chấm giờ phủ dạ quang, kim giây trung tâm màu đỏ.'},
  {r:'OR-03',n:'Tuần Trăng',g:'Phức tạp',m:'st',dl:'#3a3a38',ix:0,cp:'mo',d:'40',t:'10,9',wr:'30 m',p:76e7,x:'Lịch tuần trăng chính xác 122 năm mới lệch một ngày. Đĩa trăng bằng bạc khắc tay.'},
  {r:'OR-04',n:'Bấm Giờ',g:'Phức tạp',m:'st',dl:'#f1f1ec',ix:0,cp:'ch',d:'41',t:'12,4',wr:'100 m',p:89e7,x:'Chronograph bánh xe cột, hai mặt phụ đối xứng 3 và 9 giờ. Nút bấm êm, dứt khoát.'},
  {r:'OR-05',n:'Hai Múi Giờ',g:'Phức tạp',m:'ti',dl:'#101010',ix:1,cp:'gm',d:'40',t:'10,6',wr:'100 m',p:68e7,x:'Kim GMT đầu đỏ chỉ giờ nhà. Vỏ titan nhẹ, dành cho người sống giữa hai múi giờ.'},
  {r:'OR-06',n:'Lồng Xoay',g:'Đại phức tạp',m:'wg',dl:'#e6e6e1',ix:0,cp:'tb',d:'41',t:'11,2',wr:'30 m',p:0,x:'Tourbillon một phút lộ ở vị trí 6 giờ. Mỗi năm làm ba chiếc, theo đơn riêng.'}];
 let uid=0;const TAU=Math.PI*2;
-const watch=(w,si)=>{const u='w'+(uid++),M=MET[w.m],n=parseInt(w.dl.slice(1,3),16),lt=n>120,fg=lt?'#0b0b0b':'#ededea',s=ST[si],stl=si===2;let o='';
- const pol=(r,a)=>[(150+r*Math.sin(a)).toFixed(1),(210-r*Math.cos(a)).toFixed(1)];
- for(let i=0;i<60;i++){const a=i/60*TAU,b=i%5===0;o+=`<path d="M${pol(98,a)}L${pol(b?92:95,a)}" stroke="${fg}" stroke-width="${b?1.2:.5}" opacity="${b?1:.6}"/>`}
- for(let i=0;i<12;i++){const a=i/12*TAU,sk=(w.cp==='ss'||w.cp==='mo'||w.cp==='tb')&&i===6||w.cp==='ch'&&(i===3||i===9)||w.cp==='gm'&&i===3;if(sk)continue;
-  if(w.ix===2)o+=`<circle cx="${pol(82,a)[0]}" cy="${pol(82,a)[1]}" r="${i%3?2.6:4}" fill="${fg}"/>`;
-  else if(w.ix===1&&i%3===0)o+=`<text x="${pol(78,a)[0]}" y="${+pol(78,a)[1]+6}" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-weight="500" font-size="17" fill="${fg}">${i||12}</text>`;
-  else o+=`<path d="M${pol(88,a)}L${pol(i?74:70,a)}" stroke="${fg}" stroke-width="${i?3:5}" stroke-linecap="butt"/>`}
- const sub=(cx,cy,r)=>{let t=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${w.cp==='ch'?'#0e0e0e':'none'}" stroke="${fg}" stroke-width=".6" opacity="${w.cp==='ch'?1:.7}"/>`;const c=w.cp==='ch'?'#ededea':fg;for(let i=0;i<12;i++){const a=i/12*TAU;t+=`<path d="M${(cx+r*.92*Math.sin(a)).toFixed(1)} ${(cy-r*.92*Math.cos(a)).toFixed(1)}L${(cx+r*.76*Math.sin(a)).toFixed(1)} ${(cy-r*.76*Math.cos(a)).toFixed(1)}" stroke="${c}" stroke-width=".7"/>`}return t};
- let cp='';
- if(w.cp==='ss')cp=sub(150,258,24)+`<g class="hs s6" style="transform:rotate(222deg)"><path d="M150 264V238" stroke="${fg}" stroke-width="1.4"/><circle cx="150" cy="258" r="2" fill="${fg}"/></g>`;
- if(w.cp==='ch')cp=sub(110,210,23)+sub(190,210,23)+`<path d="M110 210V192M190 210l12-12" stroke="#ededea" stroke-width="1.3"/><circle cx="110" cy="210" r="1.8" fill="#ededea"/><circle cx="190" cy="210" r="1.8" fill="#ededea"/>`;
- if(w.cp==='mo')cp=`<clipPath id="${u}m"><path d="M118 266a32 32 0 0 1 64 0z"/></clipPath><g clip-path="url(#${u}m)"><rect x="110" y="226" width="80" height="44" fill="#0b0b0b"/><circle cx="141" cy="262" r="15" fill="#e9e9e5"/><circle cx="136" cy="257" r="3" fill="#cfcfca"/><circle cx="146" cy="266" r="2" fill="#cfcfca"/><circle cx="168" cy="246" r="1" fill="#fff"/><circle cx="176" cy="258" r=".8" fill="#fff"/><circle cx="160" cy="258" r=".6" fill="#fff"/></g><path d="M118 266a32 32 0 0 1 64 0z" fill="none" stroke="${fg}" stroke-width=".8"/>`;
- if(w.cp==='tb')cp=`<circle cx="150" cy="256" r="29" fill="#0b0b0b" stroke="${M[1]}" stroke-width="2"/><g class="gw"><circle cx="150" cy="256" r="27" fill="none"/><circle cx="150" cy="256" r="21" fill="none" stroke="#d8d8d3" stroke-width="1.6"/><path d="M150 235v42M131.800 266.500l36.400-21M131.800 245.500l36.400 21" stroke="#d8d8d3" stroke-width="1.2"/><circle cx="150" cy="256" r="9" fill="none" stroke="#d8d8d3" stroke-width=".8"/></g><path d="M121 256h58" stroke="${M[0]}" stroke-width="5" stroke-linecap="round"/><circle cx="150" cy="256" r="2.6" fill="#e0401c"/>`;
- if(w.cp==='gm')cp=`<rect x="213" y="201" width="20" height="18" rx="1.5" fill="#f1f1ec"/><text x="223" y="214.500" text-anchor="middle" font-family="Space Mono,monospace" font-size="11" fill="#0b0b0b">16</text><g class="hg" style="transform:rotate(128deg)"><path d="M150 210V128" stroke="#e0401c" stroke-width="1.4"/><path d="M145 132l5-11 5 11z" fill="#e0401c"/></g>`;
- const band=(y1,y2)=>{const a=y1<y2?[112,116]:[116,112],d=`M${a[0]} ${Math.min(y1,y2)}H${300-a[0]}L${300-a[1]} ${Math.max(y1,y2)}H${a[1]}z`;let t=`<path d="${d}" fill="${stl?`url(#${u}c)`:s[1]}"/>`;
-  if(stl){for(let y=Math.min(y1,y2)+8;y<Math.max(y1,y2);y+=13)t+=`<path d="M113 ${y}h74" stroke="#55554f" stroke-width="1" opacity=".7"/>`;t+=`<path d="M136 ${Math.min(y1,y2)}V${Math.max(y1,y2)}M164 ${Math.min(y1,y2)}V${Math.max(y1,y2)}" stroke="#55554f" stroke-width=".8" opacity=".6"/>`}
-  else t+=`<path d="M${a[0]+6} ${Math.min(y1,y2)}L${a[1]+6} ${Math.max(y1,y2)}M${300-a[0]-6} ${Math.min(y1,y2)}L${300-a[1]-6} ${Math.max(y1,y2)}" stroke="#fff" stroke-width=".8" stroke-dasharray="3 3" opacity=".3"/>`;return t};
- return `<svg class="wt" viewBox="0 0 300 420" role="img" aria-label="Đồng hồ ${w.r} ${w.n}"><defs>
- <linearGradient id="${u}c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${M[0]}"/><stop offset=".5" stop-color="${M[1]}"/><stop offset="1" stop-color="${M[2]}"/></linearGradient>
- <linearGradient id="${u}b" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="${M[0]}"/><stop offset=".5" stop-color="${M[1]}"/><stop offset="1" stop-color="${M[2]}"/></linearGradient>
- <radialGradient id="${u}d" cx=".4" cy=".3" r=".9"><stop offset="0" stop-color="${shade(w.dl,lt?.3:.12)}"/><stop offset="1" stop-color="${shade(w.dl,-.2)}"/></radialGradient></defs>
- ${band(0,96)}${band(420,324)}<path d="M98 112l12-30h80l12 30zM98 308l12 30h80l12-30z" fill="url(#${u}c)"/>
- <rect x="264" y="198" width="16" height="24" rx="3" fill="url(#${u}c)"/><path d="M270 199v22M275 199v22" stroke="#000" stroke-width=".6" opacity=".4"/>
- ${w.cp==='ch'?`<rect x="252" y="150" width="14" height="18" rx="2" transform="rotate(28 259 159)" fill="url(#${u}c)"/><rect x="252" y="252" width="14" height="18" rx="2" transform="rotate(-28 259 261)" fill="url(#${u}c)"/>`:''}
- <circle cx="150" cy="210" r="119" fill="url(#${u}c)"/><circle cx="150" cy="210" r="109" fill="url(#${u}b)"/><circle cx="150" cy="210" r="101" fill="url(#${u}d)" stroke="#000" stroke-opacity=".4"/>
- <path d="M150 210L62 160A101 101 0 0 1 150 109zM150 210l88 50a101 101 0 0 1-88 51z" fill="#fff" opacity="${lt?.16:.04}"/>
- ${o}<text x="150" y="170" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-weight="500" font-size="8.5" letter-spacing="2.4" fill="${fg}">ORVANTHE</text>${cp}
- <g class="hh" style="transform:rotate(304deg)"><path d="M145.500 218L150 154l4.500 64z" fill="${fg}"/></g><g class="hm" style="transform:rotate(49deg)"><path d="M146.800 220L150 122l3.200 98z" fill="${fg}"/></g>
- ${w.cp==='ss'?'':`<g class="hs" style="transform:rotate(222deg)"><path d="M150 236V116" stroke="#e0401c" stroke-width="1.2"/></g>`}<circle cx="150" cy="210" r="4" fill="${w.cp==='ss'?fg:'#e0401c'}"/><circle cx="150" cy="210" r="1.4" fill="${w.dl}"/>
- <path d="M70 168A90 90 0 0 1 180 124" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity=".06"/></svg>`};
+/* ảnh chụp thật cho từng tham chiếu (Pexels, xem img/demo/CREDITS.md) */
+const IM=[['../img/demo/orvanthe/kinh-tuyen',[640,1280,1920],'Đồng hồ thép mặt số bạc, cọc số La Mã, dây lưới thép trên nền vải trắng'],
+ ['../img/demo/velquist/co-tay',[640,1280,1920],'Đồng hồ mặt số đen trên cổ tay, dây da'],
+ ['../img/demo/orvanthe/tuan-trang',[640,1280,1920],'Cận mặt số bạc có lịch ngày, tháng và ô tuần trăng, kim xanh'],
+ ['../img/demo/marcenne/chrono-xam',[640,1280],'Đồng hồ chronograph mặt số trắng, vỏ thép, dây da đen'],
+ ['../img/demo/ostrel/den',[640,1280,1920],'Đồng hồ mặt số đen, dây đen trên nền đen'],
+ ['../img/demo/orvanthe/long-xoay',[640,1280,1920],'Đồng hồ lộ máy, mặt số khắc guilloché, ảnh đen trắng']];
+const watch=(w,si,eager)=>{const [b,ws,a]=IM[W.indexOf(w)];return `<img class="wt" src="${b}-1280.webp" srcset="${ws.map(x=>b+'-'+x+'.webp '+x+'w').join(', ')}" sizes="(max-width:899px) 80vw, 560px" width="960" height="1280" alt="${a}" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async" draggable="false">`};
 /* giờ thật */
 const pad=n=>String(n).padStart(2,'0');let live=[];
 const tick=()=>{const d=new Date(),s=d.getSeconds()+(RM?0:d.getMilliseconds()/1e3),m=d.getMinutes()+s/60,h=d.getHours()%12+m/60,t=pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds());
@@ -427,7 +403,7 @@ const tick=()=>{const d=new Date(),s=d.getSeconds()+(RM?0:d.getMilliseconds()/1e
  if(hc._v!==0){RS.style.transform='rotate('+(s*6).toFixed(2)+'deg)';RN.style.transform='rotate('+(m*6).toFixed(2)+'deg)'}
  live.forEach(e=>{if(!e.isConnected||e._v===0)return;const R=(c,a)=>{const x=$(c,e);if(x)x.style.transform='rotate('+a.toFixed(2)+'deg)'};R('.hh',h*30);R('.hm',m*6);R('.hs',s*6);R('.hg',(d.getHours()+m/60)*15)})};
 const setLive=()=>{live=$$('#hw,#sa,#qvc .qa')};
-$('#hw').innerHTML=watch(W[0],0);
+$('#hw').innerHTML=watch(W[0],0,1);
 /* hero: vành phút + mống mắt mở mặt số */
 const cl=v=>v<0?0:v>1?1:v,MO=!RM,MQ=matchMedia('(min-width:900px)'),hero=$('.hero'),hc=$('.hc'),hl=$('.hl'),hr=$('#hr'),hx=$('.hx'),hi=$('#hi');
 {let d='',n='';for(let i=0;i<60;i++){const a=i/60*TAU,c=Math.sin(a),s=-Math.cos(a),b=i%5?92.5:89;d+=`M${(100+96*c).toFixed(1)} ${(100+96*s).toFixed(1)}L${(100+b*c).toFixed(1)} ${(100+b*s).toFixed(1)}`;if(i%5<1)n+=`<text x="${(100+83*c).toFixed(1)}" y="${(101.5+83*s).toFixed(1)}">${pad(i||60)}</text>`}

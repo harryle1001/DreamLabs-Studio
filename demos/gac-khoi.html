@@ -97,8 +97,8 @@ nav{display:flex;gap:26px}nav a{position:relative;padding:10px 0}nav a::after{co
 .pc:last-child{border-right:0}
 .pc:hover{background:var(--paper2)}
 .pc .no{position:absolute;top:16px;right:16px}
-.pc .bag{width:61.8%;margin:var(--s3) auto var(--s4);transition:transform var(--d4) var(--ease)}
-.pc:hover .bag{transform:translateY(-10px) rotate(-3deg)}
+.pc .bag{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;margin:var(--s3) 0 var(--s4);transition:transform var(--d4) var(--ease)}
+.pc:hover .bag{transform:translateY(-6px)}
 .pc h3{font-size:33px;line-height:1.2}
 .pc .note{color:rgba(31,22,18,.72);font-size:14px;margin:10px 0 16px;min-height:3.3em}
 .lv{display:flex;gap:4px;align-items:center;margin-bottom:16px}.lv i{width:16px;height:8px;border:1.5px solid var(--ink)}.lv i.on{background:var(--ink)}.lv span{margin-left:8px;font-size:11px}
@@ -107,7 +107,7 @@ nav{display:flex;gap:26px}nav a{position:relative;padding:10px 0}nav a::after{co
 .add{width:48px;height:48px;border:2px solid var(--ink);background:var(--ember);color:var(--paper);font-size:22px;line-height:1;transition:transform var(--d2) var(--ease),background var(--d2)}
 .add:hover{transform:rotate(90deg);background:var(--ink)}
 @media(max-width:1000px){.grid{grid-template-columns:1fr 1fr}.pc:nth-child(2){border-right:0}.pc:nth-child(-n+2){border-bottom:2px solid var(--ink)}}
-@media(max-width:560px){.grid{grid-template-columns:1fr}.pc{border-right:0;border-bottom:2px solid var(--ink)}.pc:last-child{border-bottom:0}.pc .bag{width:42%}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.pc{border-right:0;border-bottom:2px solid var(--ink)}.pc:last-child{border-bottom:0}.pc .bag{aspect-ratio:16/10}}
 /* đường cong rang */
 .roast{background:var(--ink);color:var(--paper);background-image:linear-gradient(rgba(241,233,218,.07) 1px,transparent 1px);background-size:100% 42px}
 .roast .sh h2 em{color:var(--kraft)}
@@ -371,12 +371,12 @@ document.documentElement.classList.add('js');if(parent!==window)document.documen
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 /* sản phẩm */
 const P=[
- {n:'Cầu Đất',t:'Arabica · Washed',c:'#1F1612',a:'#E4572E',note:'Cam vàng, mật ong, hậu trà. Chua thanh, sạch vị.',lv:2,p:185000},
- {n:'Khe Sanh',t:'Arabica · Honey',c:'#8C4A2F',a:'#F1E9DA',note:'Mận chín, đường nâu, thân vừa. Ngọt kéo dài.',lv:3,p:195000},
- {n:'Đắk Mil',t:'Fine Robusta',c:'#3E4A3C',a:'#C9A27A',note:'Ca cao, hạt điều rang, đậm mà không gắt.',lv:4,p:145000},
- {n:'Gác Số 3',t:'Blend 60/40',c:'#E4572E',a:'#1F1612',note:'Sô-cô-la đen, caramel. Sinh ra cho espresso và sữa.',lv:4,p:165000}];
+ {n:'Cầu Đất',t:'Arabica · Washed',im:'22679455',ia:'Hai bàn tay nâng nắm hạt cà phê vừa rang',note:'Cam vàng, mật ong, hậu trà. Chua thanh, sạch vị.',lv:2,p:185000},
+ {n:'Khe Sanh',t:'Arabica · Honey',im:'37540260',ia:'Hạt cà phê rang trong khay làm nguội',note:'Mận chín, đường nâu, thân vừa. Ngọt kéo dài.',lv:3,p:195000},
+ {n:'Đắk Mil',t:'Fine Robusta',im:'6079719',ia:'Hạt cà phê rang đậm trên khay thép',note:'Ca cao, hạt điều rang, đậm mà không gắt.',lv:4,p:145000},
+ {n:'Gác Số 3',t:'Blend 60/40',im:'35283349',ia:'Bàn tay cầm nắm hạt cà phê rang cạnh muỗng lấy mẫu',note:'Sô-cô-la đen, caramel. Sinh ra cho espresso và sữa.',lv:4,p:165000}];
 const vnd=n=>n.toLocaleString('vi-VN')+'đ';
-const bag=p=>`<svg class="bag" viewBox="0 0 200 280" aria-hidden="true"><path d="M30 30h140l10 230a10 10 0 0 1-10 10H30a10 10 0 0 1-10-10z" fill="${p.c}"/><path d="M30 30h140v18H30z" fill="rgba(255,255,255,.12)"/><path d="M30 48h140" stroke="#F1E9DA" stroke-width="1.5" stroke-dasharray="3 4"/><rect x="40" y="84" width="120" height="130" fill="#F1E9DA"/><text x="100" y="124" text-anchor="middle" font-family="Anton,Impact" font-size="${p.n.length>7?24:30}" fill="#1F1612">${p.n.toUpperCase()}</text><path d="M52 136h96" stroke="#1F1612" stroke-width="1.5"/><text x="100" y="154" text-anchor="middle" font-family="Space Mono,monospace" font-size="8" letter-spacing="1" fill="#1F1612">${p.t.toUpperCase()}</text><rect x="52" y="168" width="96" height="30" fill="${p.a==='#F1E9DA'?p.c:p.a}"/><text x="100" y="188" text-anchor="middle" font-family="Anton,Impact" font-size="15" fill="${p.a==='#1F1612'?'#F1E9DA':'#F1E9DA'}">250G</text></svg>`;
+const bag=p=>`<img class="bag" src="../img/photo/ca-phe-${p.im}.webp" alt="${p.ia}" loading="lazy" decoding="async">`;
 $('#grid').innerHTML=P.map((p,i)=>`<article class="pc" data-r style="--i:${i}"><span class="no m">N°0${i+1}</span>${bag(p)}<p class="m" style="color:var(--ember)">${p.t}</p><h3>${p.n}</h3><p class="note">${p.note}</p><div class="lv" aria-label="Mức rang ${p.lv}/5">${[1,2,3,4,5].map(k=>`<i class="${k<=p.lv?'on':''}"></i>`).join('')}<span class="m">Mức rang</span></div><div class="buy"><span class="pr">${vnd(p.p)}</span><button class="add" aria-label="Thêm ${p.n} vào giỏ" data-n="${p.n}">+</button></div></article>`).join('');
 let cn=0,tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2620)};
 $('#grid').addEventListener('click',e=>{const b=e.target.closest('.add');if(!b)return;cn++;const c=$('#cn');c.textContent=cn;c.classList.add('pop');setTimeout(()=>c.classList.remove('pop'),262);toast('Đã thêm '+b.dataset.n+' vào giỏ');});

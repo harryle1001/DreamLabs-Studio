@@ -53,7 +53,7 @@ input{font:inherit;color:inherit}
 @keyframes up{from{transform:translate3d(0,100%,0)}to{transform:none}}
 @keyframes fi{from{opacity:0}to{opacity:1}}
 .hw{position:relative;width:min(100%,420px);margin:0 auto;animation:fi 2s .3s both}
-.hw svg{width:100%;height:auto;filter:drop-shadow(0 40px 60px rgba(0,0,0,.6))}
+.hw img{display:block;width:100%;height:auto;aspect-ratio:5/7;object-fit:cover;box-shadow:0 40px 60px rgba(0,0,0,.6)}
 .ann{position:absolute;font-size:11px;letter-spacing:.08em;color:var(--mut);white-space:nowrap;display:flex;align-items:center;gap:8px;animation:fi 1.6s 1.2s both}
 .ann::before{content:"";width:46px;height:1px;background:var(--acc)}
 .ann.l{right:calc(100% - 20px);flex-direction:row-reverse}.ann.l::before{width:46px}
@@ -66,9 +66,10 @@ input{font:inherit;color:inherit}
 .sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:46px;border-bottom:1px solid var(--line);padding-bottom:20px}
 .cfg{display:grid;gap:30px}
 @media(min-width:960px){.cfg{grid-template-columns:1fr 1fr;gap:5vw;align-items:start}.stg{position:sticky;top:84px}}
-.stg{background:var(--bg2);border:1px solid var(--line);padding:18px;position:relative}
+.stg{background:var(--bg2);border:1px solid var(--line);padding:42px 16px 16px;position:relative}
 .stg::before{content:attr(data-ref);position:absolute;left:14px;top:12px;font-size:11px;letter-spacing:.1em;color:var(--acc)}
-.stg svg{width:100%;height:auto;max-height:66svh;margin:0 auto}
+.stg img{display:block;width:100%;height:auto;aspect-ratio:4/5;max-height:66svh;object-fit:cover;margin:0 auto;transition:opacity .424s}.stg img.o{opacity:.2}
+.stg .cap{display:block;margin-top:10px;font-size:11px;letter-spacing:.06em;color:var(--mut)}
 .row{border-top:1px solid var(--line);padding:18px 0;display:grid;gap:12px}
 .row h3{font:400 11px var(--fb);letter-spacing:.14em;color:var(--mut);display:flex;justify-content:space-between;gap:10px;text-transform:uppercase}
 .row h3 b{color:var(--ink);font-weight:400}
@@ -155,7 +156,7 @@ input{font:inherit;color:inherit}
  <p class="mn" style="margin-bottom:18px">VT-01 · Đồng hồ cơ & trang sức nam · <b>Concept</b></p>
  <div class="hg">
   <h1 class="h1"><span class="a"><span style="--j:0">Thời</span></span><span class="a"><span style="--j:1" class="o">gian</span></span><span class="vh"> trên tay</span></h1>
-  <div class="hw"><svg id="w1" viewBox="0 0 400 560" role="img" aria-label="Đồng hồ Vantrel VT-01, kim chạy theo giờ thật"></svg>
+  <div class="hw"><img id="w1" src="../img/demo/lux-lp-vantrel/dong-ho-den-1280.webp" srcset="../img/demo/lux-lp-vantrel/dong-ho-den-640.webp 640w, ../img/demo/lux-lp-vantrel/dong-ho-den-1280.webp 1280w, ../img/demo/lux-lp-vantrel/dong-ho-den-1920.webp 1920w" sizes="(max-width:959px) 64vw, 420px" width="640" height="896" alt="Đồng hồ ba kim mặt số đen, vỏ thép, dây da nâu đặt trên vải denim" fetchpriority="high" decoding="async">
    <span class="ann a1">Bộ máy cơ tự động</span><span class="ann l a2">Kính sapphire</span><span class="ann a3">Trữ cót 70 giờ</span></div>
   <p class="h1" aria-hidden="true"><span class="a r"><span style="--j:2">trên</span></span><span class="a r"><span style="--j:3" class="o">tay</span></span></p>
  </div>
@@ -164,12 +165,12 @@ input{font:inherit;color:inherit}
 </div></section>
 
 <section class="sec" id="dong-ho"><div class="w">
- <div class="sh"><h2 class="h2" data-r>Phối <span>VT-01</span></h2><p class="mn" data-r>01 / Đồng hồ · kim chạy theo giờ máy bạn</p></div>
+ <div class="sh"><h2 class="h2" data-r>Phối <span>VT-01</span></h2><p class="mn" data-r>01 / Đồng hồ · ảnh chụp mẫu thật</p></div>
  <div class="cfg">
-  <div class="stg" data-ref="VT-01 / 40 MM" data-r><svg id="w2" viewBox="0 0 400 560" role="img" aria-label="Đồng hồ thay đổi theo lựa chọn mặt số, vỏ và dây"></svg></div>
+  <div class="stg" data-ref="VT-01 / 40 MM" data-r><img id="w2" src="../img/demo/lux-lp-vantrel/dong-ho-den-1280.webp" srcset="../img/demo/lux-lp-vantrel/dong-ho-den-640.webp 640w, ../img/demo/lux-lp-vantrel/dong-ho-den-1280.webp 1280w, ../img/demo/lux-lp-vantrel/dong-ho-den-1920.webp 1920w" sizes="(max-width:959px) 100vw, 46vw" width="640" height="896" alt="Ảnh chụp mẫu đồng hồ theo mặt số đang chọn" loading="lazy" decoding="async"><span class="cap" id="w2c">Ảnh chụp mẫu thật theo mặt số. Vỏ và dây: xem tận tay tại boutique.</span></div>
   <div>
    <div class="row" data-r><h3>Mặt số <b id="ndial"></b></h3><div class="ch" id="gD">
-    <button type="button" data-v="den"><i class="sw" style="background:#15181A"></i>Đen than</button><button type="button" data-v="reu"><i class="sw" style="background:#3E4B3A"></i>Xanh rêu</button><button type="button" data-v="kem"><i class="sw" style="background:#E8E0CE"></i>Kem</button><button type="button" data-v="thep"><i class="sw" style="background:#2F4A62"></i>Xanh thép</button></div></div>
+    <button type="button" data-v="den"><i class="sw" style="background:#15181A"></i>Đen than</button><button type="button" data-v="kem"><i class="sw" style="background:#E8E0CE"></i>Kem</button></div></div>
    <div class="row" data-r><h3>Vỏ <b id="ncase"></b></h3><div class="ch" id="gC">
     <button type="button" data-v="st"><i class="sw" style="background:linear-gradient(135deg,#F1F3F4,#7E868C)"></i>Thép 316L</button><button type="button" data-v="ti"><i class="sw" style="background:linear-gradient(135deg,#9EA3A6,#4A4F53)"></i>Titan</button><button type="button" data-v="au"><i class="sw" style="background:linear-gradient(135deg,#F7DE9C,#8E6620)"></i>Vàng 18K</button></div></div>
    <div class="row" data-r><h3>Dây <b id="nstrap"></b></h3><div class="ch" id="gS">
@@ -183,7 +184,7 @@ input{font:inherit;color:inherit}
 <section class="sec" id="trang-suc"><div class="w">
  <div class="sh"><h2 class="h2" data-r>Đi cùng <span>cổ tay</span></h2><p class="mn" data-r>02 / Trang sức nam · khắc chữ miễn phí</p></div>
  <div class="cfg">
-  <div class="stg" data-ref="VT / TRANG SỨC" data-r><svg id="jw" viewBox="0 0 400 320" role="img" aria-label="Trang sức nam thay đổi theo lựa chọn"></svg></div>
+  <div class="stg" data-ref="VT / TRANG SỨC" data-r><img id="jw" src="../img/demo/lux-lp-vantrel/nhan-1280.webp" srcset="../img/demo/lux-lp-vantrel/nhan-640.webp 640w, ../img/demo/lux-lp-vantrel/nhan-1280.webp 1280w, ../img/demo/lux-lp-vantrel/nhan-1920.webp 1920w" sizes="(max-width:959px) 100vw, 46vw" width="1280" height="1600" alt="Ảnh chụp mẫu trang sức nam đang chọn" loading="lazy" decoding="async"><span class="cap">Ảnh chụp mẫu thật. Kim loại và chữ khắc làm theo đơn.</span></div>
   <div>
    <div class="tabs" id="gJ" data-r><button type="button" data-v="nhan">Nhẫn</button><button type="button" data-v="vong">Vòng tay</button><button type="button" data-v="khuy">Khuy măng sét</button></div>
    <div class="row" data-r><h3>Kim loại <b id="njm"></b></h3><div class="ch" id="gM">
@@ -194,7 +195,7 @@ input{font:inherit;color:inherit}
     <div class="ch hide" id="gV"><button type="button" data-v="S">S · 16 cm</button><button type="button" data-v="M">M · 17,5 cm</button><button type="button" data-v="L">L · 19 cm</button></div>
     <div class="szc" id="szCalc"><label for="cv" class="mini">Chu vi ngón (mm)</label><input id="cv" type="number" inputmode="decimal" placeholder="60"><span class="mini" id="cvo">→ size —</span></div>
     <p class="mini" id="szn">Size nhẫn Việt Nam: chu vi trong ≈ 40 mm + số size. Tham khảo — đo lại tại boutique để chính xác.</p></div>
-   <div class="row" data-r id="rEng"><h3>Khắc chữ <b>tối đa 3 ký tự</b></h3><div class="ini"><label class="vh" for="eng">Chữ cái khắc</label><input id="eng" maxlength="3" value="VT" autocomplete="off"><span class="mini">hiện ngay trên hình</span></div></div>
+   <div class="row" data-r id="rEng"><h3>Khắc chữ <b>tối đa 3 ký tự</b></h3><div class="ini"><label class="vh" for="eng">Chữ cái khắc</label><input id="eng" maxlength="3" value="VT" autocomplete="off"><span class="mini">khắc tay tại xưởng</span></div></div>
    <div class="pr" data-r><div><small>Giá minh họa</small><b id="jpr">—</b></div><a class="btn" href="#hen">Đặt lịch xem</a></div>
   </div>
  </div>
@@ -290,54 +291,22 @@ const book=f=>{if(!f)return;const dw=['CN','T2','T3','T4','T5','T6','T7'],dd=$('
 try{parent!==window&&parent.postMessage({wkDemo:H.dataset.slug,smDemo:H.dataset.slug},'*')}catch(e){}
 
 scan();
-const DIAL={den:['Đen than','#1A1D1F','#0B0D0E','#E9ECED'],reu:['Xanh rêu','#4A5A45','#26301F','#EDE6D3'],kem:['Kem','#EEE7D6','#D3C8AE','#22262A'],thep:['Xanh thép','#36577A','#152536','#E9ECED']};
+const DIAL={den:['Đen than','dong-ho-den','Đồng hồ ba kim mặt số đen, vỏ thép, dây da nâu đặt trên vải denim'],kem:['Kem','dong-ho-kem','Đồng hồ mặt số trắng ngà, dây da đen trên cổ tay áo sơ mi']};
 const CASE={st:['Thép 316L','#FAFBFB','#B9BFC3','#6E767C',0],ti:['Titan','#B5BABD','#7D8387','#3D4246',9e6],au:['Vàng 18K','#FBE6A8','#D2A24A','#7E5714',168e6]};
 const STRAP={nau:['Da nâu','#7A4A2A','#4E2D18',0],da:['Da đen','#262626','#121212',0],mx:['Thép mắt xích','','',12e6],nato:['Vải NATO','#4B5A44','#2E3829',-2.5e6]};
 const W={d:'den',c:'st',s:'nau'};
-const watch=(p)=>{const d=DIAL[W.d],c=CASE[W.c],s=STRAP[W.s];let strap='';
- const leather=(y,h,top)=>`<path d="M140 ${y}h120v${h}H140z" fill="url(#${p}sg)"/><path d="M148 ${y}v${h}M252 ${y}v${h}" stroke="#fff" stroke-opacity=".28" stroke-dasharray="4 5" stroke-width="1.4"/>${top?'':`<rect x="134" y="${y+h-56}" width="132" height="18" rx="3" fill="none" stroke="url(#${p}cg)" stroke-width="5"/>`}`;
- if(W.s==='mx'){for(let y=0;y<150;y+=22)strap+=`<rect x="140" y="${y}" width="40" height="20" rx="2" fill="url(#${p}cg)"/><rect x="182" y="${y}" width="36" height="20" rx="2" fill="url(#${p}cg)" opacity=".85"/><rect x="220" y="${y}" width="40" height="20" rx="2" fill="url(#${p}cg)"/>`;for(let y=410;y<560;y+=22)strap+=`<rect x="140" y="${y}" width="40" height="20" rx="2" fill="url(#${p}cg)"/><rect x="182" y="${y}" width="36" height="20" rx="2" fill="url(#${p}cg)" opacity=".85"/><rect x="220" y="${y}" width="40" height="20" rx="2" fill="url(#${p}cg)"/>`}
- else if(W.s==='nato'){strap=`<path d="M146 0h108v560H146z" fill="${s[1]}"/><path d="M180 0h10v560h-10zM210 0h10v560h-10z" fill="#C79B5B" opacity=".8"/><path d="M146 0h108v560H146z" fill="url(#${p}sh)"/>`}
- else strap=leather(0,150,1)+leather(410,150,0);
- let idx='';for(let i=0;i<60;i++){const a=i*6*Math.PI/180,big=i%5===0,r1=big?92:100,r2=106,x1=200+Math.sin(a)*r1,y1=280-Math.cos(a)*r1,x2=200+Math.sin(a)*r2,y2=280-Math.cos(a)*r2;idx+=`<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${d[3]}" stroke-width="${big?(i%15===0?6:4):1}" stroke-linecap="butt" opacity="${big?1:.6}"/>`}
- return `<defs><linearGradient id="${p}cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c[1]}"/><stop offset=".45" stop-color="${c[2]}"/><stop offset=".55" stop-color="${c[1]}"/><stop offset="1" stop-color="${c[3]}"/></linearGradient>
- <linearGradient id="${p}sg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${s[2]||'#000'}"/><stop offset=".5" stop-color="${s[1]||'#333'}"/><stop offset="1" stop-color="${s[2]||'#000'}"/></linearGradient>
- <linearGradient id="${p}sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></linearGradient>
- <radialGradient id="${p}dg" cx=".4" cy=".3" r=".9"><stop offset="0" stop-color="${d[1]}"/><stop offset="1" stop-color="${d[2]}"/></radialGradient>
- <linearGradient id="${p}gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
- ${strap}
- <path d="M150 168l-6-30h112l-6 30M150 392l-6 30h112l-6-30" fill="url(#${p}cg)"/>
- <rect x="326" y="266" width="20" height="28" rx="4" fill="url(#${p}cg)"/><path d="M330 268v24M334 268v24M338 268v24M342 268v24" stroke="#000" stroke-opacity=".25"/>
- <circle cx="200" cy="280" r="134" fill="url(#${p}cg)"/><circle cx="200" cy="280" r="122" fill="#0A0B0C" opacity=".35"/>
- <circle cx="200" cy="280" r="114" fill="url(#${p}dg)"/>${idx}
- <text x="200" y="232" text-anchor="middle" fill="${d[3]}" font-family="Big Shoulders Display,Impact,sans-serif" font-weight="800" font-size="17" letter-spacing="3">VANTREL</text>
- <text x="200" y="336" text-anchor="middle" fill="${d[3]}" opacity=".7" font-family="Space Mono,monospace" font-size="8.5" letter-spacing="2">AUTOMATIC</text>
- <rect x="268" y="272" width="22" height="16" fill="${W.d==='kem'?'#fff':'#E9ECED'}" stroke="${c[2]}"/><text x="279" y="284.5" text-anchor="middle" font-family="Space Mono,monospace" font-size="10" fill="#111" class="dt">${new Date().getDate()}</text>
- <g class="hh"><path d="M196 288L197.5 214 200 206 202.5 214 204 288z" fill="url(#${p}cg)" stroke="#000" stroke-opacity=".3"/></g>
- <g class="mh"><path d="M197 290L198.4 186 200 178 201.6 186 203 290z" fill="url(#${p}cg)" stroke="#000" stroke-opacity=".3"/></g>
- <g class="sh"><path d="M199.3 304h1.4V184h-1.4z" fill="#C79B5B"/><circle cx="200" cy="280" r="5" fill="#C79B5B"/><circle cx="200" cy="296" r="3.5" fill="none" stroke="#C79B5B" stroke-width="1.5"/></g>
- <circle cx="200" cy="280" r="2" fill="#111"/>
- <circle cx="200" cy="280" r="114" fill="url(#${p}gl)"/>`};
-const ws=[$('#w1'),$('#w2')];const drawW=()=>{ws.forEach((s,i)=>s.innerHTML=watch('w'+i+'_'));tick(1)};
-let lastS=-1;function tick(force){const n=new Date(),ms=n.getMilliseconds(),s=n.getSeconds()+(RM?0:ms/1000),m=n.getMinutes()+s/60,h=(n.getHours()%12)+m/60;
- if(RM&&!force&&n.getSeconds()===lastS)return;lastS=n.getSeconds();
- ws.forEach(sv=>{const q=(c,a)=>{const g=sv.querySelector(c);g&&g.setAttribute('transform',`rotate(${a.toFixed(2)} 200 280)`)};q('.hh',h*30);q('.mh',m*6);q('.sh',s*6)});
+const swap=(im,n,alt)=>{const src=`../img/demo/lux-lp-vantrel/${n}-1280.webp`;if(im.getAttribute('src')===src)return;im.classList.add('o');setTimeout(()=>{im.src=src;im.srcset=`../img/demo/lux-lp-vantrel/${n}-640.webp 640w, ../img/demo/lux-lp-vantrel/${n}-1280.webp 1280w, ../img/demo/lux-lp-vantrel/${n}-1920.webp 1920w`;im.alt=alt;im.onload=()=>im.classList.remove('o')},RM?0:262)};
+function tick(){const n=new Date();
  $('#clk').textContent=n.toLocaleTimeString('vi-VN',{hour12:false,timeZone:'Asia/Ho_Chi_Minh'})}
-(function loop(){tick();RM?setTimeout(loop,1000):requestAnimationFrame(loop)})();
+tick();setInterval(tick,1000);
 const upW=()=>{const p=96e6+CASE[W.c][4]+STRAP[W.s][3];$('#ndial').textContent=DIAL[W.d][0];$('#ncase').textContent=CASE[W.c][0];$('#nstrap').textContent=STRAP[W.s][0];
- $('.stg[data-ref]').dataset.ref=`VT-01 / ${CASE[W.c][0].toUpperCase()} / ${DIAL[W.d][0].toUpperCase()}`;tween($('#wpr'),p);$('#stkp').textContent=vnd(p);drawW();note()};
+ $('.stg[data-ref]').dataset.ref=`VT-01 / ${CASE[W.c][0].toUpperCase()} / ${DIAL[W.d][0].toUpperCase()}`;tween($('#wpr'),p);$('#stkp').textContent=vnd(p);swap($('#w2'),DIAL[W.d][1],DIAL[W.d][2]);note()};
 /* trang sức */
 const MT={au:['Vàng 18K','#FBE6A8','#D2A24A','#7E5714',1],wg:['Vàng trắng 18K','#F7F8F9','#BFC5CA','#7A8288',1],pt:['Bạch kim','#EEF0F2','#AEB4BA','#5F656B',1.4],ti:['Titan','#B5BABD','#7D8387','#3D4246',.32]};
 const J={t:'nhan',m:'au',r:'sig',z:20,v:'M'};const jw=$('#jw'),eng=$('#eng');
 const ST={sig:['Signet mặt phẳng',24e6],ban:['Bản trơn 6 mm',16e6],onyx:['Mặt đá onyx',27e6]};
-const drawJ=()=>{const m=MT[J.m],t=(eng.value||'').toUpperCase().replace(/[^A-ZĐ0-9&]/g,'').slice(0,3);let h=`<defs><linearGradient id="jg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${m[1]}"/><stop offset=".45" stop-color="${m[2]}"/><stop offset=".6" stop-color="${m[1]}"/><stop offset="1" stop-color="${m[3]}"/></linearGradient><linearGradient id="jd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${m[3]}"/><stop offset="1" stop-color="${m[2]}"/></linearGradient></defs><ellipse cx="200" cy="296" rx="140" ry="9" fill="#000" opacity=".5"/>`;
- const txt=(x,y,sz,col)=>t?`<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central" font-family="Big Shoulders Display,Impact,sans-serif" font-weight="800" font-size="${sz}" letter-spacing="2" fill="${col}">${t}</text>`:'';
- if(J.t==='nhan'){h+=`<path d="M200 110a96 90 0 1 0 .1 0Zm0 ${J.r==='ban'?22:18}a78 74 0 1 1-.1 0Z" fill="url(#jg)" fill-rule="evenodd"/><path d="M122 206a78 74 0 0 0 156 0" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/>`;
-  if(J.r!=='ban'){h+=`<path d="M148 124L158 100h84l10 24z" fill="url(#jd)"/><rect x="150" y="64" width="100" height="42" rx="8" fill="url(#jg)"/>`;h+=J.r==='onyx'?`<rect x="160" y="70" width="80" height="30" rx="5" fill="#0B0C0D"/><path d="M168 74h40" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>`+txt(200,85,20,m[2]):txt(200,85,22,m[3])}
-  else h+=txt(200,108,16,m[3])}
- if(J.t==='vong'){h+=`<path d="M70 200C70 120 130 80 200 80S330 120 330 200" fill="none" stroke="url(#jd)" stroke-width="34" stroke-linecap="round" transform="translate(0 14)"/><path d="M70 200C70 120 130 80 200 80S330 120 330 200" fill="none" stroke="url(#jg)" stroke-width="30" stroke-linecap="round"/><path d="M84 196C86 132 136 96 200 96S314 132 316 196" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/>`+txt(200,82,20,m[3])}
- if(J.t==='khuy'){[130,270].forEach((x,i)=>{h+=`<rect x="${x-6}" y="180" width="12" height="70" fill="url(#jd)"/><ellipse cx="${x}" cy="258" rx="26" ry="10" fill="url(#jd)"/><circle cx="${x}" cy="150" r="58" fill="url(#jd)" transform="translate(0 6)"/><circle cx="${x}" cy="150" r="58" fill="url(#jg)"/><circle cx="${x}" cy="150" r="46" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="2"/>`+txt(x,150,30,m[3])})}
- jw.innerHTML=h;
+const JI={nhan:['nhan','Nhẫn nam bạch kim đính một viên đá trên nền nâu'],vong:['vong','Vòng tay hạt kim loại và dây da trên cổ tay áo khoác da'],khuy:['khuy','Khuy măng sét trên tay áo vest xanh']};
+const drawJ=()=>{const m=MT[J.m];swap(jw,JI[J.t][0],JI[J.t][1]);
  const base=J.t==='nhan'?ST[J.r][1]:J.t==='vong'?38e6:19e6,p=J.m==='ti'?base*.32:base*m[4];
  $('#njm').textContent=m[0];$('#nst').textContent=ST[J.r][0];$('#nsz').textContent=J.t==='nhan'?'Size '+J.z:J.t==='vong'?'Cỡ '+J.v:'';tween($('#jpr'),p);
  $('#rStyle').classList.toggle('hide',J.t!=='nhan');$('#rSize').classList.toggle('hide',J.t==='khuy');$('#szR').classList.toggle('hide',J.t!=='nhan');$('#szCalc').classList.toggle('hide',J.t!=='nhan');$('#szn').classList.toggle('hide',J.t!=='nhan');$('#gV').classList.toggle('hide',J.t!=='vong');

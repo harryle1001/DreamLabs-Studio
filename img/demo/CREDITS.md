@@ -181,3 +181,44 @@
 | vireya | kem | Jana Kukebal | Pexels | https://www.pexels.com/photo/fluffy-white-cream-6689395/ | 2316×2895 |
 | vireya | la | Alesia Kozik | Pexels | https://www.pexels.com/photo/brown-bottle-on-a-leaf-7796377/ | 3000×4500 |
 | vireya | da | Ani Coloca | Pexels | https://www.pexels.com/photo/minimalist-skincare-product-dropper-on-stone-30229021/ | 3456×5184 |
+
+## Bổ sung 2026-11-30: thay hình vẽ / dựng 3D bằng ảnh chụp thật
+
+| Demo | Ảnh | Tác giả | Nguồn | Link | Gốc |
+|---|---|---|---|---|---|
+| lux-lp-vantrel | dong-ho-den | Rotate Watches | Pexels | https://www.pexels.com/photo/analog-wristwatch-on-denim-cloth-5895643/ | 4780×3585 · đã làm mờ logo |
+| lux-lp-vantrel | dong-ho-kem | Rene Terp | Pexels | https://www.pexels.com/photo/round-white-and-silver-colored-analog-watch-with-black-leather-band-2919052/ | 4480×6720 · đã làm mờ logo |
+| lux-lp-vantrel | vong | Mister Mister | Pexels | https://www.pexels.com/photo/person-wearing-bracelets-2442906/ | 4000×6000 · đã cắt bỏ phần có logo xe |
+| orvanthe | kinh-tuyen | Samed Bayrak | Pexels | https://www.pexels.com/photo/silver-wristwatch-on-white-background-20118030/ | 4590×3060 · đã làm mờ logo |
+| orvanthe | tuan-trang | Mat Brown | Pexels | https://www.pexels.com/photo/close-up-photography-of-wristwatch-1034065/ | 5472×3072 |
+| orvanthe | long-xoay | Pixabay | Pexels | https://www.pexels.com/photo/round-skeleton-watch-277319/ | 3000×2000 · đã làm mờ logo |
+| marcenne | sao-den | Lisa Fotios | Pexels | https://www.pexels.com/photo/round-gold-colored-black-analog-watch-with-grey-leather-band-705868/ | 6000×4000 |
+| lux-amaurelle | nhan-vang | The Glorious Studio | Pexels | https://www.pexels.com/photo/8398936/ | 7350×7350 |
+| lux-amaurelle | cuoi-vang | Glauber Torquato | Pexels | https://www.pexels.com/photo/2219195/ | 4928×3264 |
+| lux-amaurelle | cuoi-hong | freestocks.org | Pexels | https://www.pexels.com/photo/818649/ | 3837×2558 |
+| lux-amaurelle | cuoi-trang | The Glorious Studio | Pexels | https://www.pexels.com/photo/12427696/ | 7953×5304 |
+| lux-lac-kim | nhan | Tima Miroshnichenko | Pexels | https://www.pexels.com/photo/6262842/ | 3987×5980 |
+| lux-lp-perlune | akoya | Ekaterina Nt | Pexels | https://www.pexels.com/photo/8776984/ | 2400×3200 |
+| lux-lp-perlune | south-sea | Rahib Yaqubov | Pexels | https://www.pexels.com/photo/17555295/ | 6000×4000 |
+| lux-lp-perlune | tahiti | Khairul Onggon | Pexels | https://www.pexels.com/photo/908183/ | 6000×3376 |
+| lux-ysmarene | bac-than | The Glorious Studio | Pexels | https://www.pexels.com/photo/8398936/ | 7350×7350 |
+| lux-ysmarene | dai-ngan | Diana ✨ | Pexels | https://www.pexels.com/photo/1302307/ | 6016×4016 |
+| lux-ysmarene | dong-song | The Glorious Studio | Pexels | https://www.pexels.com/photo/12026052/ | 2560×2560 |
+| lux-ysmarene | song-tinh | Arif khan | Pexels | https://www.pexels.com/photo/13595660/ | 6877×4912 |
+| lux-ysmarene | vong-sao | Melike B | Pexels | https://www.pexels.com/photo/12194325/ | 2496×2354 |
+| lux-ysmarene | sao-bang | The Glorious Studio | Pexels | https://www.pexels.com/photo/7093768/ | 2700×4800 |
+| lux-ysmarene | vien-chu | Arjiv Exports | Pexels | https://www.pexels.com/photo/5362404/ | 5472×3072 |
+| kestrane | xe-aster | Mike Bird | Pexels | https://www.pexels.com/photo/18688726/ | 4912×3264 · đã làm mờ logo (nắp mâm, lưới tản nhiệt, huy hiệu hông) |
+| kestrane | xe-vale | Hyundai Motor Group | Pexels | https://www.pexels.com/photo/12793120/ | 4232×2821 · đã làm mờ logo (nắp mâm, huy hiệu đầu xe) |
+| kestrane | xe-strata | Stephan Louis | Pexels | https://www.pexels.com/photo/7012891/ | 5911×4244 · đã làm mờ logo (nắp mâm, lưới tản nhiệt, huy hiệu hông) |
+| korvane | k13-ngoai | Erik Mclean | Pexels | https://www.pexels.com/photo/12590806/ | 3438×5157 · không thấy logo |
+| korvane | nội thất (dùng lại kestrane/noi-that) | Ammy K | Pexels | https://www.pexels.com/photo/photo-of-red-leather-car-seat-11968579/ | đã có trong CREDITS · đã làm mờ logo |
+| ondinea | than-tau | 10 Star | Pexels | https://www.pexels.com/photo/913111/ | 3072×1547 · đã làm mờ tên tàu |
+| vauquelle | chi-khau, khoa-vong, mau-den, mau-man, nguyet | Dhanno | Pexels | https://www.pexels.com/photo/22434774/ (bộ 22434770–22434774, xem tools/real25d/CREDITS.md) | cắt cận từ img/real/bag-noir |
+| vauquelle | canh-son | (ảnh có sẵn img/photo/tui-xach-23223837) | Pexels | https://www.pexels.com/photo/23223837/ | cắt cận |
+| vauquelle | mau-reu | (ảnh có sẵn img/photo/tui-xach-27100522) | Pexels | https://www.pexels.com/photo/27100522/ | đã làm mờ chữ dập nổi trên thân túi |
+| vauquelle | mau-cognac | (ảnh có sẵn img/photo/tui-xach-27046146) | Pexels | https://www.pexels.com/photo/27046146/ | cắt cận |
+| elorne | chai, chai-tron | Rendy Ramdani | Pexels | https://www.pexels.com/photo/12146870/ | cắt từ img/real/perfume-amber · không có chữ hãng |
+| doi-lang | dusk (dùng thẳng img/photo/resort-6129991.webp) | (ảnh có sẵn trong img/photo) | Pexels | https://www.pexels.com/photo/6129991/ | ảnh có sẵn |
+| (trang chủ) img/svc-product.webp | bao bì trắng | Cup of Couple | Pexels | https://www.pexels.com/photo/8015765/ | 7966×5313 · bao bì để trống, thay ảnh dựng 3D |
+| (trang edit-video/spa) img/photo/spa-khan-6186752.webp | khăn cuộn | Tima Miroshnichenko | Pexels | https://www.pexels.com/photo/rolled-towels-on-the-wooden-table-6186752/ | 5312×3541 · cắt từ img/demo/thu-lan/khan |

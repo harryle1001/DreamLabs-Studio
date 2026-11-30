@@ -85,14 +85,9 @@ input,select,textarea{font:inherit;color:inherit}
 .bd{background:var(--card)}
 .bg{display:grid;gap:34px}
 @media(min-width:921px){.bg{grid-template-columns:1.05fr .95fr;gap:5vw;align-items:start}.stg{position:sticky;top:92px}}
-@media(max-width:920px) and (min-height:600px){.stg{position:sticky;top:72px;z-index:5;padding:10px 14px;gap:6px;background:radial-gradient(ellipse 70% 60% at 50% 42%,#fff 0,#F5F0E9 80%);box-shadow:0 18px 30px -24px rgba(42,34,29,.4),inset 0 0 0 1px var(--line)}.stg svg{max-height:20svh}.stg .btn{display:none}.rgo2{display:inline-flex!important;justify-self:start}.sum{padding-top:8px;flex-wrap:nowrap;align-items:center}.sum p{font-size:11px;line-height:1.4}.pr b{font-size:24px}}
+@media(max-width:920px) and (min-height:600px){.stg{position:sticky;top:72px;z-index:5;padding:10px 14px;gap:6px;background:radial-gradient(ellipse 70% 60% at 50% 42%,#fff 0,#F5F0E9 80%);box-shadow:0 18px 30px -24px rgba(42,34,29,.4),inset 0 0 0 1px var(--line)}.rph img{max-height:20svh;width:auto;margin:0 auto}.rph figcaption{display:none}.stg .btn{display:none}.rgo2{display:inline-flex!important;justify-self:start}.sum{padding-top:8px;flex-wrap:nowrap;align-items:center}.sum p{font-size:11px;line-height:1.4}.pr b{font-size:24px}}
 .stg{border-radius:28px;background:radial-gradient(ellipse 70% 60% at 50% 42%,#fff 0,var(--bg) 70%);padding:22px;display:grid;gap:10px;box-shadow:inset 0 0 0 1px var(--line)}
-.stg svg{width:100%;max-width:440px;margin:0 auto;aspect-ratio:1;overflow:visible}
-.fl{animation:fl 6s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
-@keyframes fl{to{transform:translate3d(0,-8px,0) rotate(-1.5deg)}}
-.stone{transition:transform .8s var(--ease),opacity .4s;transform-box:fill-box;transform-origin:50% 100%}
-.pop{animation:pop .7s var(--ease)}@keyframes pop{0%{transform:scale(.86);opacity:.4}100%{transform:none;opacity:1}}
-.tw{animation:tw 2.4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}.tw:nth-of-type(2){animation-delay:1.1s}@keyframes tw{0%,40%{opacity:0;transform:scale(.4)}100%{opacity:1;transform:none}}
+.rph{display:grid;gap:10px}.rph img{width:100%;height:auto;max-width:440px;margin:0 auto;aspect-ratio:1;object-fit:cover;border-radius:20px;transition:opacity .42s var(--ease)}.rph figcaption{font-size:12px;color:var(--mut);text-align:center}
 .sum{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:16px}
 .sum p{font-size:13px;color:var(--mut);max-width:24em}
 .pr{text-align:right}.pr small{display:block;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--mut)}.pr b{font:300 clamp(30px,3.4vw,44px)/1.1 var(--fd);white-space:nowrap}
@@ -132,8 +127,8 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 .wg{display:grid;gap:34px}
 @media(min-width:921px){.wg{grid-template-columns:.9fr 1.1fr;gap:5vw;align-items:center}}
 .wph{border-radius:28px;overflow:hidden;position:relative}.wph img{width:100%;height:auto}
-.bands{border-radius:28px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);padding:20px;margin-bottom:16px}
-.bands svg{width:100%;height:auto;max-height:200px}
+.bands{border-radius:28px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);padding:10px;margin:0 0 16px}
+.bands img{width:100%;height:auto;aspect-ratio:3/2;max-height:260px;object-fit:cover;border-radius:16px;transition:opacity .42s var(--ease)}
 .pair{display:grid;gap:14px}@media(min-width:600px){.pair{grid-template-columns:1fr 1fr}}
 .pc{border-radius:22px;box-shadow:inset 0 0 0 1px var(--line);padding:18px;display:grid;gap:14px;align-content:start}
 .pc h3{font:400 28px var(--fd)}.pc .row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
@@ -225,7 +220,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
  <div class="ht">
   <p class="k">Nhẫn đính hôn · Nhẫn cưới <span class="tag">Concept</span></p>
   <h1 class="h1"><span class="l"><span style="--j:0">Một lời hứa,</span></span><span class="l"><span style="--j:1"><i>vừa khít</i></span></span><span class="l"><span style="--j:2">tay người thương.</span></span></h1>
-  <p>Chọn kim loại, ổ và viên chủ — nhẫn hiện ra ngay bên dưới. Xưởng chế tác theo đúng size của bạn.</p>
+  <p>Chọn kim loại, ổ và viên chủ — xem mẫu và giá ngay bên dưới. Xưởng chế tác theo đúng size của bạn.</p>
   <div class="cta"><a class="btn" href="#tao">Tạo nhẫn của bạn</a><a class="btn o" href="#size">Đo size tại nhà</a></div>
  </div>
  <div class="hv">
@@ -238,24 +233,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
  <div class="hdg"><p class="k" data-r>Nhẫn đính hôn</p><h2 class="h2" data-r style="--i:1">Tạo chiếc nhẫn <i>của riêng hai người</i></h2></div>
  <div class="bg">
   <div class="stg" data-r>
-   <svg id="ring" viewBox="0 0 400 400" role="img" aria-label="Hình nhẫn đính hôn thay đổi theo lựa chọn">
-    <defs>
-     <linearGradient id="mt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--m1)"/><stop offset=".45" style="stop-color:var(--m2)"/><stop offset=".6" style="stop-color:var(--m1)"/><stop offset="1" style="stop-color:var(--m3)"/></linearGradient>
-     <linearGradient id="mt2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--m3)"/><stop offset="1" style="stop-color:var(--m2)"/></linearGradient>
-     <radialGradient id="gm" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#EEF3F8"/><stop offset=".8" stop-color="#C2CDD9"/><stop offset="1" stop-color="#7F8EA0"/></radialGradient>
-     <radialGradient id="sh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2A221D" stop-opacity=".22"/><stop offset="1" stop-color="#2A221D" stop-opacity="0"/></radialGradient>
-    </defs>
-    <ellipse cx="200" cy="372" rx="120" ry="12" fill="url(#sh)"/>
-    <g class="fl">
-     <path d="M200 128a108 118 0 1 0 .1 0Zm0 14a94 103 0 1 1-.1 0Z" fill="url(#mt2)" fill-rule="evenodd" transform="translate(0 4)"/>
-     <path d="M200 128a108 118 0 1 0 .1 0Zm0 13a95 104 0 1 1-.1 0Z" fill="url(#mt)" fill-rule="evenodd"/>
-     <path d="M118 182a95 104 0 0 1 164 0" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
-     <g id="pave"></g>
-     <g id="head"></g>
-     <path class="tw" d="M262 92l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#fff"/>
-     <path class="tw" d="M140 118l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#fff"/>
-    </g>
-   </svg>
+   <figure class="rph"><img id="ring" src="../img/demo/lux-amaurelle/nhan-vang-1280.webp" width="1280" height="1280" alt="Nhẫn solitaire vàng 18K, viên kim cương tròn bốn chấu" decoding="async" loading="lazy"><figcaption>Ảnh chụp mẫu tham khảo theo kim loại. Kiểu ổ, viên chủ và size làm theo lựa chọn của bạn.</figcaption></figure>
    <div class="sum">
     <p id="rsum">Vàng 18K · Solitaire · Tròn 0,50 ct · Size 10</p>
     <div class="pr"><small>Giá minh họa</small><b id="rpr">—</b></div>
@@ -309,9 +287,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
  <div class="wg">
   <figure class="wph" data-r><picture><source type="image/avif" srcset="../img/demo/lux-amaurelle/tay-640.avif 640w, ../img/demo/lux-amaurelle/tay-1280.avif 1280w, ../img/demo/lux-amaurelle/tay-1920.avif 1920w, ../img/demo/lux-amaurelle/tay-2560.avif 2560w" sizes="(max-width:920px) 92vw, 560px"><img src="../img/demo/lux-amaurelle/tay-1280.webp" srcset="../img/demo/lux-amaurelle/tay-640.webp 640w, ../img/demo/lux-amaurelle/tay-1280.webp 1280w, ../img/demo/lux-amaurelle/tay-1920.webp 1920w, ../img/demo/lux-amaurelle/tay-2560.webp 2560w" sizes="(max-width:920px) 92vw, 560px" width="1280" height="853" alt="Bàn tay cầm nhẫn đính hôn và nhẫn cưới bạch kim bên nhành hoa khô" loading="lazy" decoding="async"></picture></figure>
   <div data-r style="--i:1">
-   <div class="bands"><svg id="bands" viewBox="0 0 520 180" role="img" aria-label="Cặp nhẫn cưới nam nữ đổi theo lựa chọn">
-    <ellipse cx="260" cy="166" rx="210" ry="8" fill="url(#sh)"/>
-    <g id="bf"></g><g id="bm"></g></svg></div>
+   <figure class="bands"><img id="bands" src="../img/demo/lux-amaurelle/cuoi-vang-1280.webp" width="1280" height="852" alt="Cặp nhẫn cưới vàng 18K trơn" decoding="async" loading="lazy"></figure>
    <div class="st" style="margin-bottom:16px"><h3><span>Chung</span> Kim loại & bề mặt</h3>
     <div class="ch" id="wMet"><button type="button" data-v="wg">Vàng trắng</button><button type="button" data-v="rg">Vàng hồng</button><button type="button" data-v="yg">Vàng 18K</button><button type="button" data-v="pt">Bạch kim</button></div>
     <div class="ch" id="wFin" style="margin-top:8px"><button type="button" data-v="bong">Bóng gương</button><button type="button" data-v="nham">Nhám satin</button><button type="button" data-v="bua">Vân búa</button></div></div>
@@ -445,27 +421,11 @@ const MET={wg:['Vàng trắng 18K','#F7F8FA','#C3C8CF','#868C95',1],rg:['Vàng h
 const SET={sol:['Solitaire',0],halo:['Halo',9.5e6],pave:['Pavé',7.8e6],tri:['Ba viên',12.6e6]};
 const SHP={rd:['Tròn',1],ov:['Oval',.93],pe:['Giọt nước',.9],pr:['Princess',.86],em:['Emerald',.88]};
 const S={m:'yg',s:'sol',h:'rd',c:.5,z:10};
-const ring=$('#ring'),head=$('#head'),pave=$('#pave');
+const ring=$('#ring');
+const RIMG={yg:['../img/demo/lux-amaurelle/nhan-vang-1280.webp','Nhẫn solitaire vàng 18K, viên kim cương tròn bốn chấu'],rg:['../img/demo/lux-amaurelle/solitaire-1280.webp','Nhẫn solitaire vàng hồng với viên kim cương tròn'],wg:['../img/photo/trang-suc-9953654.webp','Nhẫn solitaire kim loại trắng, viên kim cương tròn'],pt:['../img/photo/trang-suc-9953654.webp','Nhẫn solitaire bạch kim, viên kim cương tròn']};
+const swap=(im,src,alt)=>{if(im.getAttribute('src')===src)return;im.style.opacity=.3;const n=new Image();n.onload=n.onerror=()=>{im.src=src;im.alt=alt;im.style.opacity=1};n.src=src};
 const nf=(v,d=2)=>v.toFixed(d).replace('.',',');
-const facet=(sh,r)=>{const cx=200,cy=118;let g='',o='';
- if(sh==='rd'){g=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#gm)"/>`;const t=r*.55;let p='';for(let i=0;i<8;i++){const a=i*Math.PI/4;p+=`M${cx+Math.cos(a)*t} ${cy+Math.sin(a)*t}L${cx+Math.cos(a+Math.PI/8)*r} ${cy+Math.sin(a+Math.PI/8)*r}L${cx+Math.cos(a+Math.PI/4)*t} ${cy+Math.sin(a+Math.PI/4)*t}`}o=`<path d="${p}" /><circle cx="${cx}" cy="${cy}" r="${t}"/>`}
- if(sh==='ov'){const a=r*.8,b=r*1.18;g=`<ellipse cx="${cx}" cy="${cy}" rx="${a}" ry="${b}" fill="url(#gm)"/>`;o=`<ellipse cx="${cx}" cy="${cy}" rx="${a*.52}" ry="${b*.55}"/><path d="M${cx} ${cy-b}L${cx-a*.52} ${cy}L${cx} ${cy+b}L${cx+a*.52} ${cy}Z"/>`}
- if(sh==='pe'){const a=r*.86,b=r*1.25,d=`M${cx} ${cy-b}C${cx-a*.5} ${cy-b*.45} ${cx-a} ${cy} ${cx-a} ${cy+b*.35}A${a} ${a*.9} 0 0 0 ${cx+a} ${cy+b*.35}C${cx+a} ${cy} ${cx+a*.5} ${cy-b*.45} ${cx} ${cy-b}Z`;g=`<path d="${d}" fill="url(#gm)"/>`;o=`<path d="M${cx} ${cy-b}L${cx-a*.45} ${cy+b*.3}L${cx} ${cy+b*.95}L${cx+a*.45} ${cy+b*.3}Z M${cx-a} ${cy+b*.35}H${cx+a}"/>`}
- if(sh==='pr'){const a=r*.92;g=`<rect x="${cx-a}" y="${cy-a}" width="${2*a}" height="${2*a}" fill="url(#gm)"/>`;o=`<path d="M${cx-a} ${cy-a}L${cx+a} ${cy+a}M${cx+a} ${cy-a}L${cx-a} ${cy+a}"/><rect x="${cx-a*.5}" y="${cy-a*.5}" width="${a}" height="${a}" transform="rotate(45 ${cx} ${cy})"/>`}
- if(sh==='em'){const a=r*.82,b=r*1.15,c=r*.28,P=(k)=>{const A=a*k,B=b*k,C=c*k;return`M${cx-A+C} ${cy-B}H${cx+A-C}L${cx+A} ${cy-B+C}V${cy+B-C}L${cx+A-C} ${cy+B}H${cx-A+C}L${cx-A} ${cy+B-C}V${cy-B+C}Z`};g=`<path d="${P(1)}" fill="url(#gm)"/>`;o=`<path d="${P(.72)}"/><path d="${P(.44)}"/>`}
- return g.replace('fill="url(#gm)"','fill="url(#gm)" stroke="#8A98AA" stroke-width="1"')+`<g fill="none" stroke="#fff" stroke-opacity=".85" stroke-width=".9">${o}</g><g fill="none" stroke="#8C99A8" stroke-opacity=".35" stroke-width=".6">${o}</g>`};
-const draw=()=>{const r=29*Math.cbrt(S.c),top=114;let h='';
- /* ổ: đế + chấu */
- h+=`<path d="M${200-r*.7} ${top+r*.9}Q200 ${top+r*1.9} ${200+r*.7} ${top+r*.9}L${200+r*.35} 138H${200-r*.35}Z" fill="url(#mt)"/>`;
- if(S.s==='halo'){const R=r*1.32+6,n=Math.round(R*.62);for(let i=0;i<n;i++){const a=i/n*Math.PI*2;h+=`<circle cx="${200+Math.cos(a)*R}" cy="${top+Math.sin(a)*R*(S.h==='rd'||S.h==='pr'?1:1.2)}" r="3.3" fill="url(#gm)" stroke="url(#mt)" stroke-width="1.2"/>`}}
- if(S.s==='tri'){const sr=r*.58;[-1,1].forEach(k=>{const x=200+k*(r+sr+5),y=top+r*.42;h+=`<circle cx="${x}" cy="${y}" r="${sr}" fill="url(#gm)"/><circle cx="${x}" cy="${y}" r="${sr*.55}" fill="none" stroke="#fff" stroke-opacity=".8"/>`;[[-.8,-.8],[.8,-.8],[-.8,.8],[.8,.8]].forEach(([u,v])=>h+=`<circle cx="${x+u*sr}" cy="${y+v*sr}" r="2.4" fill="url(#mt)"/>`)})}
- h+=`<g class="stone pop">${facet(S.h,r)}</g>`;
- const pr=S.h==='pr'||S.h==='em'?[[-1,-1],[1,-1],[-1,1],[1,1]]:[[-.97,-.25],[.97,-.25],[-.6,.8],[.6,.8],[-.45,-.9],[.45,-.9]];
- const sx=S.h==='ov'?.8:S.h==='pe'?.86:S.h==='em'?.82:S.h==='pr'?.92:1,sy=S.h==='ov'?1.18:S.h==='pe'?1.15:S.h==='em'?1.15:S.h==='pr'?.92:1;
- pr.forEach(([u,v])=>{h+=`<ellipse cx="${200+u*r*sx}" cy="${top+v*r*sy}" rx="3.4" ry="4.2" fill="url(#mt)" stroke="${MET[S.m][3]}" stroke-width=".6"/>`});
- head.innerHTML=h;
- let p='';if(S.s==='pave'){for(let i=0;i<22;i++){const t=(i<11?-1:1)*(.14+(i%11)*.062),a=-Math.PI/2+t*Math.PI;p+=`<circle cx="${200+Math.cos(a)*101.5}" cy="${246+Math.sin(a)*111}" r="3" fill="url(#gm)" stroke="url(#mt)" stroke-width="1"/>`}}pave.innerHTML=p;
- const m=MET[S.m];ring.style.setProperty('--m1',m[1]);ring.style.setProperty('--m2',m[2]);ring.style.setProperty('--m3',m[3]);
+const draw=()=>{const m=MET[S.m];swap(ring,...RIMG[S.m]);
  const price=(14e6*m[4]+SET[S.s][1]*(S.m==='pt'?1.15:1))+165e6*Math.pow(S.c,1.9)*SHP[S.h][1];
  $('#mtn').textContent=m[0];$('#stn').textContent=SET[S.s][0];$('#shn').textContent=SHP[S.h][0];
  $('#rsum').textContent=`${m[0]} · ${SET[S.s][0]} · ${SHP[S.h][0]} ${nf(S.c)} ct · Size ${S.z}`;tween($('#rpr'),price);const bt=$('#bt');if(bt&&!bt.dataset.own)bt.value='Nhẫn đính hôn: '+$('#rsum').textContent+' · '+vnd(price)+' (giá minh họa)'};
@@ -478,16 +438,9 @@ sM('yg');sS('sol');sH('rd');setZ(10);
 $('#bt').addEventListener('input',e=>e.target.dataset.own=1);
 /* ===== nhẫn cưới đôi ===== */
 const W={m:'yg',f:'bong',fs:9,ms:17,fw:2,mw:4};
-const band=(x,w,dia,tag)=>{const s=.72+dia/90,rx=74*s,ry=24*s,hh=w*10,y=86;const id='b'+tag;
- let tex='';if(W.f==='nham')tex=`<rect x="${x-rx}" y="${y-ry}" width="${rx*2}" height="${hh+ry*2}" fill="url(#nz)" opacity=".5" clip-path="url(#c${tag})"/>`;if(W.f==='bua')for(let i=0;i<14;i++)tex+=`<ellipse cx="${x-rx+8+i*(rx*2-16)/13}" cy="${y+hh/2+ry*.85*Math.sin(i*.9)}" rx="${5+i%3}" ry="${3+i%2}" fill="#fff" opacity=".22"/>`;
- let dm='';if(tag==='f'&&$('#fD').checked)for(let i=0;i<5;i++)dm+=`<circle cx="${x-14+i*7}" cy="${y+ry+hh/2}" r="2.4" fill="url(#gm)" stroke="url(#wb1)" stroke-width=".8"/>`;
- return `<clipPath id="c${tag}"><path d="M${x-rx} ${y}a${rx} ${ry} 0 0 0 ${rx*2} 0v${hh}a${rx} ${ry} 0 0 1 ${-rx*2} 0Z"/></clipPath>
- <path d="M${x-rx} ${y}a${rx} ${ry} 0 0 1 ${rx*2} 0v${hh}a${rx} ${ry} 0 0 0 ${-rx*2} 0Z" fill="url(#wb2)"/>
- <path d="M${x-rx} ${y}a${rx} ${ry} 0 0 0 ${rx*2} 0v${hh}a${rx} ${ry} 0 0 1 ${-rx*2} 0Z" fill="url(#wb1)"/>${tex}${dm}
- <path d="M${x-rx+6} ${y+ry*.5}a${rx} ${ry} 0 0 0 ${rx*2-12} 0" fill="none" stroke="#fff" stroke-opacity="${W.f==='bong'?.8:.35}" stroke-width="1.6"/>`};
-const bands=$('#bands');bands.insertAdjacentHTML('afterbegin','<defs><linearGradient id="wb1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:var(--m3)"/><stop offset=".3" style="stop-color:var(--m1)"/><stop offset=".55" style="stop-color:var(--m2)"/><stop offset=".8" style="stop-color:var(--m1)"/><stop offset="1" style="stop-color:var(--m3)"/></linearGradient><linearGradient id="wb2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:var(--m2)"/><stop offset=".5" style="stop-color:var(--m3)"/><stop offset="1" style="stop-color:var(--m2)"/></linearGradient><pattern id="nz" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M0 0h1v3H0z" fill="#fff"/></pattern></defs>');
-const drawB=()=>{const m=MET[W.m];['--m1','--m2','--m3'].forEach((k,i)=>bands.style.setProperty(k,m[i+1]));
- $('#bf').innerHTML=band(170,W.fw,ringDia(W.fs),'f');$('#bm').innerHTML=band(350,W.mw,ringDia(W.ms),'m');
+
+const bands=$('#bands');const BIMG={yg:['../img/demo/lux-amaurelle/cuoi-vang-1280.webp','Cặp nhẫn cưới vàng 18K trơn'],rg:['../img/demo/lux-amaurelle/cuoi-hong-1280.webp','Cặp nhẫn cưới vàng hồng trơn'],wg:['../img/demo/lux-amaurelle/cuoi-trang-1280.webp','Nhẫn cưới và nhẫn đính hôn kim loại trắng'],pt:['../img/demo/lux-amaurelle/cuoi-trang-1280.webp','Nhẫn cưới và nhẫn đính hôn bạch kim']};
+const drawB=()=>{const m=MET[W.m];swap(bands,...BIMG[W.m]);
  $('#fsz').textContent=W.fs;$('#msz').textContent=W.ms;
  const k=W.m==='pt'?1.42:1,fin=W.f==='bua'?1.2e6:0,pf=(W.fw===2?8.4e6:10.2e6)*k+fin+($('#fD').checked?4.6e6:0),pm=(W.mw===4?13.5e6:16.2e6)*k+fin+($('#mE').checked?.6e6:0);
  const fn={bong:'Bóng gương',nham:'Nhám satin',bua:'Vân búa'}[W.f];

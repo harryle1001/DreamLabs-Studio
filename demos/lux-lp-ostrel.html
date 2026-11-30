@@ -72,7 +72,9 @@ img{display:block;width:100%;height:100%;object-fit:cover}picture{display:block;
 /* configurator */
 .cf{display:grid;grid-template-columns:1fr 1fr;gap:var(--s5);align-items:start}
 .pv{position:relative;background:radial-gradient(60% 50% at 50% 45%,#1d2129,#0B0C0F 75%);border:1px solid var(--ln);aspect-ratio:1/1}
-.pv svg{width:100%;height:100%;display:block}
+.pv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:opacity .424s}.pv img.o{opacity:.2}
+.pv::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,12,15,.7),transparent 26%,transparent 74%,rgba(11,12,15,.75));pointer-events:none}
+.pv .rd{z-index:1}.pv .pc{position:absolute;left:var(--s3);right:var(--s3);bottom:var(--s3);z-index:1;font-size:11px;letter-spacing:.06em;color:#E8E6E1;opacity:.8}
 .pv .rd{position:absolute;left:var(--s3);top:var(--s3);right:var(--s3);display:flex;justify-content:space-between;gap:var(--s3)}
 .og{margin-bottom:var(--s5)}
 .og h3{display:flex;justify-content:space-between;gap:var(--s3);font-weight:400;padding-bottom:var(--s2);border-bottom:1px solid var(--ln);margin-bottom:var(--s3)}
@@ -176,7 +178,7 @@ footer p{font-size:13px;color:var(--mu);max-width:62ch}footer a{text-decoration:
 <section class="sec" id="cau-hinh"><div class="w">
  <div class="sh rv"><h2 class="ser h2">Chọn <i>cỡ</i> và <i>dây</i></h2><p>Cấu hình bạn chọn được gắn vào mã giữ suất. Ngày mở bán, boutique giữ đúng chiếc ấy cho bạn trong 48 giờ.</p></div>
  <div class="cf">
-  <div class="pv"><div class="rd"><span class="k" id="pvN">Abyssal 41</span><span class="k mu" id="pvS">Cao su cam đất</span></div><svg id="wsv" viewBox="-250 -250 500 500" role="img" aria-label="Hình vẽ đồng hồ theo cấu hình đang chọn"></svg></div>
+  <div class="pv"><div class="rd"><span class="k" id="pvN">Abyssal 41</span><span class="k mu" id="pvS">Cao su cam đất</span></div><img id="wsv" src="../img/demo/ostrel/hero-1280.webp" srcset="../img/demo/ostrel/hero-640.webp 640w, ../img/demo/ostrel/hero-1280.webp 1280w, ../img/demo/ostrel/hero-1920.webp 1920w" sizes="(max-width:900px) 100vw, 46vw" width="1280" height="1600" alt="Ảnh chụp mẫu đồng hồ lặn dây cao su cam" loading="lazy" decoding="async"><p class="pc" id="pvC">Ảnh chụp mẫu thật</p></div>
   <div>
    <div class="og"><h3 class="k">Cỡ vỏ <span id="oZ"></span></h3><div class="sg" id="gZ"></div></div>
    <div class="og"><h3 class="k">Dây <span id="oS"></span></h3><div class="sg" id="gS"></div></div>
@@ -250,33 +252,13 @@ const tick=()=>{let s=Math.max(0,Math.floor((L-Date.now())/1000));const d=Math.f
 tick();setInterval(tick,1000);
 /* cấu hình — giá minh họa */
 const SZ=[{n:'39 mm',d:39,p:168e6,t:'Cổ tay dưới 17 cm'},{n:'41 mm',d:41,p:176e6,t:'Cổ tay từ 17 cm'}];
-const ST=[{n:'Cao su cam đất',k:'rub',c:'#C9562E',x:3.2e6},{n:'Cao su đen',k:'rub',c:'#16171a',x:3.2e6},{n:'Thép mắt xích',k:'steel',c:'#8f949a',x:24e6},{n:'Da lộn xám',k:'suede',c:'#6c6a66',x:4.8e6}];
+const ST=[{n:'Cao su cam đất',c:'#C9562E',x:3.2e6,i:'hero',a:'Đồng hồ lặn dây cao su cam trên nền tối'},{n:'Cao su đen',c:'#16171a',x:3.2e6,i:'den',a:'Đồng hồ mặt số đen, dây đen trên nền đen'},{n:'Thép mắt xích',c:'#8f949a',x:24e6,i:'thep',a:'Đồng hồ thép đeo trên cổ tay'},{n:'Da lộn xám',c:'#6c6a66',x:4.8e6,i:'den',a:'Đồng hồ mặt số đen trên nền đen',t:'Ảnh chụp mẫu thật · dây da lộn xám xem tại boutique'}];
 const C={z:1,s:0};
 const grp=(id,arr,key,f)=>{$(id).innerHTML=arr.map((o,i)=>`<button type="button" data-k="${key}" data-v="${i}" aria-pressed="false">${f(o)}</button>`).join('')};
 grp('#gZ',SZ,'z',o=>`<span><b>${o.n}</b><small>${o.t}</small></span>`);
 grp('#gS',ST,'s',o=>`<i style="background:${o.c}"></i><span><b>${o.n}</b><small>Dây thứ hai: ${pv(o.x)}</small></span>`);
 $('#fZ').innerHTML=SZ.map((o,i)=>`<option value="${i}">${o.n}</option>`).join('');$('#fS').innerHTML=ST.map((o,i)=>`<option value="${i}">${o.n}</option>`).join('');
-const draw=()=>{const z=SZ[C.z],s=ST[C.s],R=z.d*4.4,sw=R*.62;let h='';
- h+=`<defs><linearGradient id="cs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8eaec"/><stop offset=".5" stop-color="#8d9196"/><stop offset="1" stop-color="#d3d6d9"/></linearGradient><radialGradient id="dl" cx=".4" cy=".35"><stop offset="0" stop-color="#2a2f38"/><stop offset="1" stop-color="#0c0e12"/></radialGradient>
- <pattern id="lk" width="${sw*2}" height="26" patternUnits="userSpaceOnUse" x="${-sw}"><rect width="${sw*2}" height="26" fill="#6b6f74"/><rect x="2" y="2" width="${sw*.6-3}" height="22" rx="3" fill="url(#cs)"/><rect x="${sw*.6+1}" y="2" width="${sw*.8-2}" height="22" rx="3" fill="#c4c7cb"/><rect x="${sw*1.4}" y="2" width="${sw*.6-3}" height="22" rx="3" fill="url(#cs)"/></pattern>
- <pattern id="sd" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="${s.c}"/><circle cx="2" cy="2" r=".8" fill="#fff" opacity=".08"/><circle cx="5" cy="4" r=".7" fill="#000" opacity=".15"/></pattern></defs>`;
- const fill=s.k==='steel'?'url(#lk)':s.k==='suede'?'url(#sd)':s.c;
- h+=`<g id="stp"><path d="M${-sw} ${-R*.8} L${sw} ${-R*.8} L${sw*.9} -250 L${-sw*.9} -250Z" fill="${fill}"/><path d="M${-sw} ${R*.8} L${sw} ${R*.8} L${sw*.9} 250 L${-sw*.9} 250Z" fill="${fill}"/>`;
- if(s.k==='rub')for(let i=0;i<5;i++)h+=`<ellipse cx="0" cy="${R*1.25+i*20}" rx="5" ry="3.5" fill="#000" opacity=".45"/>`;
- if(s.k==='suede')h+=`<path d="M${-sw*.82} ${-R*.8} L${-sw*.75} -250 M${sw*.82} ${-R*.8} L${sw*.75} -250 M${-sw*.82} ${R*.8} L${-sw*.75} 250 M${sw*.82} ${R*.8} L${sw*.75} 250" stroke="#E8E6E1" stroke-opacity=".5" stroke-dasharray="4 4"/>`;
- h+=`</g>`;
- h+=`<rect x="${-sw-6}" y="${-R*1.02}" width="${2*sw+12}" height="${R*2.04}" rx="14" fill="url(#cs)"/><circle r="${R}" fill="url(#cs)"/><rect x="${R-4}" y="-14" width="20" height="28" rx="4" fill="url(#cs)"/>`;
- h+=`<g id="bz"><circle r="${R*.96}" fill="#141619"/><path d="M0 0 L0 ${-R*.96} A${R*.96} ${R*.96} 0 0 1 ${R*.96*Math.sin(Math.PI/1.5)} ${-R*.96*Math.cos(Math.PI/1.5)}Z" fill="#7b1f1d"/>`;
- for(let i=0;i<60;i++){const big=i%5===0;h+=`<rect x="-1" y="${-R*.95}" width="2" height="${big?R*.1:R*.05}" fill="#E8E6E1" opacity="${big?.9:.5}" transform="rotate(${i*6})"/>`}
- h+=`<path d="M0 ${-R*.93} l-8 12 h16z" fill="#D9653B"/></g>`;
- h+=`<circle r="${R*.76}" fill="url(#dl)"/>`;
- for(let i=0;i<12;i++)h+=i%3?`<circle cx="0" cy="${-R*.64}" r="${R*.045}" fill="#e9f0ea" transform="rotate(${i*30})"/>`:`<rect x="${-R*.035}" y="${-R*.7}" width="${R*.07}" height="${R*.15}" fill="#e9f0ea" transform="rotate(${i*30})"/>`;
- h+=`<text y="${-R*.3}" text-anchor="middle" font-family="Noto Serif Display, serif" font-size="${R*.1}" letter-spacing="${R*.04}" fill="#E8E6E1">OSTREL</text><text y="${R*.36}" text-anchor="middle" font-family="Chakra Petch, sans-serif" font-size="${R*.06}" letter-spacing="${R*.02}" fill="#9DB4C0">ABYSSAL · 300 M</text><text y="${R*.47}" text-anchor="middle" font-family="Chakra Petch, sans-serif" font-size="${R*.055}" fill="#D9653B">— / 188</text>`;
- h+=`<g id="hh"><path d="M-6 10 L-5 ${-R*.38} L0 ${-R*.46} L5 ${-R*.38} L6 10Z" fill="#e9f0ea"/></g><g id="hm"><path d="M-4 12 L-3 ${-R*.62} L0 ${-R*.68} L3 ${-R*.62} L4 12Z" fill="#e9f0ea"/></g><g id="hs"><rect x="-1" y="${-R*.66}" width="2" height="${R*.8}" fill="#D9653B"/><circle cy="${-R*.42}" r="5" fill="none" stroke="#D9653B" stroke-width="2"/></g><circle r="5" fill="#D9653B"/>`;
- $('#wsv').innerHTML=h;hands()};
-const hands=()=>{const d=new Date(),h=d.getHours()%12+d.getMinutes()/60,m=d.getMinutes()+d.getSeconds()/60,s=d.getSeconds();
- const a=(id,deg)=>{const e=$(id);e&&e.setAttribute('transform',`rotate(${deg})`)};a('#hh',h*30);a('#hm',m*6);a('#hs',s*6)};
-setInterval(hands,1000);
+const draw=()=>{const s=ST[C.s],im=$('#wsv'),src=`../img/demo/ostrel/${s.i}-1280.webp`;$('#pvC').textContent=s.t||'Ảnh chụp mẫu thật · '+s.n.toLowerCase();if(im.getAttribute('src')===src)return;im.src=src;im.srcset=`../img/demo/ostrel/${s.i}-640.webp 640w, ../img/demo/ostrel/${s.i}-1280.webp 1280w, ../img/demo/ostrel/${s.i}-1920.webp 1920w`;im.alt=s.a};
 const upd=()=>{$$('[data-k]').forEach(b=>b.setAttribute('aria-pressed',C[b.dataset.k]==b.dataset.v));const z=SZ[C.z],s=ST[C.s];
  $('#oZ').textContent=z.n;$('#oS').textContent=s.n;$('#pvN').textContent='Abyssal '+z.d;$('#pvS').textContent=s.n;
  $('#sW').textContent=pv(z.p);$('#sX').textContent=pv(s.x);$('#sT').textContent=pv(z.p);$('#fZ').value=C.z;$('#fS').value=C.s;draw();

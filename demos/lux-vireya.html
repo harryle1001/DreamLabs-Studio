@@ -105,8 +105,8 @@ img{display:block;width:100%;height:100%;object-fit:cover}picture{display:block;
 .pd{display:flex;flex-direction:column;gap:var(--s3);animation:fd .8s var(--eo) both;animation-delay:calc(var(--i,0)*60ms)}
 .pd.off{display:none}
 .pd .vs{aspect-ratio:4/5;border-radius:21px;background:var(--bgc,#E6EDE4);display:grid;place-items:center;position:relative;overflow:hidden}
-.pd .vs svg{width:44%;height:auto;transition:transform .8s var(--eo)}
-.pd:hover .vs svg{transform:translateY(-8px) rotate(-3deg)}
+.pd .vs img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--eo)}
+.pd:hover .vs img{transform:scale(1.04)}
 .pd .vs .t{position:absolute;left:var(--s3);top:var(--s3);font-size:11px;background:rgba(246,246,241,.8);padding:2px 10px;border-radius:999px}
 .pd h3{font-family:var(--fd);font-weight:400;font-size:26px;line-height:1.05}
 .pd p{font-size:13px;color:var(--mu)}
@@ -138,7 +138,7 @@ img{display:block;width:100%;height:100%;object-fit:cover}picture{display:block;
 .cl{display:grid;gap:var(--s3)}
 .ci{display:grid;grid-template-columns:55px 1fr auto;gap:var(--s3);align-items:center;padding-bottom:var(--s3);border-bottom:1px solid var(--ln)}
 .ci .sw{width:55px;height:55px;border-radius:13px;display:grid;place-items:center}
-.ci .sw svg{width:42%}
+.ci .sw{overflow:hidden}.ci .sw img{width:100%;height:100%;object-fit:cover}
 .ci small{display:block;color:var(--mu);font-size:12px}
 .qt{display:flex;align-items:center;gap:4px}
 .qt button{width:34px;height:34px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--ln)}
@@ -247,25 +247,22 @@ try{parent!==window&&parent.postMessage({wkDemo:'lux-vireya',smDemo:'lux-vireya'
 const ASK=20e6,vnd=n=>Math.round(n).toLocaleString('vi-VN')+'đ',pv=n=>n>ASK?'Liên hệ':vnd(n);
 addEventListener('scroll',()=>$('#hd').classList.toggle('sc',scrollY>20),{passive:true});
 /* sản phẩm concept */
-const V={dropper:(c,l)=>`<svg viewBox="0 0 60 120" aria-hidden="true"><rect x="22" y="4" width="16" height="22" rx="7" fill="#1B2622"/><rect x="25" y="24" width="10" height="8" fill="#3a4a44"/><path d="M14 40Q14 32 22 32H38Q46 32 46 40V110Q46 116 40 116H20Q14 116 14 110Z" fill="${c}"/><path d="M18 44V108" stroke="${l}" stroke-width="3" stroke-linecap="round" opacity=".6"/></svg>`,
- jar:(c,l)=>`<svg viewBox="0 0 90 80" aria-hidden="true"><rect x="10" y="8" width="70" height="18" rx="5" fill="#1B2622"/><path d="M6 30H84V70Q84 76 78 76H12Q6 76 6 70Z" fill="${c}"/><path d="M12 36H40" stroke="${l}" stroke-width="3" stroke-linecap="round" opacity=".6"/></svg>`,
- tube:(c,l)=>`<svg viewBox="0 0 50 130" aria-hidden="true"><path d="M8 4H42L38 96H12Z" fill="${c}"/><rect x="14" y="96" width="22" height="30" rx="4" fill="#1B2622"/><path d="M14 10L17 88" stroke="${l}" stroke-width="3" stroke-linecap="round" opacity=".6"/></svg>`,
- pump:(c,l)=>`<svg viewBox="0 0 60 130" aria-hidden="true"><path d="M26 6H44V12H34V22H26Z" fill="#1B2622"/><rect x="22" y="22" width="16" height="12" rx="2" fill="#1B2622"/><rect x="12" y="34" width="36" height="92" rx="10" fill="${c}"/><path d="M18 42V118" stroke="${l}" stroke-width="3" stroke-linecap="round" opacity=".6"/></svg>`};
+const pim=p=>`<img src="../img/${p.im}.webp" alt="${p.ia}" loading="lazy" decoding="async">`;
 const P=[
- {id:'gel',n:'Gel rửa mặt Sương',s:'clean',v:'pump',c:'#DDE9E0',l:'#fff',bg:'#E3ECE4',p:320000,k:['dầu','lỗ chân lông'],t:'Gel trong, ít bọt',d:'Chiết xuất trà xanh, chất làm sạch dịu từ dừa.'},
- {id:'milk',n:'Sữa rửa mặt Mây',s:'clean',v:'tube',c:'#F3E6DA',l:'#fff',bg:'#F2EAE1',p:340000,k:['khô','nhạy'],t:'Sữa mềm, không căng',d:'Yến mạch, glycerin thực vật.'},
- {id:'toner',n:'Nước cân bằng Hồng Sớm',s:'tone',v:'pump',c:'#F2C9B8',l:'#fff',bg:'#F6DFD3',p:380000,k:['khô','xỉn'],t:'Nước mỏng, mát',d:'Nước hoa hồng chưng cất, chiết xuất rau má.'},
- {id:'serC',n:'Serum Rạng',s:'serum',v:'dropper',c:'#E7A86B',l:'#fff',bg:'#F4E2CC',p:620000,k:['xỉn'],t:'Serum trong, hơi ấm',d:'Dẫn xuất vitamin C ổn định, chiết xuất cam thảo.'},
- {id:'serB',n:'Serum Lặng',s:'serum',v:'dropper',c:'#A9C3B0',l:'#fff',bg:'#DCE8DE',p:590000,k:['nhạy','dầu','lỗ chân lông'],t:'Gel lỏng, không dính',d:'Chiết xuất rau má, kẽm PCA, niacinamide nồng độ vừa.'},
- {id:'cream',n:'Kem Đêm Nhung',s:'cream',v:'jar',c:'#EFE4D4',l:'#fff',bg:'#EEE6DA',p:680000,k:['khô','nhạy'],t:'Kem dày, đọng lớp mỏng',d:'Bơ hạt mỡ, ceramide thực vật, dầu jojoba.'},
- {id:'lotion',n:'Lotion Ngày Gió',s:'cream',v:'tube',c:'#D6E4EA',l:'#fff',bg:'#E1EBEE',p:450000,k:['dầu','lỗ chân lông','xỉn'],t:'Lotion lỏng, ráo nhanh',d:'Glycerin, chiết xuất trà xanh, không mùi thêm.'},
- {id:'spf',n:'Kem chống nắng Lụa',s:'spf',v:'tube',c:'#F6F0E2',l:'#E9D9B8',bg:'#F2ECDD',p:420000,k:['dầu','khô','nhạy','xỉn','lỗ chân lông'],t:'Mỏng, không vệt trắng',d:'Bộ lọc khoáng và hữu cơ phổ rộng.'}];
+ {id:'gel',im:'real/skin-white/01-p-640',ia:'Chai bơm trắng trên khối đá',n:'Gel rửa mặt Sương',s:'clean',bg:'#E3ECE4',p:320000,k:['dầu','lỗ chân lông'],t:'Gel trong, ít bọt',d:'Chiết xuất trà xanh, chất làm sạch dịu từ dừa.'},
+ {id:'milk',im:'real/skin-white/02-p-640',ia:'Chai trắng cạnh khăn bông',n:'Sữa rửa mặt Mây',s:'clean',bg:'#F2EAE1',p:340000,k:['khô','nhạy'],t:'Sữa mềm, không căng',d:'Yến mạch, glycerin thực vật.'},
+ {id:'toner',im:'real/skin-white/04-p-640',ia:'Chai bơm trắng và bọt biển',n:'Nước cân bằng Hồng Sớm',s:'tone',bg:'#F6DFD3',p:380000,k:['khô','xỉn'],t:'Nước mỏng, mát',d:'Nước hoa hồng chưng cất, chiết xuất rau má.'},
+ {id:'serC',im:'photo/my-pham-7795881',ia:'Lọ serum thủy tinh nâu trên khay gỗ',n:'Serum Rạng',s:'serum',bg:'#F4E2CC',p:620000,k:['xỉn'],t:'Serum trong, hơi ấm',d:'Dẫn xuất vitamin C ổn định, chiết xuất cam thảo.'},
+ {id:'serB',im:'photo/my-pham-8490222',ia:'Lọ dầu dưỡng trên lá xanh',n:'Serum Lặng',s:'serum',bg:'#DCE8DE',p:590000,k:['nhạy','dầu','lỗ chân lông'],t:'Gel lỏng, không dính',d:'Chiết xuất rau má, kẽm PCA, niacinamide nồng độ vừa.'},
+ {id:'cream',im:'demo/oriselle/kem-640',ia:'Lớp kem dưỡng dày',n:'Kem Đêm Nhung',s:'cream',bg:'#EEE6DA',p:680000,k:['khô','nhạy'],t:'Kem dày, đọng lớp mỏng',d:'Bơ hạt mỡ, ceramide thực vật, dầu jojoba.'},
+ {id:'lotion',im:'real/skin-white/03-p-640',ia:'Bộ chai trắng trên nền sáng',n:'Lotion Ngày Gió',s:'cream',bg:'#E1EBEE',p:450000,k:['dầu','lỗ chân lông','xỉn'],t:'Lotion lỏng, ráo nhanh',d:'Glycerin, chiết xuất trà xanh, không mùi thêm.'},
+ {id:'spf',im:'demo/lumaive/da-640',ia:'Vệt kem mỏng trên nền sáng',n:'Kem chống nắng Lụa',s:'spf',bg:'#F2ECDD',p:420000,k:['dầu','khô','nhạy','xỉn','lỗ chân lông'],t:'Mỏng, không vệt trắng',d:'Bộ lọc khoáng và hữu cơ phổ rộng.'}];
 const PM=Object.fromEntries(P.map(p=>[p.id,p]));
 const K=[['all','Tất cả'],['khô','Khô ráp'],['dầu','Bóng dầu'],['xỉn','Xỉn màu'],['nhạy','Dễ ửng đỏ'],['lỗ chân lông','Lỗ chân lông']];
 let F='all';
 const shop=()=>{$('#fl').innerHTML=K.map(k=>`<button type="button" data-f="${k[0]}" aria-pressed="${F===k[0]}">${k[1]}</button>`).join('');
  const list=P.filter(p=>F==='all'||p.k.includes(F));
- $('#gr').innerHTML=list.map((p,i)=>`<article class="pd" style="--i:${i}"><div class="vs" style="--bgc:${p.bg}">${V[p.v](p.c,p.l)}<span class="t">${p.t}</span></div><h3>${p.n}</h3><p>${p.d}</p><div class="row"><b>${pv(p.p)}</b><button class="add" type="button" data-add="${p.id}">Thêm vào giỏ</button></div></article>`).join('')||'<p class="empty">Chưa có sản phẩm cho lựa chọn này.</p>';
+ $('#gr').innerHTML=list.map((p,i)=>`<article class="pd" style="--i:${i}"><div class="vs" style="--bgc:${p.bg}">${pim(p)}<span class="t">${p.t}</span></div><h3>${p.n}</h3><p>${p.d}</p><div class="row"><b>${pv(p.p)}</b><button class="add" type="button" data-add="${p.id}">Thêm vào giỏ</button></div></article>`).join('')||'<p class="empty">Chưa có sản phẩm cho lựa chọn này.</p>';
 };
 $('#fl').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){F=b.dataset.f;shop()}});
 /* quiz */
@@ -311,7 +308,7 @@ try{CART=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){CART={}}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(CART))}catch(e){}};
 const cart=()=>{const ids=Object.keys(CART).filter(id=>PM[id]&&CART[id]>0);const n=ids.reduce((s,id)=>s+CART[id],0),t=ids.reduce((s,id)=>s+CART[id]*PM[id].p,0);
  $('#cc').textContent=n;$('#ct').textContent=pv(t);
- $('#cl').innerHTML=ids.length?ids.map(id=>{const p=PM[id];return`<div class="ci"><span class="sw" style="background:${p.bg}">${V[p.v](p.c,p.l)}</span><span>${p.n}<small>${pv(p.p)}</small></span><span class="qt"><button type="button" data-dec="${id}" aria-label="Bớt ${p.n}">−</button><output>${CART[id]}</output><button type="button" data-inc="${id}" aria-label="Thêm ${p.n}">+</button></span></div>`}).join(''):'<p class="fine">Giỏ đang trống. Làm quiz để nhận gợi ý nhé.</p>'};
+ $('#cl').innerHTML=ids.length?ids.map(id=>{const p=PM[id];return`<div class="ci"><span class="sw" style="background:${p.bg}">${pim(p)}</span><span>${p.n}<small>${pv(p.p)}</small></span><span class="qt"><button type="button" data-dec="${id}" aria-label="Bớt ${p.n}">−</button><output>${CART[id]}</output><button type="button" data-inc="${id}" aria-label="Thêm ${p.n}">+</button></span></div>`}).join(''):'<p class="fine">Giỏ đang trống. Làm quiz để nhận gợi ý nhé.</p>'};
 const add=(id,bump=true)=>{CART[id]=(CART[id]||0)+1;save();cart();if(bump){const c=$('#cb');c.classList.add('bump');setTimeout(()=>c.classList.remove('bump'),300)}};
 D.addEventListener('click',e=>{const a=e.target.closest('[data-add]');if(a){add(a.dataset.add);a.textContent='Đã thêm ✓';setTimeout(()=>{const p=PM[a.dataset.add];a.textContent=a.closest('.rc')?pv(p.p)+' +':'Thêm vào giỏ'},1200)}});
 $('#cl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const id=b.dataset.inc||b.dataset.dec;CART[id]=(CART[id]||0)+(b.dataset.inc?1:-1);if(CART[id]<=0)delete CART[id];save();cart()});

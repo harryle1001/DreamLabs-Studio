@@ -1,5 +1,6 @@
-/* Phòng mẫu — Motion Graphic. Sáu phim đầu dựng từ ảnh / cảnh quay thật (Pexels) + đồ họa chuyển động bằng code (GSAP, nguồn ở tools/reel3/films/motion-*.js,
-   xuất từng khung hình qua Playwright + ffmpeg: H.264 yuv420p, 30fps, nhạc nền tự tổng hợp). Nguồn hình ghi ở tools/reel3/CREDITS.md. Thương hiệu đều là concept của Dream Labs. */
+/* Phòng mẫu — Motion Graphic. Các phim dựng từ cảnh quay / ảnh chụp thật (Pexels). Phim orvele, valmere, calvente, navelia: đồ họa chuyển động bằng code
+   (GSAP, tools/reel3/films/motion-*.js, nguồn hình ở tools/reel3/CREDITS.md). Phim ophelise, clemora, hienmoc, lyseve: dựng bằng ffmpeg từ cảnh quay 4K
+   (tools/realcut/, nguồn + tác giả ở media/CREDITS.md). Thương hiệu đều là concept của Dream Labs. */
 (window.DL_SAMPLES = window.DL_SAMPLES || {}).motion = [
   {
     id: 'motion-orvele', title: 'Maison Orvèle — Ambre Minuit', industry: 'Nước hoa',
@@ -10,12 +11,12 @@
     src: 'media/sm-motion-orvele.mp4?v=r1', poster: 'media/sm-motion-orvele.webp', ratio: '16:9', duration: 8
   },
   {
-    id: 'motion-talvere', title: 'Talvère — Arc 28', industry: 'Túi xách',
-    desc: 'Phim ra mắt túi cho Reels/TikTok dựng từ cảnh quay và ảnh chụp thật: ba cảnh túi da cam trên nền xám, chữ lớn bật theo nhịp, chuyển cảnh whip và flash, kết bằng tiêu đề và ngày mở bán. Hình từ thư viện Pexels; đồ họa, dựng và màu do Dream Labs làm.',
-    tags: ['Ra mắt sản phẩm', 'Reels / TikTok', 'Cảnh quay thật'],
+    id: 'motion-clemora', title: 'Clémora — Petit Sac', industry: 'Túi xách',
+    desc: 'Phim ra mắt túi dọc 9:16 cho Reels/TikTok, 13 giây từ cảnh quay thật trong studio: người mẫu cầm túi da cam, cận tay mở nắp, quai thắt nút, dáng đứng toàn thân; chữ serif lớn, chú thích ngắn và thẻ kết có ngày mở bán. Cảnh quay thật 4K từ thư viện Pexels; dựng, chỉnh màu và chữ do Dream Labs làm.',
+    tags: ['Ra mắt sản phẩm', 'Reels / TikTok', 'Cảnh quay thật 4K'],
     pkg: 'Motion Graphic — Chuyên nghiệp',
-    cover: 'img/sm-motion-talvere.webp', kind: 'video',
-    src: 'media/sm-motion-talvere.mp4?v=r1', poster: 'media/sm-motion-talvere.webp', ratio: '9:16', duration: 8
+    cover: 'img/sm-motion-clemora.webp', kind: 'video',
+    src: 'media/sm-motion-clemora.mp4?v=rc1', poster: 'media/sm-motion-clemora.webp', ratio: '9:16', duration: 13
   },
   {
     id: 'motion-valmere', title: 'Valmère — Logo animation', industry: 'Đồng hồ',
@@ -34,12 +35,12 @@
     src: 'media/sm-motion-calvente.mp4?v=r1', poster: 'media/sm-motion-calvente.webp', ratio: '9:16', duration: 7
   },
   {
-    id: 'motion-thaverine', title: 'Thavérine — Hành trình một viên đá', industry: 'Trang sức',
-    desc: 'Infographic 4 chặng chế tác trên ảnh và cảnh quay thật: đá thô, đá đã cắt giác, thợ đính đá trên bàn nghề, chiếc nhẫn hoàn thiện. Số liệu đếm lên, thanh tiến trình chạy theo từng bước. Hình từ thư viện Pexels; đồ họa, dựng và màu do Dream Labs làm. Số liệu minh họa.',
-    tags: ['Infographic', 'Explainer', 'Số liệu động'],
+    id: 'motion-ophelise', title: 'Ophélise — Haute Joaillerie', industry: 'Trang sức',
+    desc: 'Phim trang sức 15 giây từ cảnh quay macro thật trong xưởng kim hoàn: khung nhẫn vàng, thợ giũa tay, viên đá bắt nắng, lam ngọc viền kim cương, chiếc nhẫn trên cánh hồng. Máy quay đẩy chậm, chuyển cảnh mềm theo nhịp tỷ lệ vàng, màu ấm kiểu linen, tiêu đề serif và chú thích tiếng Việt. Cảnh quay thật 4K từ thư viện Pexels; dựng, chỉnh màu và chữ do Dream Labs làm.',
+    tags: ['Phim sản phẩm', 'Cảnh quay thật 4K', 'Macro'],
     pkg: 'Motion Graphic — Chuyên nghiệp',
-    cover: 'img/sm-motion-thaverine.webp', kind: 'video',
-    src: 'media/sm-motion-thaverine.mp4?v=r1', poster: 'media/sm-motion-thaverine.webp', ratio: '16:9', duration: 9.6
+    cover: 'img/sm-motion-ophelise.webp', kind: 'video',
+    src: 'media/sm-motion-ophelise.mp4?v=rc1', poster: 'media/sm-motion-ophelise.webp', ratio: '16:9', duration: 15.2
   },
   {
     id: 'motion-navelia', title: 'Navélia 62 — Lễ hạ thủy', industry: 'Du thuyền',
@@ -50,11 +51,19 @@
     src: 'media/sm-motion-navelia.mp4?v=r1', poster: 'media/sm-motion-navelia.webp', ratio: '16:9', duration: 8
   },
   {
-    id: 'motion-studio3d', title: 'Dream Labs 3D Studio — Sáu vật thật', industry: 'Nội thất',
-    desc: 'Phim sản phẩm 3D 17 giây: sáu món đồ quét 3D từ vật thật (Poly Haven, CC0) đặt trên bệ đá viền đồng, máy quay lượn và đẩy sát, ánh sáng lướt qua bề mặt đồng, gốm, sứ, gỗ; chữ tên sản phẩm hiện theo nhịp. Toàn bộ dựng bằng Three.js trong trình duyệt.',
-    tags: ['Phim sản phẩm 3D', 'Quét 3D vật thật', 'Ánh sáng studio'],
+    id: 'motion-hienmoc', title: 'Hiên Mộc — Residences', industry: 'Nội thất',
+    desc: 'Phim giới thiệu nhà mẫu 14 giây từ cảnh quay thật trong một ngôi nhà gỗ và kính: phòng khách trần cao ngập nắng, góc nhìn từ tầng lửng, cầu thang tường đá chẻ. Máy trượt chậm, mỗi cảnh hơn bốn giây để người xem kịp cảm nhận không gian, chữ serif và chú thích từng khu. Cảnh quay thật 4K từ thư viện Pexels; dựng, chỉnh màu và chữ do Dream Labs làm.',
+    tags: ['Bất động sản', 'Nội thất', 'Cảnh quay thật 4K'],
     pkg: 'Motion Graphic — Chuyên nghiệp',
-    cover: 'img/sm-motion-studio3d.webp', kind: 'video',
-    src: 'media/sm-motion-studio3d.mp4?v=a1', poster: 'media/sm-motion-studio3d.webp', ratio: '16:9', duration: 17
+    cover: 'img/sm-motion-hienmoc.webp', kind: 'video',
+    src: 'media/sm-motion-hienmoc.mp4?v=rc1', poster: 'media/sm-motion-hienmoc.webp', ratio: '16:9', duration: 14
+  },
+  {
+    id: 'motion-lyseve', title: 'Lysève — Crème de Nuit', industry: 'Mỹ phẩm',
+    desc: 'Phim mỹ phẩm 13 giây từ cảnh quay thật: hũ kem dưỡng đêm, kết cấu kem trên đầu ngón tay, tay mở nắp hũ, nghi thức buổi tối bên đèn ngủ. Màu kem – hồng phấn, máy đẩy chậm, chú thích ngắn kể ba bước dùng sản phẩm. Cảnh quay thật 4K từ thư viện Pexels; dựng, chỉnh màu và chữ do Dream Labs làm.',
+    tags: ['Phim sản phẩm', 'Mỹ phẩm', 'Cảnh quay thật 4K'],
+    pkg: 'Motion Graphic — Chuyên nghiệp',
+    cover: 'img/sm-motion-lyseve.webp', kind: 'video',
+    src: 'media/sm-motion-lyseve.mp4?v=rc1', poster: 'media/sm-motion-lyseve.webp', ratio: '16:9', duration: 13
   }
 ];

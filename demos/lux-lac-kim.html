@@ -216,7 +216,7 @@ input,select,textarea{font:inherit;color:inherit}
  <div class="hdg"><p class="k" data-r>Tính giá</p><h2 class="h2" data-r style="--i:1">Giá theo <i>chỉ và phân</i></h2><p data-r style="--i:2">Giá = giá vàng × trọng lượng + công chế tác. 1 chỉ = 10 phân = 3,75 gam.</p></div>
  <div class="calc">
   <div>
-   <div class="blk" data-r><h3>Món <b id="pnm">Nhẫn Sen</b></h3><div class="ch" id="gP"></div></div>
+   <div class="blk" data-r><h3>Món <b id="pnm">Nhẫn Vân Chỉ</b></h3><div class="ch" id="gP"></div></div>
    <div class="blk" data-r><h3>Tuổi vàng <b id="anm">24K</b></h3>
     <div class="ch age" id="gA"><button type="button" data-v="24"><b>24K</b><small>Vàng 9999 · 99,99%</small></button><button type="button" data-v="18"><b>18K</b><small>Vàng 750 · 75%</small></button></div></div>
    <div class="blk" data-r><h3>Trọng lượng <b id="gnm">1 chỉ 5 phân · 5,63 g</b></h3>
@@ -225,7 +225,7 @@ input,select,textarea{font:inherit;color:inherit}
    <div class="blk" data-r><h3>Size <b id="snm">Size 12</b></h3><div class="ch" id="gS"></div><p class="sm" style="color:var(--mut)">Chưa biết size? <a href="#size" style="color:var(--red);text-decoration:underline;display:inline-block;padding:10px 0;margin:-10px 0">Xem hướng dẫn đo</a></p></div>
   </div>
   <div class="bill" data-r>
-   <h3 id="bnm">Nhẫn Sen · 24K</h3>
+   <h3 id="bnm">Nhẫn Vân Chỉ · 24K</h3>
    <div class="ln"><span>Giá vàng minh họa / chỉ</span><b id="b1">—</b></div>
    <div class="ln"><span>× Trọng lượng</span><b id="b2">—</b></div>
    <div class="ln"><span>= Tiền vàng</span><b id="b3">—</b></div>
@@ -288,6 +288,7 @@ input,select,textarea{font:inherit;color:inherit}
  <div class="zm-b"><button type="button" data-zm="out" aria-label="Thu nhỏ">−</button><span class="zm-o">100%</span><button type="button" data-zm="in" aria-label="Phóng to">+</button></div>
 </div>
 <template id="pics">
+ <div data-k="nhan"><picture><source type="image/avif" srcset="../img/demo/lux-lac-kim/nhan-640.avif 640w, ../img/demo/lux-lac-kim/nhan-1280.avif 1280w, ../img/demo/lux-lac-kim/nhan-1920.avif 1920w" sizes="(max-width:760px) 92vw, (max-width:1100px) 46vw, 430px"><img src="../img/demo/lux-lac-kim/nhan-1280.webp" srcset="../img/demo/lux-lac-kim/nhan-640.webp 640w, ../img/demo/lux-lac-kim/nhan-1280.webp 1280w, ../img/demo/lux-lac-kim/nhan-1920.webp 1920w" sizes="(max-width:760px) 92vw, (max-width:1100px) 46vw, 430px" width="1280" height="960" alt="Bàn tay đặt chiếc nhẫn vàng ba hàng vân hạt lên mảnh vải thô" loading="lazy" decoding="async"></picture></div>
  <div data-k="lua"><picture><source type="image/avif" srcset="../img/demo/lux-lac-kim/lua-640.avif 640w, ../img/demo/lux-lac-kim/lua-1280.avif 1280w, ../img/demo/lux-lac-kim/lua-1920.avif 1920w, ../img/demo/lux-lac-kim/lua-2560.avif 2560w" sizes="(max-width:760px) 92vw, (max-width:1100px) 46vw, 640px"><img src="../img/demo/lux-lac-kim/lua-1280.webp" srcset="../img/demo/lux-lac-kim/lua-640.webp 640w, ../img/demo/lux-lac-kim/lua-1280.webp 1280w, ../img/demo/lux-lac-kim/lua-1920.webp 1920w, ../img/demo/lux-lac-kim/lua-2560.webp 2560w" sizes="(max-width:760px) 92vw, (max-width:1100px) 46vw, 640px" width="1280" height="1280" alt="Đôi vòng vàng chạm hoa trên nền lụa kem" loading="lazy" decoding="async"></picture></div>
  <div data-k="kieng"><picture><source type="image/avif" srcset="../img/demo/lux-lac-kim/kieng-640.avif 640w, ../img/demo/lux-lac-kim/kieng-1280.avif 1280w, ../img/demo/lux-lac-kim/kieng-1920.avif 1920w, ../img/demo/lux-lac-kim/kieng-2560.avif 2560w" sizes="(max-width:760px) 92vw, (max-width:1100px) 46vw, 640px"><img src="../img/demo/lux-lac-kim/kieng-1280.webp" srcset="../img/demo/lux-lac-kim/kieng-640.webp 640w, ../img/demo/lux-lac-kim/kieng-1280.webp 1280w, ../img/demo/lux-lac-kim/kieng-1920.webp 1920w, ../img/demo/lux-lac-kim/kieng-2560.webp 2560w" sizes="(max-width:760px) 92vw, (max-width:1100px) 46vw, 640px" width="1280" height="853" alt="Hai chiếc vòng vàng bản lớn chạm nổi trên nền tối" loading="lazy" decoding="async"></picture></div>
  <div data-k="bim"><picture><source type="image/avif" srcset="../img/demo/lux-lac-kim/bim-640.avif 640w, ../img/demo/lux-lac-kim/bim-1280.avif 1280w, ../img/demo/lux-lac-kim/bim-1920.avif 1920w" sizes="(max-width:760px) 92vw, (max-width:1100px) 46vw, 430px"><img src="../img/demo/lux-lac-kim/bim-1280.webp" srcset="../img/demo/lux-lac-kim/bim-640.webp 640w, ../img/demo/lux-lac-kim/bim-1280.webp 1280w, ../img/demo/lux-lac-kim/bim-1920.webp 1920w" sizes="(max-width:760px) 92vw, (max-width:1100px) 46vw, 430px" width="1280" height="1600" alt="Lắc tay vàng tết bím trên nền nhung xanh đậm" loading="lazy" decoding="async"></picture></div>
@@ -364,11 +365,10 @@ const P=[
  {k:'kieng',n:'Kiềng Trống Đồng',sz:'v',c:[6.8e6,5.6e6],w:50,d:'Bản lớn, vòng chim Lạc'},
  {k:'bim',n:'Lắc Mây Tết',sz:'l',c:[3.6e6,2.9e6],w:20,d:'Ba sợi tết như mây cuộn'},
  {k:'day',n:'Dây Vảy Rồng',sz:'d',c:[2.8e6,2.2e6],w:25,d:'Mắt xích vảy, mặt chạm'},
- {k:'svg',n:'Nhẫn Sen',sz:'n',c:[1.2e6,1e6],w:15,d:'Mặt sen năm cánh'}];
+ {k:'nhan',n:'Nhẫn Vân Chỉ',sz:'n',c:[1.2e6,1e6],w:15,d:'Ba hàng vân hạt nổi'}];
 const GP={24:15.2e6,18:11.3e6};const SZ={n:[8,10,12,14,16,18,20],l:[15,16,17,18,19],v:[52,55,58,61,64],d:[40,45,50]},SZU={n:v=>'Size '+v,l:v=>v+' cm',v:v=>'Ø '+v+' mm',d:v=>'Dài '+v+' cm'};
 const pics=$('#pics').content,nf=(v,d)=>v.toFixed(d).replace('.',',');
-const ringSvg=`<svg viewBox="0 0 400 300" role="img" aria-label="Nhẫn vàng mặt sen, hình vẽ"><defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6DE9A"/><stop offset=".5" stop-color="#C9962F"/><stop offset="1" stop-color="#7A5413"/></linearGradient><radialGradient id="lq" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#5A1A10"/><stop offset="1" stop-color="#170B08"/></radialGradient></defs><rect width="400" height="300" fill="url(#lq)"/><ellipse cx="200" cy="270" rx="110" ry="10" fill="#000" opacity=".5"/><path d="M200 92a92 86 0 1 0 .1 0Zm0 16a77 72 0 1 1-.1 0Z" fill="url(#gg)" fill-rule="evenodd" transform="translate(0 74)"/><g transform="translate(200 104)" fill="url(#gg)" stroke="#7A5413" stroke-width="1.2"><path d="M0-58C-14-36-14-12 0 14 14-12 14-36 0-58Z"/><path d="M0 14C-22 0-40-16-44-40-22-34-8-18 0 14Z"/><path d="M0 14C22 0 40-16 44-40 22-34 8-18 0 14Z"/><path d="M0 14C-26 10-50 2-62-14-36-18-16-8 0 14Z"/><path d="M0 14C26 10 50 2 62-14 36-18 16-8 0 14Z"/><path d="M-36 22C-14 30 14 30 36 22-14 14 14 14-36 22Z"/></g></svg>`;
-$('#cg').innerHTML=P.map((p,i)=>`<li class="pc" data-r style="--i:${i%3}"><div class="im">${p.k==='svg'?ringSvg:pics.querySelector(`[data-k=${p.k}]`).innerHTML}</div><h3>${p.n}</h3><p class="m"><span>${p.d}</span><span>từ ${nf1(p.w)} · 24K</span></p><div class="ac">${p.k==='svg'?'':`<button type="button" data-zoom="${{lua:'../img/demo/lux-lac-kim/lua-2560.webp',kieng:'../img/demo/lux-lac-kim/kieng-2560.webp',bim:'../img/demo/lux-lac-kim/bim-1920.webp',day:'../img/demo/lux-lac-kim/day-2560.webp'}[p.k]}" data-cap="${p.n} · xem cận chi tiết">＋ Xem cận</button>`}<button type="button" data-calc="${i}">Tính giá</button></div></li>`).join('');
+$('#cg').innerHTML=P.map((p,i)=>`<li class="pc" data-r style="--i:${i%3}"><div class="im">${pics.querySelector(`[data-k=${p.k}]`).innerHTML}</div><h3>${p.n}</h3><p class="m"><span>${p.d}</span><span>từ ${nf1(p.w)} · 24K</span></p><div class="ac">${`<button type="button" data-zoom="${{lua:'../img/demo/lux-lac-kim/lua-2560.webp',kieng:'../img/demo/lux-lac-kim/kieng-2560.webp',bim:'../img/demo/lux-lac-kim/bim-1920.webp',day:'../img/demo/lux-lac-kim/day-2560.webp',nhan:'../img/demo/lux-lac-kim/nhan-1920.webp'}[p.k]}" data-cap="${p.n} · xem cận chi tiết">＋ Xem cận</button>`}<button type="button" data-calc="${i}">Tính giá</button></div></li>`).join('');
 function nf1(ph){const c=Math.floor(ph/10),p=ph%10;return (c?c+' chỉ':'')+(c&&p?' ':'')+(p?p+' phân':'')}
 /* tính giá */
 const S={p:4,a:24,w:15,s:12};

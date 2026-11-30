@@ -72,11 +72,9 @@ input,select,textarea{font:inherit;color:inherit}
 .cg{display:grid;gap:36px}
 @media(min-width:901px){.cg{grid-template-columns:1fr 1fr;gap:5vw;align-items:start}.stg{position:sticky;top:86px}}
 .stg{background:radial-gradient(ellipse 80% 60% at 50% 30%,#fff,var(--bg2) 75%);border-radius:2px;padding:14px 14px 18px;position:relative}
-.stg svg{width:100%;height:auto;max-height:68svh;transition:none}
-@media(max-width:900px) and (min-height:600px){.stg{position:sticky;top:68px;z-index:5;padding:8px 12px 10px;box-shadow:0 16px 30px -24px rgba(0,0,0,.4)}.stg svg{max-height:26svh}.sumr{margin-top:0;flex-wrap:nowrap;align-items:center}.sumr p{font-size:11px;line-height:1.4}.pr b{font-size:24px}.stg .lab{font-size:10px}}
+.stg #neck{width:100%;height:auto;aspect-ratio:4/5;max-height:68svh;object-fit:cover;transition:opacity .42s var(--ease)}.stg .cap2{font-size:12px;color:var(--mut);margin-top:10px}
+@media(max-width:900px) and (min-height:600px){.stg{position:sticky;top:68px;z-index:5;padding:8px 12px 10px;box-shadow:0 16px 30px -24px rgba(0,0,0,.4)}.stg #neck{max-height:26svh;width:auto;margin:0 auto}.stg .cap2{display:none}.sumr{margin-top:0;flex-wrap:nowrap;align-items:center}.sumr p{font-size:11px;line-height:1.4}.pr b{font-size:24px}.stg .lab{font-size:10px}}
 .stg .lab{position:absolute;left:16px;top:14px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--mut)}
-.an .bead{animation:bd .7s var(--ease) both;animation-delay:calc(var(--k)*14ms)}
-@keyframes bd{from{opacity:0;transform:translate3d(0,-14px,0)}to{opacity:1;transform:none}}
 .sumr{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-top:6px}
 .sumr p{font-size:13px;color:var(--mut);max-width:20em}
 .pr small{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--mut)}.pr b{font:300 clamp(32px,3.4vw,46px)/1.1 var(--fd);font-style:italic;white-space:nowrap}
@@ -176,20 +174,7 @@ textarea.fld{grid-column:1/-1;min-height:70px;resize:vertical}
  <div class="cg">
   <div class="stg" data-r>
    <span class="lab" id="lenlab">Princess · 45 cm</span>
-   <svg id="neck" viewBox="0 0 400 440" role="img" aria-label="Hình bóng cổ và vai, chuỗi ngọc thay đổi theo lựa chọn">
-    <defs>
-     <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E3D7CC"/><stop offset="1" stop-color="#D2C2B4"/></linearGradient>
-     <radialGradient id="pg" cx=".36" cy=".3" r=".75"><stop offset="0" id="p1"/><stop offset=".45" id="p2"/><stop offset="1" id="p3"/></radialGradient>
-     <radialGradient id="ov" cx=".7" cy=".75" r=".5"><stop offset="0" id="p4" stop-opacity=".55"/><stop offset="1" stop-opacity="0" stop-color="#fff"/></radialGradient>
-    </defs>
-    <path d="M166 0C168 40 167 76 163 100C157 128 122 146 72 158C32 168 10 196 0 236V440H400V236C390 196 368 168 328 158C278 146 243 128 237 100C233 76 232 40 234 0Z" fill="url(#sk)"/>
-    <path d="M163 100C150 124 128 138 96 150M237 100C250 124 272 138 304 150" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
-    <path d="M122 170C150 176 176 172 194 182M278 170C250 176 224 172 206 182" fill="none" stroke="#B9A797" stroke-opacity=".55" stroke-width="1.2" stroke-linecap="round"/>
-    <path d="M166 0C168 40 167 76 163 100M234 0C232 40 233 76 237 100" fill="none" stroke="#C7B6A7" stroke-width="1"/>
-    <path id="str" fill="none" stroke="none" d=""/>
-    <path id="thr" fill="none" stroke="#B9A797" stroke-width=".8" d=""/>
-    <g id="beads"></g>
-   </svg>
+   <img id="neck" src="../img/demo/lux-lp-perlune/akoya-1280.webp" width="1280" height="1600" alt="Chuỗi ngọc trai trắng đeo trên cổ, ánh nắng chiều" decoding="async" loading="lazy"><p class="cap2">Ảnh chụp mẫu theo loại ngọc. Cỡ hạt, độ dài và khóa làm theo lựa chọn của bạn.</p>
    <div class="sumr"><p id="sum">Akoya 7,5 mm · Princess 45 cm · khóa vàng 18K · 60 hạt</p><div class="pr"><small>Giá minh họa</small><b id="pr">—</b></div></div>
   </div>
   <div>
@@ -314,21 +299,17 @@ const T={ak:{n:'Akoya',d:'Hạt nhỏ, tròn, độ bóng cao như gương, ánh
  th:{n:'Tahiti',d:'Ngọc đen tự nhiên, ánh xanh lục và tím ánh công.',mn:8,mx:14,v:10,c:['#AEBDB8','#46525C','#161B1F','#7E5C8C'],b:3.4e6,m0:9,g:1.29}};
 const LN={40:['Choker',62],45:['Princess',104],55:['Matinee',172],80:['Opera',300]},CL={yg:['Vàng 18K',6.5e6,'#D7AA48'],wg:['Vàng trắng 18K',6.5e6,'#C3C8CF'],pt:['Bạch kim',9.8e6,'#B4BAC1']};
 const S={t:'ak',mm:7.5,l:45,c:'yg'};const nf=(v,d=1)=>v.toFixed(d).replace('.',',');
-const mm=$('#mm'),str=$('#str'),thr=$('#thr'),beads=$('#beads');
-const draw=(a=1)=>{beads.classList.toggle('an',!!a);const t=T[S.t],[ln,dy]=LN[S.l];['p1','p2','p3','p4'].forEach((id,i)=>$('#'+id).setAttribute('stop-color',t.c[i]));
- const y0=112,yb=y0+dy,x0=166,x1=234,wide=Math.min(150,60+dy*.42);
- const d=`M${x0} ${y0}C${x0-6} ${y0+dy*.55} ${200-wide} ${yb} 200 ${yb}C${200+wide} ${yb} ${x1+6} ${y0+dy*.55} ${x1} ${y0}`;str.setAttribute('d',d);thr.setAttribute('d',d);
- $('#neck').setAttribute('viewBox',`0 ${Math.max(0,yb-300)} 400 ${Math.max(300,yb+50-Math.max(0,yb-300))}`);const L=str.getTotalLength(),r=S.mm*1.05,n=Math.max(6,Math.floor(L/(2*r*1.02)));let h='';
- for(let i=0;i<=n;i++){const p=str.getPointAtLength(i/n*L);h+=`<g class="bead" style="--k:${i}"><circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${r.toFixed(2)}" fill="url(#pg)"/><circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${r.toFixed(2)}" fill="url(#ov)"/></g>`}
- const cp=str.getPointAtLength(L*.02);h+=`<rect x="${(cp.x-4).toFixed(1)}" y="${(cp.y-7).toFixed(1)}" width="8" height="12" rx="2" fill="${CL[S.c][2]}" stroke="#000" stroke-opacity=".2"/>`;
- beads.innerHTML=h;
+const mm=$('#mm'),neck=$('#neck');
+const NIMG={ak:['akoya','Chuỗi ngọc trai trắng đeo trên cổ, ánh nắng chiều'],ss:['south-sea','Vòng cổ ba tầng ngọc trai ánh vàng champagne trên tượng trưng bày'],th:['tahiti','Những chuỗi ngọc trai ánh xám bạc xếp lớp']};
+const draw=()=>{const t=T[S.t],[ln]=LN[S.l],ni=NIMG[S.t],src='../img/demo/lux-lp-perlune/'+ni[0]+'-1280.webp';
+ if(neck.getAttribute('src')!==src){neck.style.opacity=.3;const n=new Image();n.onload=n.onerror=()=>{neck.src=src;neck.alt=ni[1];neck.style.opacity=1};n.src=src}
  const cnt=Math.round(S.l*10/S.mm),per=t.b*Math.pow(t.g,S.mm-t.m0),price=cnt*per+CL[S.c][1];
  $('#tyn').textContent=t.n;$('#tyd').textContent=t.d;$('#lnn').textContent=ln;$('#cln').textContent=CL[S.c][0];$('#lenlab').textContent=`${ln} · ${S.l} cm`;
  const sm=`${t.n} ${nf(S.mm)} mm · ${ln} ${S.l} cm · khóa ${CL[S.c][0]} · ${cnt} hạt`;$('#sum').textContent=sm;tween($('#pr'),price);$('#stkp').textContent=vnd(price);
  const bt=$('#bt');if(!bt.dataset.own)bt.value=sm+' · '+vnd(price)+' (giá minh họa)'};
 const setMm=v=>{S.mm=+v;mm.value=v;$('#mmo').textContent=nf(S.mm)+' mm'};
 chips($('#gTy'),v=>{S.t=v;const t=T[v];mm.min=t.mn;mm.max=t.mx;setMm(t.v);draw()})('ak');
-let rq=0;mm.addEventListener('input',()=>{setMm(mm.value);cancelAnimationFrame(rq);rq=requestAnimationFrame(()=>draw(0))});
+let rq=0;mm.addEventListener('input',()=>{setMm(mm.value);cancelAnimationFrame(rq);rq=requestAnimationFrame(()=>draw())});
 chips($('#gLn'),v=>{S.l=+v;draw()})('45');chips($('#gCl'),v=>{S.c=v;draw()})('yg');
 $('#bt').addEventListener('input',e=>e.target.dataset.own=1);
 book($('[data-book]'));

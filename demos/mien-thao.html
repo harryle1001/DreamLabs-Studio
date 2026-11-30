@@ -119,9 +119,9 @@ nav{display:flex;gap:26px;font-size:13px}nav a{opacity:.72;transition:opacity va
 .pg{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s4)}
 .pc{display:flex;flex-direction:column}
 .pc .ph{border-radius:999px 999px var(--s3) var(--s3);aspect-ratio:1/1.3;position:relative;overflow:hidden;display:grid;place-items:end center;transition:transform var(--d4) var(--ease)}
-.pc .ph svg{width:46%;margin-bottom:12%;transition:transform var(--d4) var(--ease);filter:drop-shadow(0 16px 16px rgba(46,58,44,.22))}
-.pc:hover .ph svg{transform:translateY(-10px) rotate(-3deg)}
-.pc .tag{position:absolute;top:26%;left:50%;transform:translateX(-50%);font-family:var(--fd);font-style:italic;font-size:15px;opacity:.7;white-space:nowrap}
+.pc .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform var(--d4) var(--ease)}
+.pc:hover .ph img{transform:scale(1.04)}
+.pc .tag{position:absolute;z-index:1;top:16%;left:50%;transform:translateX(-50%);font-family:var(--fd);font-style:italic;font-size:15px;white-space:nowrap;background:rgba(246,242,233,.86);padding:2px 10px;border-radius:999px}
 .pc h3{font-size:26px;margin:16px 0 2px}.pc .d{color:var(--muted);font-size:14px;min-height:3.3em}
 .pc .b{display:flex;justify-content:space-between;align-items:center;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
 .pc .pr{font-family:var(--fd);font-size:22px}
@@ -281,16 +281,11 @@ document.documentElement.classList.add('js');if(parent!==window)document.documen
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const GA=137.508*Math.PI/180,vnd=n=>n.toLocaleString('vi-VN')+'đ';
 /* sản phẩm */
-const shape=[c=>`<rect x="48" y="6" width="24" height="46" rx="5" fill="#2E3A2C"/><rect x="43" y="46" width="34" height="14" rx="3" fill="#2E3A2C"/><path d="M40 58h40c14 5 20 15 20 30v88c0 10-6 16-16 16H36c-10 0-16-6-16-16V88c0-15 6-25 20-30z" fill="${c}"/><rect x="20" y="104" width="80" height="62" fill="#F6F2E9"/>`,
- c=>`<rect x="14" y="84" width="92" height="30" rx="7" fill="#2E3A2C"/><path d="M18 112h84v60c0 12-8 20-20 20H38c-12 0-20-8-20-20z" fill="${c}"/><rect x="18" y="130" width="84" height="38" fill="#F6F2E9"/>`,
- c=>`<path d="M30 22h60l8 150H22z" fill="${c}"/><path d="M26 18h68v8H26z" fill="rgba(46,58,44,.35)"/><rect x="42" y="172" width="36" height="22" rx="4" fill="#2E3A2C"/><rect x="34" y="70" width="52" height="60" fill="#F6F2E9"/>`,
- c=>`<path d="M52 12h30v10H64v14H52z" fill="#2E3A2C"/><rect x="46" y="34" width="28" height="22" rx="3" fill="#2E3A2C"/><rect x="24" y="54" width="72" height="138" rx="14" fill="${c}"/><rect x="24" y="96" width="72" height="62" fill="#F6F2E9"/>`];
-const lab=y=>`<text x="60" y="${y}" text-anchor="middle" font-family="Cormorant,serif" font-size="11" fill="#2E3A2C">Miên Thảo</text><path d="M46 ${y+6}h28" stroke="#2E3A2C" stroke-width=".5"/>`;
-const P=[{n:'Tinh chất rau má',d:'Làm dịu da đỏ rát, hỗ trợ mờ vết thâm sau mụn.',v:'30 ml',p:320000,c:'#C98F73',bg:'linear-gradient(180deg,#f3dfd4,#EBCFC2)',s:0,ly:132,t:'làm dịu'},
- {n:'Kem đêm cám gạo',d:'Khóa ẩm suốt đêm, sáng dậy da mềm và đều màu hơn.',v:'50 g',p:290000,c:'#E9DFC8',bg:'linear-gradient(180deg,#f1ecdf,#e3dac3)',s:1,ly:150,t:'khóa ẩm'},
- {n:'Sữa rửa mặt trà xanh',d:'Sạch dầu thừa mà không khô căng. Bọt mịn, độ pH 5.5.',v:'120 ml',p:210000,c:'#93A88D',bg:'linear-gradient(180deg,#e4ebde,#cfdac7)',s:2,ly:98,t:'làm sạch'},
- {n:'Dầu tẩy trang hoa bưởi',d:'Tan lớp trang điểm và kem chống nắng, rửa lại không nhờn.',v:'100 ml',p:260000,c:'#E3C27A',bg:'linear-gradient(180deg,#f4ecd6,#ecdcae)',s:3,ly:124,t:'tẩy trang'}];
-$('#pg').innerHTML=P.map((p,i)=>`<article class="pc" data-r style="--i:${i%4}"><div class="ph" style="background:${p.bg}"><span class="tag">${p.t}</span><svg viewBox="0 0 120 200" aria-hidden="true">${shape[p.s](p.c)}${lab(p.ly)}</svg></div><h3>${p.n}</h3><p class="d">${p.d}</p><div class="b"><span class="pr">${vnd(p.p)} <small style="font-family:var(--fb);font-size:12px;color:var(--muted)">/ ${p.v}</small></span><button class="add" data-n="${p.n}">Thêm vào túi</button></div></article>`).join('');
+const P=[{n:'Tinh chất rau má',d:'Làm dịu da đỏ rát, hỗ trợ mờ vết thâm sau mụn.',v:'30 ml',p:320000,bg:'linear-gradient(180deg,#f3dfd4,#EBCFC2)',im:'demo/vireya/la-1280',ia:'Lọ tinh chất thủy tinh nâu đặt trên lá xanh',t:'làm dịu'},
+ {n:'Kem đêm cám gạo',d:'Khóa ẩm suốt đêm, sáng dậy da mềm và đều màu hơn.',v:'50 g',p:290000,bg:'linear-gradient(180deg,#f1ecdf,#e3dac3)',im:'demo/oriselle/kem-1280',ia:'Lớp kem dưỡng dày mịn',t:'khóa ẩm'},
+ {n:'Sữa rửa mặt trà xanh',d:'Sạch dầu thừa mà không khô căng. Bọt mịn, độ pH 5.5.',v:'120 ml',p:210000,bg:'linear-gradient(180deg,#e4ebde,#cfdac7)',im:'real/skin-white/01-p',ia:'Chai bơm trắng đặt trên khối đá',t:'làm sạch'},
+ {n:'Dầu tẩy trang hoa bưởi',d:'Tan lớp trang điểm và kem chống nắng, rửa lại không nhờn.',v:'100 ml',p:260000,bg:'linear-gradient(180deg,#f4ecd6,#ecdcae)',im:'demo/lumaive/nang-1280',ia:'Lọ dầu thủy tinh hổ phách trong nắng',t:'tẩy trang'}];
+$('#pg').innerHTML=P.map((p,i)=>`<article class="pc" data-r style="--i:${i%4}"><div class="ph" style="background:${p.bg}"><span class="tag">${p.t}</span><img src="../img/${p.im}.webp" alt="${p.ia}" loading="lazy" decoding="async"></div><h3>${p.n}</h3><p class="d">${p.d}</p><div class="b"><span class="pr">${vnd(p.p)} <small style="font-family:var(--fb);font-size:12px;color:var(--muted)">/ ${p.v}</small></span><button class="add" data-n="${p.n}">Thêm vào túi</button></div></article>`).join('');
 let bn=0,tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2620)};
 $('#pg').addEventListener('click',e=>{const b=e.target.closest('.add');if(!b)return;bn++;const c=$('#bn');c.textContent=bn;c.classList.add('pop');setTimeout(()=>c.classList.remove('pop'),424);toast('Đã thêm '+b.dataset.n)});
 $('#bag').onclick=()=>toast(bn?('Túi có '+bn+' sản phẩm · trang mẫu'):'Túi đang trống');

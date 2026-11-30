@@ -51,12 +51,7 @@ header .btn{min-height:42px;padding:0 16px;font-size:11px}
 .fog.f3{top:50%;height:34%;opacity:.55}.fog.f3 i{animation-duration:46s}
 @keyframes fg{to{transform:translateX(-50%)}}
 [data-on]:not(.on) *{animation-play-state:paused!important}
-.scene{position:absolute;inset:0;width:100%;height:100%}
-.scene .p{will-change:transform}
-.win{animation:tw 4.24s ease-in-out infinite alternate}.win:nth-child(3n){animation-delay:-1.6s}.win:nth-child(2n){animation-delay:-2.6s}
-@keyframes tw{from{opacity:.45}to{opacity:1}}
-.shim line{stroke:#F6DDB0;stroke-linecap:round;animation:sh 2.62s ease-in-out infinite alternate}
-@keyframes sh{from{opacity:.1;transform:translateX(-10px)}to{opacity:.7;transform:translateX(10px)}}
+.scene{position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover;object-position:50% 62%;will-change:transform}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,27,34,.6) 0,transparent 20%),linear-gradient(90deg,rgba(12,27,34,.86) 0,rgba(12,27,34,.5) 44%,transparent 72%),linear-gradient(0deg,rgba(12,27,34,.94) 0,rgba(12,27,34,.56) 22%,transparent 46%);pointer-events:none}
 .hero .c{position:relative;z-index:2;width:100%}
 .hero h1{font-size:clamp(46px,7.2vw,110px);max-width:11ch;margin:var(--s4) 0}
@@ -288,25 +283,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:16px 42px;justify-content:space-betwee
 </div></section>
 
 <section class="sec lead" id="dang-ky"><div class="dusk" data-on aria-hidden="true">
- <svg class="scene" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMax slice">
-  <defs>
-   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C1B22"/><stop offset=".42" stop-color="#1E4A54"/><stop offset=".6" stop-color="#8F7C78"/><stop offset=".68" stop-color="#DE8E6E"/><stop offset=".72" stop-color="#F0C493"/></linearGradient>
-   <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C98F73"/><stop offset=".12" stop-color="#3E6C73"/><stop offset=".5" stop-color="#1E5560"/><stop offset="1" stop-color="#0C1B22"/></linearGradient>
-   <radialGradient id="glow"><stop offset="0" stop-color="#F6DDB0" stop-opacity=".7"/><stop offset="1" stop-color="#F6DDB0" stop-opacity="0"/></radialGradient>
-  </defs>
-  <rect width="1440" height="900" fill="url(#sky)"/>
-  <g id="stars" fill="#F4EFE4"></g>
-  <g class="p" data-d=".04"><circle cx="890" cy="610" r="233" fill="url(#glow)"/><circle cx="890" cy="612" r="68" fill="#F6DDB0"/></g>
-  <path class="p" data-d=".07" d="M0 610C140 560 250 540 380 574S560 600 660 566 860 520 980 566s220 30 300 6 110-20 160-10v70H0z" fill="#3B6268" opacity=".75"/>
-  <rect y="630" width="1440" height="270" fill="url(#sea)"/>
-  <g class="shim" id="shim"></g>
-  <g class="p" data-d=".12"><g transform="translate(1440 0) scale(-1 1)">
-   <path d="M0 520C120 470 260 474 380 530c90 42 150 96 260 112 60 9 110 4 150 0L760 900H0z" fill="#12303A"/>
-   <g id="pines" fill="#0C1B22"></g>
-   <g id="villas"></g>
-  </g></g>
-  <g class="p" data-d=".2"><g transform="translate(1440 0) scale(-1 1)"><path d="M880 900c70-110 200-176 360-196 80-10 150-12 200-10v206z" fill="#081319"/><g id="pines2" fill="#081319"></g></g></g>
- </svg>
+ <img class="scene p" data-d=".06" src="../img/photo/resort-6129991.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="">
  </div><div class="w">
  <div class="fgd">
   <div data-r><p class="cap">Đăng ký tham quan</p><h2>Xem tận mắt<br><em>trước khi quyết định.</em></h2><p style="color:var(--muted);max-width:44ch">Để lại thông tin, chuyên viên sẽ gửi bảng giá, mặt bằng và sắp xếp xe đưa bạn tới thăm nhà mẫu vào cuối tuần.</p></div>
@@ -329,16 +306,8 @@ footer .w{display:flex;flex-wrap:wrap;gap:16px 42px;justify-content:space-betwee
 document.documentElement.classList.add('js');if(parent!==window)document.documentElement.classList.add('emb');
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,GA=137.508*Math.PI/180,D=document.documentElement,G=window.gsap,MO=!RM&&G&&window.ScrollTrigger;
-/* cảnh hero sinh bằng code */
-$('#stars').innerHTML=Array.from({length:144},(_,i)=>{const r=42*Math.sqrt(i+1),t=(i+1)*GA,x=420+r*Math.cos(t)*1.62,y=120+r*Math.sin(t)*.7;return y<420&&y>0?`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${(.5+(i%5)*.22).toFixed(1)}" opacity="${(.25+(i%8)*.09).toFixed(2)}"/>`:''}).join('');
-$('#shim').innerHTML=Array.from({length:21},(_,i)=>{const y=640+i*i*.56+i*3,w=30+i*8;return `<line x1="${890-w}" x2="${890+w}" y1="${y.toFixed(0)}" y2="${y.toFixed(0)}" stroke-width="${(1+i*.12).toFixed(1)}" style="animation-delay:${-i*.262}s"/>`}).join('');
-const pine=(x,y,h)=>`<path d="M${x} ${y-h}l${h*.2} ${h*.36}h-${h*.1}l${h*.22} ${h*.34}h-${h*.14}l${h*.2} ${h*.3}H${x-h*.38}l${h*.2}-${h*.3}h-${h*.14}l${h*.22}-${h*.34}h-${h*.1}z"/>`;
-const hill=x=>{const u=x/640;return 520-Math.sin(u*Math.PI*.9)*48+Math.pow(Math.max(0,u-.45),2)*520};
-$('#pines').innerHTML=Array.from({length:34},(_,i)=>{const x=10+i*17.5+(i%3)*5;return pine(x,hill(x)+10,34+(i*37%29))}).join('');
-$('#pines2').innerHTML=Array.from({length:13},(_,i)=>{const x=960+i*38;return pine(x,880-(x-900)*.34+(i%2)*10,89+(i*53%42))}).join('');
-$('#villas').innerHTML=[[96,560,1],[206,548,1.2],[330,588,1],[452,650,1.1],[560,700,.9]].map(([x,y,s],i)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0h68v26H0zM10 -16h42v16H10z" fill="#E8D9BC"/><path d="M-6 0h80v-3H-6zM6 -16h50v-3H6z" fill="#0C1B22"/><g fill="#F6B25E"><rect class="win" x="6" y="7" width="16" height="12"/><rect class="win" x="28" y="7" width="34" height="12"/><rect class="win" x="16" y="-11" width="30" height="7"/></g></g>`).join('');
 /* header + parallax: chuột, cuộn */
-const hd=$('#hd'),hero=$('.hero'),ml=$$('[data-m]'),dk=$('.dusk'),ps=$$('.scene .p');let tk=0,mx=0,my=0,cx=0,cy=0,rf=0;
+const hd=$('#hd'),hero=$('.hero'),ml=$$('[data-m]'),dk=$('.dusk'),ps=$$('.dusk .p');let tk=0,mx=0,my=0,cx=0,cy=0,rf=0;
 const paint=()=>{const y=Math.min(scrollY,1100);ml.forEach(l=>{const d=+l.dataset.m;l.style.transform=`translate3d(${(cx*d).toFixed(1)}px,${(cy*d*.6+y*(+l.dataset.s||0)).toFixed(1)}px,0)`})};
 const loop=()=>{cx+=(mx-cx)*.045;cy+=(my-cy)*.045;paint();rf=hero.classList.contains('on')&&Math.abs(mx-cx)+Math.abs(my-cy)>.001?requestAnimationFrame(loop):0};
 RM||hero.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;rf||(rf=requestAnimationFrame(loop))});

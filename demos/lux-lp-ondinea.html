@@ -69,10 +69,6 @@ nav{display:flex;gap:var(--s4);font-size:13px;font-weight:600}nav a{min-height:4
 .hero em{color:var(--sd)}.hero .cap{color:#CFEDEA}
 .hero .btn,header:not(.s) .btn{background:var(--wh);color:var(--nv)}.hero .btn:hover,header:not(.s) .btn:hover{background:var(--tl);color:var(--wh)}
 header:not(.s){color:var(--wh)}header:not(.s) .bk{color:rgba(255,255,255,.82)}
-.yb{transform-origin:310px 150px;animation:bob 6.86s ease-in-out infinite alternate}
-@keyframes bob{from{transform:translateY(-3px) rotate(-.5deg)}to{transform:translateY(3px) rotate(.6deg)}}
-.wv{animation:wv 11s linear infinite}.wv.b{animation-duration:6.86s;animation-direction:reverse}
-@keyframes wv{to{transform:translateX(-120px)}}
 .hero .w{position:relative;z-index:2}
 h1{font-size:clamp(42px,5.6vw,80px);margin:var(--s4) 0}.h1 span{white-space:nowrap}
 .ld{max-width:38ch;font-weight:500;margin-bottom:var(--s4);animation:fade var(--d6) var(--ease) .5s both}
@@ -141,8 +137,8 @@ h2{font-size:clamp(33px,4.6vw,53px);margin:var(--s3) 0}
 .dp img{position:absolute;left:0;top:-15%;width:100%;height:130%;object-fit:cover;object-position:50% 60%}
 .dp figcaption{position:absolute;left:0;right:0;bottom:0;padding:var(--s5) var(--s3) var(--s2);font-size:13px;color:var(--wh);background:linear-gradient(0deg,rgba(12,43,62,.7),rgba(12,43,62,0))}
 .ph{display:grid;grid-template-columns:1fr 1.236fr;gap:var(--s6);align-items:end;margin-bottom:var(--s6)}.ph .sh{margin:0}
-.yf svg{width:100%;overflow:hidden}.yf text{font-family:var(--fb);font-size:11px;font-weight:700;letter-spacing:.16em;fill:#8FD6D3;text-anchor:middle}
-.ml{transform-box:fill-box;transform-origin:0 50%}.js .ml{transform:scaleX(0);transition:transform 2.4s var(--ease) .3s}.js .in .ml{transform:none}
+.yf{position:relative;margin:0;border-radius:26px;overflow:hidden;aspect-ratio:1.62/1;background:#0C2B3E}.yf picture,.yf img{display:block;width:100%;height:100%;object-fit:cover}
+.yf figcaption{position:absolute;left:0;right:0;bottom:0;padding:var(--s5) var(--s3) var(--s2);font-size:13px;color:var(--wh);background:linear-gradient(0deg,rgba(12,43,62,.7),rgba(12,43,62,0))}
 /* chooser */
 .cz{background:var(--wh)}
 .mp{position:sticky;top:94px;border-radius:26px;overflow:hidden;background:#DCEDEC;aspect-ratio:1.236/1}
@@ -313,25 +309,7 @@ footer{padding-bottom:94px}
 
 <section class="sec pf" id="quy-trinh"><div class="w">
  <div class="ph"><div class="sh"><p class="cap">Con tàu và quy trình</p><h2 data-r>Thông số thật. <em>Bốn bước là ra khơi.</em></h2></div>
-  <figure class="yf" data-r><svg viewBox="0 0 640 236" role="img" aria-label="Hình vẽ mạn du thuyền dài 42 mét, vẽ bằng SVG">
-   <defs><linearGradient id="yH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#D5E0E5"/></linearGradient><linearGradient id="yG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C2B3E"/><stop offset=".5" stop-color="#2A6C82"/><stop offset=".56" stop-color="#103A52"/><stop offset="1" stop-color="#0C2B3E"/></linearGradient><pattern id="wp" width="120" height="16" patternUnits="userSpaceOnUse"><path d="M0 8q30-9 60 0t60 0" fill="none" stroke="#8FD6D3" stroke-opacity=".6" stroke-width="1.4"/></pattern></defs>
-   <g transform="translate(4 30)"><g class="yb">
-   <path d="M40 154h530l-50 22H96z" fill="#fff" opacity=".12"/>
-   <path d="M14 108v-26" stroke="#8FD6D3" stroke-width="1.4"/><path d="M14 82h20l-6 5 6 5H14z" fill="#DD6E52"/>
-   <path d="M12 108l10 42q278 9 544 0l54-54q-60 10-150 12z" fill="url(#yH)"/>
-   <path d="M19 137l3 13q278 9 544 0l11-11q-280 8-558-2z" fill="#1F8A8C"/>
-   <path d="M12 108q560-2 608-12" fill="none" stroke="#8FD6D3" stroke-width="1" opacity=".5"/>
-   <g fill="#0C2B3E" opacity=".86"><rect x="110" y="118" width="28" height="8" rx="4"/><rect x="170" y="118" width="28" height="8" rx="4"/><rect x="230" y="118" width="28" height="8" rx="4"/><rect x="290" y="118" width="28" height="8" rx="4"/><rect x="350" y="118" width="28" height="8" rx="4"/><rect x="410" y="118" width="28" height="8" rx="4"/></g>
-   <path d="M26 80h66v3H26zM32 83h3v25h-3z" fill="#fff"/>
-   <path d="M78 108l6-28h322l58 28z" fill="url(#yH)"/><path d="M98 86h300l38 18H98z" fill="url(#yG)"/><path d="M152 86v18M212 86v18M272 86v18M332 86v18M386 86l10 18" stroke="#fff" stroke-width="2"/>
-   <path d="M130 80l8-24h194l50 24z" fill="url(#yH)"/><path d="M152 62h172l30 14H152z" fill="url(#yG)"/><path d="M200 62v14M254 62v14M306 62l8 14" stroke="#fff" stroke-width="2"/>
-   <path d="M150 56l6-12h146l22 12z" fill="#fff"/><path d="M146 41h170v3H146z" fill="#0C2B3E"/>
-   <path d="M232 41l10-26h8l12 26z" fill="#fff"/><circle cx="246" cy="11" r="6" fill="#fff"/><path d="M246 5v-18M238 24h16" stroke="#8FD6D3" stroke-width="1.2"/>
-   <path d="M466 104l136-10M466 98l140-10M500 95v6M540 92v6M580 89v6" stroke="#fff" stroke-width="1.4"/>
-   </g></g>
-   <rect class="wv b" x="0" y="178" width="880" height="16" fill="url(#wp)"/><rect class="wv" x="0" y="190" width="880" height="16" fill="url(#wp)" opacity=".5"/>
-   <g stroke="#8FD6D3" stroke-width="1.2"><path d="M16 212v14M624 212v14"/><path class="ml" d="M16 219h608"/></g><text x="320" y="234">42 m</text>
-  </svg></figure></div>
+  <figure class="yf" data-r><picture><source type="image/avif" srcset="../img/demo/ondinea/than-tau-640.avif 640w, ../img/demo/ondinea/than-tau-1280.avif 1280w" sizes="(max-width:860px) 100vw, 55vw"><img src="../img/demo/ondinea/than-tau-1280.webp" srcset="../img/demo/ondinea/than-tau-640.webp 640w, ../img/demo/ondinea/than-tau-1280.webp 1280w" sizes="(max-width:860px) 100vw, 55vw" width="1280" height="791" loading="lazy" decoding="async" alt="Du thuyền máy ba tầng màu trắng neo trên vịnh nước xanh, cạnh một đảo nhỏ"></picture><figcaption>Du thuyền máy ba tầng neo trên vịnh. Ảnh minh hoạ.</figcaption></figure></div>
  <div class="nm">
   <div data-r><b><span data-n="42">42</span><small>m</small></b><span>Chiều dài toàn bộ</span></div>
   <div data-r style="--i:1"><b><span data-n="8.6" data-dc="1">8,6</span><small>m</small></b><span>Chiều rộng thân tàu</span></div>

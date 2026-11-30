@@ -94,17 +94,9 @@ h1 em{font-size:1.1em}
 .ring::after{content:"";position:absolute;top:-4px;left:50%;width:7px;height:7px;border-radius:50%;background:var(--am)}
 .ring.b{width:89%;animation-duration:42s;animation-direction:reverse;border-style:dashed}
 @keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
-.smk{position:absolute;left:50%;bottom:55%;width:89%;transform:translateX(-50%);overflow:visible}
-.smk path{fill:none;stroke:var(--am2);stroke-width:1.2;stroke-linecap:round;opacity:.34;stroke-dasharray:1;stroke-dashoffset:1;animation:smk 11s ease-in-out infinite}
-.smk path:nth-child(2){animation-delay:-4.2s;opacity:.2}.smk path:nth-child(3){animation-delay:-6.8s;opacity:.26}
-@keyframes smk{0%{stroke-dashoffset:1;transform:translateY(0)}61.8%{stroke-dashoffset:0;opacity:.34}100%{stroke-dashoffset:-1;transform:translateY(-16px);opacity:0}}
-.btl{position:relative;width:min(100%,340px);overflow:visible;--c1:#2B2724;--c2:#6A625A;--c3:#121010;animation:rise var(--d6) var(--ease) .162s both;filter:drop-shadow(0 26px 26px rgba(122,67,23,.26))}
+.btl{position:relative;display:block;width:min(100%,340px);height:auto;animation:rise var(--d6) var(--ease) .162s both}
 @keyframes rise{from{opacity:0;transform:translateY(42px)}}
-.hb{position:relative;display:grid;place-items:center;width:200px;justify-self:center;margin-bottom:var(--s4)}.hb .btl{width:150px}
-.btl .sw{animation:sw 6.86s var(--ease) infinite}
-@keyframes sw{0%,38.2%{transform:translateX(0) skewX(-18deg)}100%{transform:translateX(560px) skewX(-18deg)}}
-.btl text{font-family:var(--fd);fill:var(--ink);text-anchor:middle}
-.btl .t1{font-size:13px;letter-spacing:.3em}.btl .t2{font-size:20px}.btl .t3{font-family:var(--fi);font-style:italic;font-size:15px;fill:var(--am2)}
+.hb{position:relative;display:grid;place-items:center;width:200px;justify-self:center;margin-bottom:var(--s4)}.hb .btl{width:150px;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 26px 42px rgba(122,67,23,.26)}
 /* sections */
 .sec{padding:var(--s7) 0;position:relative}
 .sh{display:grid;grid-template-columns:1.62fr 1fr;gap:var(--s4) var(--s6);align-items:end;margin-bottom:var(--s6)}
@@ -159,8 +151,8 @@ h2{font-size:clamp(33px,5.2vw,68px)}
 /* chooser */
 .ch{display:grid;grid-template-columns:1fr 1.62fr;gap:var(--s6);align-items:start}
 .stg{position:sticky;top:94px;aspect-ratio:1/1.3;display:grid;place-items:end center;padding-bottom:var(--s5);background:radial-gradient(ellipse at 50% 88%,#F7DDAE 0,rgba(247,221,174,0) 61.8%),var(--pp);overflow:hidden}
-.stg .btl{width:61.8%;animation:none;transform-origin:50% 96%;transition:transform var(--d5) var(--ease)}
-.stg small{position:absolute;left:var(--s3);top:var(--s3);font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--am2)}
+.stg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.stg .eg{position:relative;z-index:1;background:rgba(251,246,236,.9);padding:var(--s1) var(--s3);font-family:var(--fi);font-style:italic;color:var(--am2);font-size:16px}
+.stg small{z-index:1;position:absolute;left:var(--s3);top:var(--s3);font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--am2)}
 .gp{padding:var(--s4) 0;border-top:1px solid var(--ln)}
 .gp>h3{font-size:20px;display:flex;justify-content:space-between;align-items:baseline;margin-bottom:var(--s3)}
 .gp>h3 small{font-family:var(--fb);font-size:13px;color:var(--mu)}
@@ -235,7 +227,7 @@ h1{margin:var(--s3) 0}.ld{margin-bottom:var(--s4)}.hc .btn{width:100%}
 .lf{order:-1;max-width:420px;width:100%;margin:0 auto}
 @media(max-width:379px){.lg{letter-spacing:.16em;padding-left:.16em}}
 .fx{grid-template-columns:1fr;gap:var(--s5)}
-.stg{position:relative;top:0;aspect-ratio:1.62/1.3}.stg .btl{width:46%}
+.stg{position:relative;top:0;aspect-ratio:1.62/1.3}
 .st{grid-template-columns:1fr}.bk span{display:none}
 footer{padding-bottom:94px}
 }
@@ -273,35 +265,7 @@ footer{padding-bottom:94px}
  <div class="sh"><p class="cap">Vì sao chỉ có 618 chai</p><h2 data-r>Nguyên liệu có hạn.<br><em>Chúng tôi không pha loãng.</em></h2>
  <div class="hb">
   <i class="ring"></i><i class="ring b"></i>
-  <svg class="smk" viewBox="0 0 200 200" aria-hidden="true"><path pathLength="1" d="M100 200c-26-34 26-55 0-89s-16-55 6-76 0-34 0-34"/><path pathLength="1" d="M84 200c16-26-34-42-10-76s26-34 10-63 6-42 16-55"/><path pathLength="1" d="M116 200c-10-34 34-42 16-76s-26-42-6-68 0-34-6-50"/></svg>
-  <svg class="btl" id="b0" viewBox="0 0 320 520" role="img" aria-label="Chai nước hoa Trầm Thứ Mười Ba, hình vẽ bằng SVG">
-   <defs>
-    <linearGradient id="gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDB862"/><stop offset=".42" stop-color="#C47A2C"/><stop offset="1" stop-color="#6A300F"/></linearGradient>
-    <linearGradient id="gG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".1" stop-color="#F3E7D2" stop-opacity=".3"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset=".9" stop-color="#E8D5B5" stop-opacity=".36"/><stop offset="1" stop-color="#fff" stop-opacity=".8"/></linearGradient>
-    <linearGradient id="gC" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:var(--c1)"/><stop offset=".28" style="stop-color:var(--c2)"/><stop offset=".5" style="stop-color:var(--c1)"/><stop offset="1" style="stop-color:var(--c3)"/></linearGradient>
-    <linearGradient id="gB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A6A2C"/><stop offset=".3" stop-color="#F3E2B0"/><stop offset=".6" stop-color="#B8904A"/><stop offset="1" stop-color="#6E5220"/></linearGradient>
-    <radialGradient id="gS"><stop offset="0" stop-color="#7A4317" stop-opacity=".5"/><stop offset=".6" stop-color="#C47A2C" stop-opacity=".16"/><stop offset="1" stop-color="#C47A2C" stop-opacity="0"/></radialGradient>
-    <clipPath id="gK"><rect x="50" y="150" width="220" height="340" rx="14"/></clipPath>
-   </defs>
-   <ellipse cx="160" cy="494" rx="156" ry="20" fill="url(#gS)"/>
-   <rect x="50" y="150" width="220" height="340" rx="14" fill="#F7EEDD"/>
-   <rect x="63" y="174" width="194" height="292" rx="7" fill="url(#gL)"/>
-   <path d="M63 184q97-13 194 0v-10H63z" fill="#F9E3B5" opacity=".7"/>
-   <path d="M63 174h22v292H63zM235 174h22v292h-22z" fill="#5A2A0D" opacity=".22"/>
-   <rect x="50" y="150" width="220" height="340" rx="14" fill="url(#gG)"/>
-   <g clip-path="url(#gK)"><rect class="sw" x="-150" y="140" width="68" height="360" fill="#fff" opacity=".3"/></g>
-   <rect x="69" y="186" width="6" height="262" rx="3" fill="#fff" opacity=".5"/>
-   <rect x="246" y="204" width="3" height="226" rx="1.5" fill="#fff" opacity=".3"/>
-   <path d="M63 468h194v7q-97 9-194 0z" fill="#fff" opacity=".42"/>
-   <rect x="50.5" y="150.5" width="219" height="339" rx="14" fill="none" stroke="#7A4317" stroke-opacity=".34"/>
-   <rect x="138" y="130" width="44" height="22" fill="#EADBC0"/><rect x="138" y="130" width="44" height="22" fill="url(#gG)"/>
-   <rect x="126" y="114" width="68" height="18" rx="2" fill="url(#gB)"/>
-   <rect x="116" y="16" width="88" height="100" rx="5" fill="url(#gC)"/>
-   <rect x="116" y="16" width="88" height="5" rx="2.5" fill="#fff" opacity=".2"/><rect x="124" y="26" width="3" height="80" rx="1.5" fill="#fff" opacity=".16"/>
-   <rect x="106" y="282" width="108" height="124" fill="#F7F0E3"/><rect x="111" y="287" width="98" height="114" fill="none" stroke="#B36B25" stroke-width=".6"/>
-   <text class="t1" x="162" y="316">ÉLORNE</text><path d="M140 327h40" stroke="#B36B25" stroke-width=".6"/>
-   <text class="t2" x="160" y="356">N° 13</text><text class="t3" x="160" y="386">Tên của bạn</text>
-  </svg>
+  <img class="btl" id="b0" src="../img/demo/elorne/chai-tron-400.webp" width="400" height="400" loading="lazy" decoding="async" alt="Chai nước hoa thủy tinh vuông, nước màu hổ phách, nắp kim loại, ảnh chụp thật">
  </div>
  </div>
  <div class="fx">
@@ -312,7 +276,7 @@ footer{padding-bottom:94px}
 </div></section>
 
 <section class="sec" id="chon"><div class="w">
- <div class="sh"><p class="cap">Chọn chai của bạn</p><h2 data-r>Dung tích, nắp chai<br>và <em>tên khắc riêng.</em></h2><p data-r style="--i:1">Thay đổi hiện ngay trên hình. Giá bên dưới là giá đặt trước, đã gồm khắc tên và hộp gỗ.</p></div>
+ <div class="sh"><p class="cap">Chọn chai của bạn</p><h2 data-r>Dung tích, nắp chai<br>và <em>tên khắc riêng.</em></h2><p data-r style="--i:1">Ảnh là chai mẫu chụp thật; tên khắc hiện ở dòng dưới ảnh. Giá bên dưới là giá đặt trước, đã gồm khắc tên và hộp gỗ.</p></div>
  <div class="ch">
   <div class="stg" id="stage" data-r="clip"></div>
   <div>
@@ -396,12 +360,11 @@ const onS=()=>{tk=0;const y=scrollY,vh=innerHeight;if(hd){hd.classList.toggle('s
 addEventListener('scroll',()=>{tk||(tk=requestAnimationFrame(onS))},{passive:true});onS();
 $$('form').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const m=$('.msg',f),ok=$$('[required]',f).every(i=>i.value.trim());m.textContent=ok?(f.dataset.ok||'Cảm ơn bạn. Đây là trang mẫu của Dream Labs nên chưa có thông tin nào được gửi đi.'):'Bạn điền giúp các ô còn trống nhé.';m.classList.toggle('ok',ok)}));
 try{parent!==window&&parent.postMessage({wkDemo:'lux-lp-elorne',smDemo:'lux-lp-elorne'},'*')}catch(e){}
-const b0=$('#b0'),stg=$('#stage');
-stg.innerHTML='<small>Xem trước</small>'+b0.outerHTML.replace('id="b0"','id="b1"').replace(/"g([A-Z])"/g,'"h$1"').replace(/#g([A-Z])/g,'#h$1');
-const b1=$('#b1'),ML=[[30,89e5,.72],[50,13e6,.86],[100,21e6,1]],CAP=[['đá núi lửa',0,'#2B2724','#6A625A','#121010'],['đồng thau',13e5,'#B8904A','#F6E6B8','#7C5A22'],['gỗ mun',8e5,'#3A2318','#8A5B3A','#1D100A']],S={ml:1,cap:0,name:''};
+const stg=$('#stage');
+stg.innerHTML='<small>Chai mẫu · ảnh chụp thật</small><img src="../img/demo/elorne/chai-1280.webp" srcset="../img/demo/elorne/chai-640.webp 640w, ../img/demo/elorne/chai-1280.webp 1280w" sizes="(max-width:900px) 100vw, 55vw" width="1280" height="1664" loading="lazy" decoding="async" alt="Chai nước hoa thủy tinh vuông màu hổ phách, nắp kim loại bạc"><span class="eg t3">Tên của bạn</span>';
+const ML=[[30,89e5,.72],[50,13e6,.86],[100,21e6,1]],CAP=[['đá núi lửa',0,'#2B2724','#6A625A','#121010'],['đồng thau',13e5,'#B8904A','#F6E6B8','#7C5A22'],['gỗ mun',8e5,'#3A2318','#8A5B3A','#1D100A']],S={ml:1,cap:0,name:''};
 const up=()=>{const m=ML[S.ml],c=CAP[S.cap],p=m[1]+c[1],t=`${m[0]} ml · Nắp ${c[0]}${S.name?` · Khắc “${S.name}”`:''}`;
- b1.style.transform=`scale(${m[2]})`;[b0,b1].forEach(b=>c.slice(2).forEach((v,i)=>b.style.setProperty('--c'+(i+1),v)));
- $$('.t3').forEach(e=>e.textContent=S.name||'Tên của bạn');$$('[data-g]').forEach(o=>o.setAttribute('aria-pressed',S[o.dataset.g]==o.dataset.v));
+ $$('.t3').forEach(e=>e.textContent=S.name?'Khắc “'+S.name+'”':'Tên của bạn');$$('[data-g]').forEach(o=>o.setAttribute('aria-pressed',S[o.dataset.g]==o.dataset.v));
  tween($('#pr'),p,vnd,686);$('#sm1').textContent=t;$('#sm2').textContent=`${t} · ${vnd(p)} ₫`};
 $('#chon').addEventListener('click',e=>{const o=e.target.closest('[data-g]');if(o){S[o.dataset.g]=+o.dataset.v;up()}});
 $('#nm').addEventListener('input',e=>{S.name=e.target.value.trim().slice(0,13);up()});

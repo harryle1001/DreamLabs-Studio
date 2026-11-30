@@ -85,11 +85,9 @@ header .btn{justify-self:end}
 .gw i{display:inline-block;animation:u2 1.7s var(--ease) calc(1.5s + var(--k,0)*.11s) both}.gw i:nth-child(3){margin-left:.3em}
 .bw{grid-row:2;align-self:end;width:var(--wi);margin-bottom:var(--s4);display:grid;justify-items:center;gap:var(--s3)}
 .bw .cap{justify-content:center}
-.bag{width:min(70%,25vh);overflow:visible;--l1:#FBF3E2;--l2:#E6D7BC;--l3:#B19C78;--st:#A8875A;--h1:#8A6A2C;--h2:#F3E2B0;--h3:#A07C3A;animation:rise var(--d6) var(--ease) 1.9s both,fl 6.86s ease-in-out 3.8s infinite alternate}
+.bag{width:min(70%,25vh);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:1px solid var(--br);animation:rise var(--d6) var(--ease) 1.9s both,fl 6.86s ease-in-out 3.8s infinite alternate}
 @keyframes rise{from{opacity:0;transform:translateY(68px)}}
 @keyframes fl{to{transform:translateY(-10px) rotate(-.618deg)}}
-.bag .gl{transform-origin:260px 292px;animation:spin 6.86s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
 .hb{grid-row:3;display:grid;grid-template-columns:var(--wi) 1fr var(--wi);align-items:end;animation:fade var(--d6) var(--ease) 2.1s both}
 .hb div:last-child{grid-column:3}
 .hb h1{font-size:clamp(20px,2vw,33px);max-width:20ch}
@@ -127,16 +125,16 @@ h2{font-size:clamp(26px,3.6vw,42px);max-width:22ch}
 .mo .zf{position:absolute;inset:0;width:auto;aspect-ratio:auto;will-change:transform,clip-path}
 .mo .zf img{will-change:transform}
 /* details */
-.dt{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4);--l1:#9A3347;--l2:#6E1B2D;--l3:#3F0C18;--st:#E3C9A0;--h1:#8A6A2C;--h2:#F3E2B0;--h3:#A07C3A}
+.dt{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4)}
 .dt figure:nth-child(2){margin-top:var(--s6)}.dt figure:nth-child(3){margin-top:var(--s4)}
 .dt .fr{overflow:hidden;aspect-ratio:1/1.236;border:1px solid var(--ln)}
-.dt svg{width:100%;height:100%;transition:transform var(--d6) var(--ease)}.dt figure:hover svg{transform:scale(1.062)}
+.dt img{width:100%;height:100%;object-fit:cover;transition:transform var(--d6) var(--ease)}.dt figure:hover img{transform:scale(1.062)}
 .dt figcaption{padding-top:var(--s3)}.dt figcaption .u{color:var(--br);display:block;margin-bottom:var(--s1)}.dt figcaption p{color:var(--mu)}
 /* chooser */
 .ch{display:grid;grid-template-columns:1.62fr 1fr;gap:var(--s6);align-items:center}
 .stg{position:relative;aspect-ratio:1.236/1;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 46%,#DDBFB5 0,#C19C92 61.8%,#A8837A 100%);overflow:hidden}
-.stg .bag{animation:none;width:61.8%;transition:transform var(--d5) var(--ease)}
-.stg .dm{position:absolute;left:50%;bottom:var(--s3);transform:translateX(-50%);font-family:var(--fd);font-size:13px;letter-spacing:.3em;color:var(--bx);display:flex;align-items:center;gap:var(--s2);white-space:nowrap}
+.stg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity var(--d3) var(--ease)}
+.stg .dm{position:absolute;left:50%;bottom:var(--s3);transform:translateX(-50%);z-index:1;background:rgba(251,243,226,.82);padding:var(--s1) var(--s3);font-family:var(--fd);font-size:13px;letter-spacing:.3em;color:var(--bx);display:flex;align-items:center;gap:var(--s2);white-space:nowrap}
 .stg .dm::before,.stg .dm::after{content:"";height:1px;background:var(--bx);width:var(--dw,68px);transition:width var(--d5) var(--ease)}
 .stg .tc{position:absolute;left:var(--s3);top:var(--s3);font-family:var(--fd);font-size:10px;color:var(--bx)}
 .gp{padding:var(--s4) 0;border-top:1px solid var(--ln)}
@@ -227,30 +225,8 @@ footer{padding-bottom:94px}
  <p class="cap">Bộ sưu tập Hạ Chí · mở theo lời mời <span class="tc">Concept</span></p>
  <p class="gw h1" aria-hidden="true" data-p="-.1"><span><i>H</i><i style="--k:1">ạ</i><i style="--k:2">C</i><i style="--k:3">h</i><i style="--k:4">í</i></span></p>
  <div class="bw">
-  <svg class="bag" id="b0" viewBox="0 0 520 490" role="img" aria-label="Túi Nguyệt của Vauquelle, hình vẽ bằng SVG">
-   <defs>
-    <linearGradient id="gA" x1=".1" y1="0" x2=".8" y2="1"><stop offset="0" style="stop-color:var(--l1)"/><stop offset=".45" style="stop-color:var(--l2)"/><stop offset="1" style="stop-color:var(--l3)"/></linearGradient>
-    <linearGradient id="gF" x1="0" y1="0" x2=".3" y2="1"><stop offset="0" style="stop-color:var(--l1)"/><stop offset="1" style="stop-color:var(--l2)"/></linearGradient>
-    <linearGradient id="gH" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--h1)"/><stop offset=".45" style="stop-color:var(--h2)"/><stop offset="1" style="stop-color:var(--h3)"/></linearGradient>
-    <radialGradient id="gS"><stop offset="0" stop-color="#12030A" stop-opacity=".6"/><stop offset="1" stop-color="#12030A" stop-opacity="0"/></radialGradient>
-    <filter id="gN" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="13"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .6 -.2"/><feComposite in2="SourceGraphic" operator="in"/></filter>
-    <path id="gP" d="M74 198h372q14 0 13 16c-8 140-96 232-199 232S69 354 61 214q-1-16 13-16z"/>
-   </defs>
-   <ellipse cx="260" cy="462" rx="216" ry="19" fill="url(#gS)"/>
-   <path d="M168 206C168 92 210 36 260 36s92 56 92 170" fill="none" stroke="url(#gA)" stroke-width="15" stroke-linecap="round"/>
-   <path d="M168 206C168 92 210 36 260 36s92 56 92 170" fill="none" style="stroke:var(--st)" stroke-dasharray="5 4" opacity=".7"/>
-   <use href="#gP" fill="url(#gA)"/><use href="#gP" filter="url(#gN)" opacity=".5"/>
-   <path d="M82 214c8 124 88 212 178 212s170-88 178-212" fill="none" style="stroke:var(--st)" stroke-width="1.2" stroke-dasharray="6 5" opacity=".6"/>
-   <path d="M98 236c18 78 58 136 106 168" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="12" stroke-linecap="round"/>
-   <path d="M64 210q196 148 392 0l1 6q-197 150-394 0z" fill="#12030A" opacity=".16"/>
-   <path d="M74 198h372q11 0 12 9-198 146-396 0q1-9 12-9z" fill="url(#gF)"/>
-   <path d="M80 212q180 122 360 0" fill="none" style="stroke:var(--st)" stroke-width="1.2" stroke-dasharray="6 5" opacity=".6"/>
-   <rect x="253" y="262" width="14" height="24" rx="3" fill="url(#gA)"/>
-   <circle cx="260" cy="304" r="24" fill="none" stroke="url(#gH)" stroke-width="9"/>
-   <circle class="gl" cx="260" cy="304" r="24" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2" stroke-dasharray="16 135" stroke-linecap="round"/>
-   <circle cx="168" cy="204" r="9" fill="none" stroke="url(#gH)" stroke-width="4.5"/><circle cx="352" cy="204" r="9" fill="none" stroke="url(#gH)" stroke-width="4.5"/>
-  </svg>
-  <p class="cap">Túi Nguyệt · bản vẽ</p>
+  <img class="bag" id="b0" src="../img/demo/vauquelle/nguyet-640.webp" width="640" height="640" decoding="async" alt="Túi Nguyệt dáng vòm da vân màu mận chín, ảnh chụp thật">
+  <p class="cap">Túi Nguyệt · da mận chín</p>
  </div>
  <div class="hb">
   <h1>144 chiếc túi. <em>Chỉ mở cho người có lời mời.</em></h1>
@@ -277,18 +253,18 @@ footer{padding-bottom:94px}
 <section class="sec dp" id="chi-tiet"><div class="w">
  <div class="sh"><p class="cap">Ba chi tiết làm nên túi Nguyệt</p><h2 data-r>Nhìn gần <em>mới thấy</em></h2></div>
  <div class="dt">
-  <figure data-r><div class="fr"><svg viewBox="0 0 300 370" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="pS" width="30" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-21)"><circle cx="5" cy="17" r="2.6" fill="#12030A" opacity=".5"/><path d="M7 15 25 8" style="stroke:var(--st)" stroke-width="5" stroke-linecap="round"/><path d="M8 13.6 24 7.4" stroke="#fff" stroke-opacity=".4" stroke-width="1"/></pattern></defs><rect width="300" height="370" fill="url(#gA)"/><rect width="300" height="370" filter="url(#gN)" opacity=".6"/><path d="M-20 300 320 170v60L-20 360z" fill="#12030A" opacity=".24"/><path d="M-20 292 320 162v14L-20 306z" fill="url(#gF)"/><path d="M-30 180h380v24H-30z" fill="url(#pS)" transform="rotate(-21 150 185)"/></svg></div><figcaption><span class="u">Mũi khâu yên ngựa</span><p>Hai kim, một sợi chỉ lanh sáp ong. 8 mũi trên mỗi 2,6 cm.</p></figcaption></figure>
-  <figure data-r style="--i:1"><div class="fr"><svg viewBox="0 0 300 370" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="370" fill="#1B060A"/><g transform="rotate(-13 150 185)"><rect x="-40" y="96" width="380" height="55" fill="url(#gA)"/><rect x="-40" y="151" width="380" height="16" style="fill:var(--st)" opacity=".8"/><rect x="-40" y="167" width="380" height="55" fill="url(#gA)"/><rect x="-40" y="222" width="380" height="42" style="fill:var(--l3)"/><rect x="-40" y="96" width="380" height="6" fill="#fff" opacity=".3"/><rect x="-40" y="222" width="380" height="3" fill="#fff" opacity=".2"/><rect x="-40" y="96" width="380" height="168" filter="url(#gN)" opacity=".4"/></g></svg></div><figcaption><span class="u">Cạnh sơn tay</span><p>Năm lớp sơn, mài giữa mỗi lớp, để cạnh túi tròn và kín.</p></figcaption></figure>
-  <figure data-r style="--i:2"><div class="fr"><svg viewBox="0 0 300 370" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="370" fill="url(#gA)"/><rect width="300" height="370" filter="url(#gN)" opacity=".6"/><rect x="118" y="-10" width="64" height="150" rx="8" fill="url(#gF)"/><rect x="118" y="-10" width="64" height="150" rx="8" fill="none" style="stroke:var(--st)" stroke-dasharray="6 5" stroke-width="1.4" transform="translate(150 65) scale(.82 .93) translate(-150 -65)"/><ellipse cx="156" cy="232" rx="110" ry="112" fill="#12030A" opacity=".2"/><circle cx="150" cy="222" r="96" fill="none" stroke="url(#gH)" stroke-width="34"/><circle cx="150" cy="222" r="110" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="110 600" transform="rotate(200 150 222)"/><circle cx="150" cy="222" r="82" fill="none" stroke="#12030A" stroke-opacity=".3" stroke-width="2"/></svg></div><figcaption><span class="u">Khoá vòng đúc</span><p>Đồng thau đúc nguyên khối, mạ vàng 24K hoặc palladium.</p></figcaption></figure>
+  <figure data-r><div class="fr"><img src="../img/demo/vauquelle/chi-khau-640.webp" srcset="../img/demo/vauquelle/chi-khau-640.webp 640w, ../img/demo/vauquelle/chi-khau-1280.webp 1280w" sizes="(max-width:860px) 100vw, 33vw" width="640" height="791" loading="lazy" decoding="async" alt="Đường khâu chạy dọc đế túi da vân màu mận chín, cận cảnh"></div><figcaption><span class="u">Đường khâu đều</span><p>Mũi chỉ chạy thẳng dọc đế túi, khít và đều tay.</p></figcaption></figure>
+  <figure data-r style="--i:1"><div class="fr"><img src="../img/demo/vauquelle/canh-son-640.webp" srcset="../img/demo/vauquelle/canh-son-640.webp 640w, ../img/demo/vauquelle/canh-son-1280.webp 1280w" sizes="(max-width:860px) 100vw, 33vw" width="640" height="791" loading="lazy" decoding="async" alt="Cạnh da gấp và sơn của một chiếc túi xanh nhạt, cận cảnh"></div><figcaption><span class="u">Cạnh sơn tay</span><p>Năm lớp sơn, mài giữa mỗi lớp, để cạnh túi tròn và kín.</p></figcaption></figure>
+  <figure data-r style="--i:2"><div class="fr"><img src="../img/demo/vauquelle/khoa-vong-640.webp" srcset="../img/demo/vauquelle/khoa-vong-640.webp 640w, ../img/demo/vauquelle/khoa-vong-1280.webp 1280w" sizes="(max-width:860px) 100vw, 33vw" width="640" height="791" loading="lazy" decoding="async" alt="Khoen vòng mạ vàng giữ quai túi da vân màu mận chín, cận cảnh"></div><figcaption><span class="u">Khoen vòng</span><p>Khoen kim loại mạ vàng giữ quai, khâu chặn hai lớp da.</p></figcaption></figure>
  </div>
 </div></section>
 
 <section class="sec lt" id="chon"><div class="w">
- <div class="sh"><p class="cap">Chọn chiếc của bạn</p><h2 data-r>Da, khoá và <em>kích thước</em></h2><p data-r style="--i:1">Lựa chọn đổi ngay trên hình vẽ và được ghi vào thư xin lời mời.</p></div>
+ <div class="sh"><p class="cap">Chọn chiếc của bạn</p><h2 data-r>Da, khoá và <em>kích thước</em></h2><p data-r style="--i:1">Mỗi màu da kèm ảnh chụp mẫu thật. Lựa chọn được ghi vào thư xin lời mời.</p></div>
  <div class="ch">
   <div class="stg" id="stage" data-r="clip"></div>
   <div>
-   <div class="gp"><p class="u">Màu da <span id="ln">Ngà</span></p><div class="sw" id="sl"></div></div>
+   <div class="gp"><p class="u">Màu da <span id="ln">Đen huyền</span></p><div class="sw" id="sl"></div></div>
    <div class="gp"><p class="u">Khoá <span id="hn">Vàng đồng</span></p><div class="sw" id="shw"></div></div>
    <div class="gp"><p class="u">Kích thước</p><div class="sz" id="ssz"></div></div>
    <div class="tot"><p>Giá tham khảo<strong><span id="pr">89.000.000</span> ₫</strong></p><a class="btn" href="#dk">Xin lời mời chiếc này</a></div>
@@ -352,18 +328,17 @@ const onS=()=>{tk=0;const y=scrollY,vh=innerHeight;hd&&hd.classList.toggle('s',y
 addEventListener('scroll',()=>{tk||(tk=requestAnimationFrame(onS))},{passive:true});onS();
 $$('form').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const m=$('.msg',f),ok=$$('[required]',f).every(i=>i.value.trim());m.textContent=ok?(f.dataset.ok||'Cảm ơn bạn. Đây là trang mẫu của Dream Labs nên chưa có thông tin nào được gửi đi.'):'Bạn điền giúp các ô còn trống nhé.';m.classList.toggle('ok',ok)}));
 try{parent!==window&&parent.postMessage({wkDemo:'lux-lp-vauquelle',smDemo:'lux-lp-vauquelle'},'*')}catch(e){}
-const b0=$('#b0'),stg=$('#stage');
-stg.innerHTML='<span class="tc">Xem trước</span>'+b0.outerHTML.replace('id="b0"','id="b1"').replace(/<defs>[^]*<\/defs>/,'')+'<span class="dm" id="dm">26 cm</span>';
+const stg=$('#stage');
+stg.innerHTML='<span class="tc">Ảnh mẫu da</span><img id="b1" src="../img/demo/vauquelle/mau-den-1280.webp" width="1280" height="1035" loading="lazy" decoding="async" alt=""><span class="dm" id="dm">26 cm</span>';
 const b1=$('#b1'),
-L=[['Ngà','#FBF3E2','#E6D7BC','#B19C78','#A8875A'],['Mận chín','#A33A50','#6E1B2D','#3A0A16','#E3C9A0'],['Đen huyền','#57504D','#211C1B','#0A0808','#B9A583'],['Rêu','#77855E','#414D33','#222A19','#E3D6B0'],['Cognac','#DB9457','#A65E2B','#643211','#F3E2C0']],
+L=[['Đen huyền','#57504D','#211C1B','#0A0808','den','Túi da vân màu đen huyền, ảnh chụp thật'],['Mận chín','#A33A50','#6E1B2D','#3A0A16','man','Túi da vân màu mận chín, ảnh chụp thật'],['Rêu','#77855E','#414D33','#222A19','reu','Túi da màu rêu quai trắng, ảnh chụp thật'],['Cognac','#DB9457','#A65E2B','#643211','cognac','Túi da vân cá sấu màu cognac, ảnh chụp thật']],
 HW=[['Vàng đồng','#8A6A2C','#F3E2B0','#A07C3A'],['Palladium','#7C8288','#F1F3F5','#9AA0A6']],
 SZ=[['Mini',18,68e6,.7],['Vừa',26,89e6,.85],['Lớn',34,144e6,1]],S={l:0,h:0,z:1};
 $('#sl').innerHTML=L.map((c,i)=>`<button type="button" data-g="l" data-v="${i}" aria-label="Da ${c[0]}"><i style="background:linear-gradient(135deg,${c[1]},${c[2]} 50%,${c[3]})"></i></button>`).join('');
 $('#shw').innerHTML=HW.map((c,i)=>`<button type="button" data-g="h" data-v="${i}" aria-label="Khoá ${c[0]}"><i style="background:linear-gradient(135deg,${c[1]},${c[2]} 50%,${c[3]})"></i></button>`).join('');
 $('#ssz').innerHTML=SZ.map((c,i)=>`<button type="button" data-g="z" data-v="${i}">${c[0]}<small>${c[1]} cm</small></button>`).join('');
 const up=()=>{const l=L[S.l],h=HW[S.h],z=SZ[S.z];
- [b0,b1,$('.dt')].forEach(b=>{l.slice(1).forEach((v,i)=>b.style.setProperty(['--l1','--l2','--l3','--st'][i],v));h.slice(1).forEach((v,i)=>b.style.setProperty('--h'+(i+1),v))});
- b1.style.transform=`scale(${z[3]})`;$('#dm').textContent=z[1]+' cm';$('#dm').style.setProperty('--dw',z[3]*89+'px');
+ const src=`../img/demo/vauquelle/mau-${l[4]}-1280.webp`;if(!b1.src.endsWith(src.slice(2)))b1.src=src;b1.alt=l[5];$('#dm').textContent=z[1]+' cm';$('#dm').style.setProperty('--dw',z[3]*89+'px');
  $('#ln').textContent=l[0];$('#hn').textContent=h[0];$$('[data-g]').forEach(o=>o.setAttribute('aria-pressed',S[o.dataset.g]==o.dataset.v));
  tween($('#pr'),z[2]+(S.h?5e6:0),vnd,686);$('#sm').textContent=`Tôi muốn xem túi Nguyệt cỡ ${z[0].toLowerCase()}, da ${l[0].toLowerCase()}, khoá ${h[0].toLowerCase()}.`};
 $('#chon').addEventListener('click',e=>{const o=e.target.closest('[data-g]');if(o){S[o.dataset.g]=+o.dataset.v;up()}});

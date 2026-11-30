@@ -96,9 +96,7 @@ h1,h2{font-family:var(--fd);line-height:1.2}h2{font-size:clamp(33px,4.6vw,68px)}
 .h1.sp i{background:none;animation:none}.h1 i .c{background:linear-gradient(120deg,#fff,var(--acc));-webkit-background-clip:text;background-clip:text}
 @keyframes ch{from{opacity:0;transform:translateY(.46em) rotate(5deg)}to{opacity:1;transform:none}}
 @keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
-.hgem{width:94px;aspect-ratio:1;margin:0 0 26px -6px;animation:gi 2.9s var(--ease) both;filter:drop-shadow(0 0 26px rgba(134,169,220,.6))}
 @keyframes gi{from{opacity:0;transform:scale(.62) rotate(-42deg)}to{opacity:1;transform:none}}
-.hgem svg{width:100%;height:100%;overflow:visible;animation:fl 6.8s ease-in-out infinite alternate}
 @keyframes fl{to{transform:translateY(-10px)}}
 .spin{transform-box:fill-box;transform-origin:center;animation:sp 110s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
 .hero .k{margin-bottom:16px;animation:up 2s .3s var(--ease) both}
@@ -106,7 +104,7 @@ h1,h2{font-family:var(--fd);line-height:1.2}h2{font-size:clamp(33px,4.6vw,68px)}
 .hf p{color:var(--ink);max-width:26em}
 @media(max-width:900px){.hero{align-items:end;padding-bottom:94px}.hb{inset:0 auto auto -3%;width:106%;height:66svh}
 .hero::after{background:linear-gradient(180deg,rgba(8,13,28,.6),transparent 16%,transparent 34%,rgba(8,13,28,.86) 56%,var(--bg) 66%)}
-.hc{grid-template-columns:1fr;justify-items:center;text-align:center}.hc>*{grid-column:1}.hgem{width:56px;margin:0 0 10px}.hf{justify-items:center}}
+.hc{grid-template-columns:1fr;justify-items:center;text-align:center}.hc>*{grid-column:1}.hf{justify-items:center}}
 /* câu chuyện */
 .st3{display:grid;gap:42px;position:relative}
 @media(min-width:900px){.st3{grid-template-columns:repeat(3,1fr);gap:68px}.st3::before{content:"";position:absolute;left:16.6%;right:16.6%;top:34px;height:1px;background:linear-gradient(90deg,transparent,var(--acc),transparent)}}
@@ -120,7 +118,7 @@ h1,h2{font-family:var(--fd);line-height:1.2}h2{font-size:clamp(33px,4.6vw,68px)}
 @media(min-width:900px){.c4g{grid-template-columns:1fr 1fr;gap:68px}}
 .c4s{position:relative;aspect-ratio:1;max-width:520px;width:100%;margin:0 auto;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);background:radial-gradient(circle,rgba(134,169,220,.2),transparent 62%)}
 .c4s::before,.c4s::after{content:"";position:absolute;border-radius:50%;border:1px dashed var(--line);inset:12%}.c4s::after{inset:26%;border-style:solid;opacity:.5}
-.c4s svg{width:60%;height:60%;margin-bottom:10%;position:relative;z-index:1;transform:scale(var(--k,.74));transition:transform 1.1s var(--ease);overflow:visible}
+.c4s img{width:56%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;margin-bottom:10%;position:relative;z-index:1;transform:scale(var(--k,.74));transition:transform 1.1s var(--ease);box-shadow:0 0 42px rgba(134,169,220,.26)}
 .c4s output{position:absolute;bottom:6%;left:0;right:0;text-align:center;z-index:2;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
 .c4s output b{display:block;font:400 33px/1.14 var(--fd);color:var(--ink);letter-spacing:0;text-transform:none}
 .ctl{margin-top:26px;display:grid;gap:26px}
@@ -143,8 +141,8 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 @media(min-width:900px){.gr{grid-template-columns:repeat(4,1fr);gap:42px 26px}.gr .cd:nth-child(even){margin-top:68px}}
 .cd{display:grid;gap:6px;text-align:center;justify-items:center;width:100%}.cd[hidden]{display:none}
 .cd .po{position:relative;width:100%;aspect-ratio:1;border-radius:50%;border:1px solid var(--line);background:radial-gradient(circle at 50% 38%,rgba(134,169,220,.26),rgba(14,23,51,.4) 62%);display:grid;place-items:center;transition:border-color 686ms,box-shadow 1.1s var(--ease);margin-bottom:10px}
-.cd .po svg{width:86%;height:86%;transition:transform 1.4s var(--ease)}
-.cd:hover .po{border-color:var(--acc);box-shadow:0 0 68px rgba(134,169,220,.3),inset 0 0 42px rgba(134,169,220,.16)}.cd:hover .po svg{transform:scale(1.08) rotate(-3deg)}
+.cd .po{overflow:hidden}.cd .po picture,.cd .po img{width:100%;height:100%}.cd .po img{object-fit:cover;transition:transform 1.4s var(--ease)}
+.cd:hover .po{border-color:var(--acc);box-shadow:0 0 68px rgba(134,169,220,.3),inset 0 0 42px rgba(134,169,220,.16)}.cd:hover .po img{transform:scale(1.06)}
 .cd .nm{font:400 20px/1.3 var(--fd)}.cd .ty{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc);font-weight:400}.cd .pr{color:var(--mut);font-size:13px}
 /* hẹn */
 .bk{display:grid;gap:42px;align-items:center}
@@ -167,7 +165,7 @@ form{display:grid;gap:26px;padding:26px;border:1px solid var(--line);border-radi
 #qvc{overflow:auto;width:100%;padding:26px;display:grid;gap:26px;overscroll-behavior:contain}
 @media(min-width:900px){#qvc{grid-template-columns:38.2fr 61.8fr;padding:42px;gap:42px;align-items:center}}
 .qa{aspect-ratio:1;border-radius:50%;border:1px solid var(--line);background:radial-gradient(circle at 50% 38%,rgba(134,169,220,.3),transparent 68%);display:grid;place-items:center;max-width:300px;width:100%;margin:0 auto}
-@media(min-width:900px){.qa{max-width:none}}.qa svg{width:88%;height:88%}
+@media(min-width:900px){.qa{max-width:none}}.qa{overflow:hidden}.qa picture,.qa img{width:100%;height:100%}.qa img{object-fit:cover}
 .qb h3{font:400 clamp(33px,4vw,42px)/1.2 var(--fd);margin:6px 0 10px}.qb>p{color:var(--mut)}
 .qb dl{display:grid;grid-template-columns:1fr 1fr;gap:0 26px;margin:16px 0}
 .qb dl div{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}.qb dt{color:var(--acc);letter-spacing:.1em;text-transform:uppercase}
@@ -239,7 +237,7 @@ footer{padding:68px 0 110px;text-align:center;border-top:1px solid var(--line);o
  <div class="hb" id="hb"><div data-px=".16"><div class="hk"><img src="../img/photo/trang-suc-30852409-xl.webp" width="2400" height="1600" alt="Chiếc nhẫn eternity nạm đá baguette đứng trên mặt nước gợn sóng dưới ánh sáng xanh lam" decoding="async" fetchpriority="high"><canvas id="sky" aria-hidden="true"></canvas></div></div></div>
  <i class="hs" aria-hidden="true"></i>
  <div class="hc w">
-  <div class="hgem" id="hgem"></div>
+  
   <p class="k">Nhà kim hoàn · Chế tác riêng</p>
   <h1 class="vh">Ánh sáng, cắt bằng tay.</h1>
   <p class="h1 a" aria-hidden="true">Ánh sáng,</p>
@@ -268,9 +266,9 @@ footer{padding:68px 0 110px;text-align:center;border-top:1px solid var(--line);o
 </div></section>
 
 <section class="sec c4" id="bon-c"><div class="w c4g">
- <div class="c4s" id="c4s" data-r="fade"><svg viewBox="-104 -104 208 208" id="c4g" aria-hidden="true"></svg><output id="c4o" for="ct"><b>2,0 carat</b>đường kính ≈ 8,2 mm</output></div>
+ <div class="c4s" id="c4s" data-r="fade"><img id="c4g" src="../img/demo/lux-ysmarene/vien-chu-1280.webp" srcset="../img/demo/lux-ysmarene/vien-chu-640.webp 640w, ../img/demo/lux-ysmarene/vien-chu-1280.webp 1280w" sizes="(max-width:900px) 60vw, 320px" width="1280" height="1280" alt="Viên kim cương giác tròn kẹp trên nhíp, nền tối" loading="lazy" decoding="async"><output id="c4o" for="ct"><b>2,0 carat</b>đường kính ≈ 8,2 mm</output></div>
  <div><p class="k" data-r>Chọn đá · 4C</p><h2 data-r style="margin:16px 0">Thử một viên<br><i>của riêng bạn</i></h2>
-  <p data-r style="color:var(--mut);max-width:28em">Kéo để đổi trọng lượng, chọn cấp màu để thấy nước đá ấm dần. Con số là minh họa; viên đá thật sẽ được đặt lên tay bạn tại salon.</p>
+  <p data-r style="color:var(--mut);max-width:28em">Kéo để đổi trọng lượng, chọn cấp màu để xem giá thay đổi. Con số là minh họa; viên đá thật sẽ được đặt lên tay bạn tại salon.</p>
   <div class="ctl" data-r>
    <div><label for="ct">Trọng lượng <b id="ctv">2,0 ct</b></label><input type="range" id="ct" min="0.5" max="5" step="0.1" value="2" aria-valuetext="2,0 carat"></div>
    <fieldset><legend>Cấp màu <span id="gdv" style="color:var(--ink)">D · không màu</span></legend><div class="gd" id="gd"></div></fieldset>
@@ -279,8 +277,8 @@ footer{padding:68px 0 110px;text-align:center;border-top:1px solid var(--line);o
 </div></section>
 
 <section class="sec" id="bo-suu-tap"><div class="w">
- <div class="hdg"><p class="k" data-r>Bộ sưu tập Tinh Vân</p><h2 data-r>Tám thiết kế, <i>làm theo đơn</i></h2><p class="t" data-r>Chọn chất liệu kim loại để xem cả bộ đổi theo. Mỗi thiết kế đều có thể đổi cỡ đá.</p></div>
- <div class="tb" data-r><div class="pl" id="fl" role="group" aria-label="Lọc theo loại trang sức"></div><div class="pl" id="mt" role="group" aria-label="Kim loại"></div></div>
+ <div class="hdg"><p class="k" data-r>Bộ sưu tập Tinh Vân</p><h2 data-r>Tám thiết kế, <i>làm theo đơn</i></h2><p class="t" data-r>Ảnh chụp mẫu tham khảo. Mỗi thiết kế làm được bằng bạch kim, vàng 18K hoặc vàng hồng, và có thể đổi cỡ đá.</p></div>
+ <div class="tb" data-r><div class="pl" id="fl" role="group" aria-label="Lọc theo loại trang sức"></div></div>
  <div class="gr" id="gr"></div>
 </div></section>
 
@@ -321,7 +319,6 @@ footer{padding:68px 0 110px;text-align:center;border-top:1px solid var(--line);o
 const D=document,H=D.documentElement,$=(s,r=D)=>r.querySelector(s),$$=(s,r=D)=>[...r.querySelectorAll(s)];
 const K_RATIO=(1+Math.sqrt(5))/2,RM=matchMedia('(prefers-reduced-motion: reduce)').matches,FINE=matchMedia('(hover:hover) and (pointer:fine)').matches;
 const vnd=n=>n?Math.round(n).toString().replace(/\B(?=(\d{3})+$)/g,'.')+' ₫':'Giá theo yêu cầu';
-const shade=(h,f)=>{const n=parseInt(h.slice(1),16),c=[n>>16,n>>8&255,n&255].map(v=>Math.max(0,Math.min(255,Math.round(f<0?v*(1+f):v+(255-v)*f))));return '#'+c.map(v=>v.toString(16).padStart(2,'0')).join('')};
 /* hiện dần khi cuộn */
 const io='IntersectionObserver' in window&&!RM?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'}):null;
 let CL=[];const clf=()=>{CL=CL.filter(e=>{const r=e.getBoundingClientRect();if(r.top<innerHeight*.9&&r.bottom>0){e.classList.add('in');return false}return true})};addEventListener('scroll',clf,{passive:true});addEventListener('resize',clf);
@@ -354,41 +351,19 @@ let tt;const toast=m=>{const t=$('.toast');if(!t)return;t.textContent=m;t.classL
 $$('form[data-f]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const m=$('.fm',f),bad=$$('[required]',f).find(i=>!i.value.trim());if(bad){m.textContent='Quý khách vui lòng điền '+(bad.dataset.n||'đủ thông tin')+'.';bad.focus();return}m.textContent=f.dataset.f||'Cảm ơn quý khách. Đây là trang mẫu nên chưa có lịch hẹn nào được gửi đi.';f.classList.add('sent')}));
 const pick=(sel,v)=>{const s=$(sel);if(!s)return;[...s.options].forEach(o=>{if(o.value===v||o.text===v)s.value=o.value})};
 try{parent!==window&&parent.postMessage({wkDemo:H.dataset.slug},'*')}catch(e){}
-const mix=(a,b,t)=>{const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),x=p(a),y=p(b);return '#'+x.map((v,i)=>Math.round(v+(y[i]-v)*t).toString(16).padStart(2,'0')).join('')};
-const GC={d:['#16264f','#86a9dc','#ffffff'],s:['#081650','#2c5cc8','#c2d8ff'],e:['#053426','#1c9a6a','#cdf7e2'],r:['#4a0a2c','#d24a84','#ffd6e6'],y:['#5a4410','#e2c466','#fff7d6']};
-const tone=(c,t)=>{const g=typeof c==='string'?GC[c]:c;t=Math.max(0,Math.min(1,t));return t<.5?mix(g[0],g[1],t*2):mix(g[1],g[2],t*2-1)};
-const rnd=(i,j)=>{const x=Math.sin(i*12.9898+j*78.233)*43758.5453;return x-Math.floor(x)},RAD=Math.PI/180;
-const gem=(cut,c,R,tw)=>{let o='',n=0;const P=(r,a)=>[+(r*Math.cos(a*RAD)).toFixed(1),+(r*Math.sin(a*RAD)).toFixed(1)];
- const F=(pts,ang,ring)=>{const t=ring?.46+.3*Math.cos((ang-225)*RAD)+(rnd(n,ring)-.5)*.56:.74;n++;o+=`<polygon points="${pts.map(p=>p.join(',')).join(' ')}" fill="${tone(c,t)}"${tw?` class="tw" style="animation-delay:${(-rnd(n,7)*8).toFixed(2)}s"`:''}/>`};
- if(cut==='em'){const a=R*.72,b=R,O=s=>{const A=a*s,B=b*s,C=a*.42*s;return [[-A+C,-B],[A-C,-B],[A,-B+C],[A,B-C],[A-C,B],[-A+C,B],[-A,B-C],[-A,-B+C]].map(p=>p.map(v=>+v.toFixed(1)))},S=[1,.8,.56];
-  for(let i=0;i<2;i++){const p=O(S[i]),q=O(S[i+1]);for(let j=0;j<8;j++){const k=(j+1)%8;F([p[j],p[k],q[k],q[j]],Math.atan2(p[j][1]+p[k][1],p[j][0]+p[k][0])/RAD,i+1)}}F(O(S[2]),0,0)}
- else{const T=k=>P(R*.52,22.5+45*k),S=k=>P(R*.74,45*(k+1)),G=k=>P(R,22.5+45*k),Hh=k=>P(R,45*(k+1));
-  for(let k=0;k<8;k++){F([S(k),G(k),Hh(k)],33+45*k,3);F([S(k),Hh(k),G(k+1)],56+45*k,3);F([T(k),S(k-1),G(k),S(k)],22.5+45*k,2);F([T(k),T(k+1),S(k)],45*(k+1),1)}F([0,1,2,3,4,5,6,7].map(T),0,0)}
- return `<g${cut==='ov'?' transform="scale(.76 1)"':''} stroke="#fff" stroke-opacity=".3" stroke-width="${(R/170).toFixed(2)}" stroke-linejoin="round">${o}</g>`};
-const sg=(x,y,r,c)=>`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="${tone(c,.3)}" stroke="#fff" stroke-opacity=".4" stroke-width=".4"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(r*.56).toFixed(1)}" fill="${tone(c,.78)}"/><circle cx="${(x-r*.3).toFixed(1)}" cy="${(y-r*.3).toFixed(1)}" r="${(r*.2).toFixed(1)}" fill="#fff"/>`;
-const at=(x,y,s)=>`<g transform="translate(${x} ${y})">${s}</g>`;
-const ME=[['Bạch kim','#dfe7f0'],['Vàng 18K','#e6c987'],['Vàng hồng','#eab9a4']];let cm=0,uid=0;
-const piece=(k,tw)=>{const u='j'+(uid++),m=`url(#${u})`,mh=ME[cm][1],band=(cy,r,w)=>`<circle cx="120" cy="${cy}" r="${r}" fill="none" stroke="${m}" stroke-width="${w}"/><circle cx="120" cy="${cy}" r="${r-w/2+1}" fill="none" stroke="#000" stroke-opacity=".3" stroke-width="1"/>`;let o='';
- if(k===0)o=band(154,56,9)+[[-25,-25],[25,-25],[-25,25],[25,25]].map(p=>`<circle cx="${120+p[0]}" cy="${84+p[1]}" r="4" fill="${m}"/>`).join('')+at(120,84,gem('br','d',36,tw));
- if(k===1){o=band(158,54,8);for(let i=0;i<16;i++)o+=sg(120+33*Math.cos(i*22.5*RAD),86+40*Math.sin(i*22.5*RAD),4.6,'d');o+=at(120,86,gem('em','s',28,tw))}
- if(k===2){o=band(128,64,13);for(let i=0;i<13;i++){const a=(198+i*12)*RAD;o+=sg(120+64*Math.cos(a),128+64*Math.sin(a),5.6,'d')}}
- if(k===3)o=`<path d="M24 16Q120 176 216 16" fill="none" stroke="${m}" stroke-width="1.6" stroke-dasharray="1.6 2.4"/><circle cx="120" cy="100" r="5" fill="none" stroke="${m}" stroke-width="2"/><path d="M120 105v8" stroke="${m}" stroke-width="2"/><ellipse cx="120" cy="150" rx="30" ry="39" fill="none" stroke="${m}" stroke-width="3"/>`+at(120,150,gem('ov','e',35,tw));
- if(k===4){for(let i=0;i<19;i++){const t=i/9-1;o+=sg(120+98*t,36+152*(1-t*t),4.2+6.2*(1-Math.abs(t)),'d')}o+=at(120,212,gem('br','d',14,tw))}
- if(k===5)o=[76,164].map(x=>sg(x,54,9,'d')+`<path d="M${x} 63v26" stroke="${m}" stroke-width="1.6"/><ellipse cx="${x}" cy="130" rx="27" ry="35" fill="none" stroke="${m}" stroke-width="2.6"/>`+at(x,130,gem('ov','r',31,tw))).join('');
- if(k===6){const a=[];for(let i=0;i<26;i++){const t=i/26*Math.PI*2;a.push([120+90*Math.cos(t),124+48*Math.sin(t),Math.sin(t)])}a.sort((p,q)=>p[2]-q[2]);o=`<ellipse cx="120" cy="124" rx="90" ry="48" fill="none" stroke="${m}" stroke-width="5"/>`+a.map(p=>sg(p[0],p[1],5.4+2.4*p[2],'d')).join('')}
- if(k===7){for(let i=0;i<8;i++){const a=i*45*RAD,L=i%2?58:82;o+=`<path d="M120 120L${(120+L*Math.cos(a)).toFixed(1)} ${(120+L*Math.sin(a)).toFixed(1)}" stroke="${m}" stroke-width="3" stroke-linecap="round"/>`;[[38,6.4],[54,4.8],[68,3.4]].slice(0,i%2?2:3).forEach(q=>o+=sg(120+q[0]*Math.cos(a),120+q[0]*Math.sin(a),q[1],'d'))}o+=`<circle cx="120" cy="120" r="27" fill="none" stroke="${m}" stroke-width="3"/>`+at(120,120,gem('br','y',24,tw))}
- return `<svg viewBox="0 0 240 240" role="img" aria-label="Hình vẽ trang sức"><defs><linearGradient id="${u}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${shade(mh,.5)}"/><stop offset=".5" stop-color="${mh}"/><stop offset="1" stop-color="${shade(mh,-.45)}"/></linearGradient></defs>${o}</svg>`};
+const rnd=(i,j)=>{const x=Math.sin(i*12.9898+j*78.233)*43758.5453;return x-Math.floor(x)};
+const ME=[['Bạch kim','#dfe7f0'],['Vàng 18K','#e6c987'],['Vàng hồng','#eab9a4']];let cm=0;
+const piece=k=>{const j=J[k],d=j.img.startsWith('demo/'),b='../img/'+j.img;return `<picture>${d?`<source type="image/avif" srcset="${b}-640.avif 640w, ${b}-1280.avif 1280w" sizes="(max-width:900px) 46vw, 320px">`:''}<img src="${d?b+'-640.webp':b}"${d?` srcset="${b}-640.webp 640w, ${b}-1280.webp 1280w" sizes="(max-width:900px) 46vw, 320px"`:''} width="640" height="640" alt="${j.a}" loading="lazy" decoding="async"></picture>`};
 const J=[
- {n:'Bắc Thần',t:'Nhẫn',g:'Nhẫn',p:68e7,c:['2,0 ct','D','VVS1','Excellent'],d:'Nhẫn solitaire sáu chấu, một viên kim cương tròn duy nhất. Thiết kế cầu hôn kinh điển của nhà.'},
- {n:'Vành Sương',t:'Nhẫn',g:'Nhẫn',p:92e7,c:['3,2 ct','Royal blue','VS1','Emerald'],d:'Sapphire giác chữ nhật, viền mười sáu viên kim cương tròn như một vành sương quanh hồ.'},
- {n:'Dải Ngân',t:'Nhẫn',g:'Nhẫn',p:24e7,c:['1,3 ct tổng','F','VS1','Excellent'],d:'Nhẫn eternity nạm kim cương nửa vòng. Đeo riêng hoặc xếp cùng nhẫn cưới.'},
- {n:'Giọt Lục',t:'Dây chuyền',g:'Dây chuyền',p:56e7,c:['4,1 ct','Vivid green','VS2','Oval'],d:'Mặt dây ngọc lục bảo giác oval trên sợi xích mảnh. Viên đá nằm đúng hõm cổ.'},
- {n:'Dòng Sông',t:'Dây chuyền',g:'Dây chuyền',p:0,c:['18 ct tổng','D–F','VVS','Excellent'],d:'Vòng cổ rivière mười chín viên kim cương tăng dần về giữa. Chế tác theo số đo cổ, sáu tháng.'},
- {n:'Song Tinh',t:'Hoa tai',g:'Hoa tai',p:74e7,c:['2 × 2,4 ct','Hồng đậm','VS1','Oval'],d:'Đôi hoa tai thả: nụ kim cương phía trên, sapphire hồng giác oval đung đưa phía dưới.'},
- {n:'Vòng Sao',t:'Vòng tay',g:'Vòng tay & trâm',p:86e7,c:['7,8 ct tổng','E','VVS2','Excellent'],d:'Vòng tay tennis hai mươi sáu viên, khớp nối mềm như một dải lụa đá.'},
- {n:'Sao Băng',t:'Trâm cài',g:'Vòng tay & trâm',p:42e7,c:['1,6 ct','Fancy yellow','VS1','Brilliant'],d:'Trâm cài tám tia quanh một viên kim cương vàng. Cài ve áo hoặc búi tóc.'}];
+ {n:'Bắc Thần',t:'Nhẫn',g:'Nhẫn',p:68e7,img:'demo/lux-ysmarene/bac-than',a:'Nhẫn solitaire vàng 18K, viên kim cương tròn bốn chấu',c:['2,0 ct','D','VVS1','Excellent'],d:'Nhẫn solitaire bốn chấu, một viên kim cương tròn duy nhất. Thiết kế cầu hôn kinh điển của nhà.'},
+ {n:'Vành Sương',t:'Nhẫn',g:'Nhẫn',p:92e7,img:'photo/trang-suc-16438530.webp',a:'Nhẫn kim cương giọt nước viền halo trên đai chữ V',c:['1,5 ct','E','VS1','Giọt nước'],d:'Kim cương giác giọt nước, viền một vành kim cương tấm như sương đọng quanh hồ.'},
+ {n:'Dải Ngân',t:'Nhẫn',g:'Nhẫn',p:24e7,img:'demo/lux-ysmarene/dai-ngan',a:'Nhẫn bản rộng nạm kín kim cương nhiều hàng',c:['1,3 ct tổng','F','VS1','Excellent'],d:'Nhẫn bản rộng nạm kín nhiều hàng kim cương. Đeo riêng hoặc xếp cùng nhẫn cưới.'},
+ {n:'Giọt Lục',t:'Dây chuyền',g:'Dây chuyền',p:56e7,img:'photo/trang-suc-19646999.webp',a:'Vòng cổ kim cương có mặt ngọc lục bảo đeo trên cổ',c:['4,1 ct','Vivid green','VS2','Tròn'],d:'Vòng cổ kim cương ôm sát cổ, mặt ngọc lục bảo nằm đúng hõm cổ.'},
+ {n:'Dòng Sông',t:'Dây chuyền',g:'Dây chuyền',p:0,img:'demo/lux-ysmarene/dong-song',a:'Vòng cổ rivière một hàng kim cương giác vuông',c:['18 ct tổng','D–F','VVS','Emerald'],d:'Vòng cổ rivière một hàng kim cương giác vuông, mỗi viên một ổ riêng. Chế tác theo số đo cổ, sáu tháng.'},
+ {n:'Song Tinh',t:'Hoa tai',g:'Hoa tai',p:74e7,img:'demo/lux-ysmarene/song-tinh',a:'Đôi hoa tai thả kim cương, ngọc lục bảo và hồng ngọc trên lụa hồng',c:['2 × 1,2 ct','Hồng đậm','VS1','Oval'],d:'Đôi hoa tai thả dáng art déco: kim cương, ngọc lục bảo và một viên hồng ngọc giác oval ở cuối.'},
+ {n:'Vòng Sao',t:'Vòng tay',g:'Vòng tay & trâm',p:86e7,img:'demo/lux-ysmarene/vong-sao',a:'Vòng tay cứng mảnh nạm một hàng kim cương',c:['1,8 ct tổng','E','VVS2','Excellent'],d:'Vòng tay cứng mảnh nạm một hàng kim cương liền nhau, đeo hằng ngày không vướng.'},
+ {n:'Sao Băng',t:'Trâm cài',g:'Vòng tay & trâm',p:42e7,img:'demo/lux-ysmarene/sao-bang',a:'Trâm cài hình hoa, cánh ngọc lục bảo và tia kim cương',c:['3,6 ct tổng','F','VS1','Brilliant'],d:'Trâm cài hình hoa: cánh ngọc lục bảo, viên kim cương giữa và vòng tia kim cương tỏa ra. Cài ve áo hoặc búi tóc.'}];
 /* hero */
-const hg=$('#hgem');hg.innerHTML=`<svg viewBox="-104 -104 208 208" role="img" aria-label="Viên kim cương giác tròn nhìn từ trên xuống"><g class="spin"><circle r="102" fill="none"/>${gem('br','d',100,1)}</g></svg>`;
 $$('.hero .h1').forEach((p,k)=>{let n=k*9;const w=e=>[...e.childNodes].forEach(c=>{if(c.nodeType===3){const f=D.createDocumentFragment();[...c.data].forEach(ch=>{if(ch===' ')return f.append(' ');const s=D.createElement('span');s.className='c';s.style.setProperty('--c',n++);s.textContent=ch;f.append(s)});c.replaceWith(f)}else w(c)});w(p);p.classList.add('sp')});
 const sky=$('#sky'),hero=$('.hero'),hb=$('#hb'),hc=$('.hc');let sx,W,Hc,pts=[],run=0,mx=0,my=0,ax=0,ay=0;
 const fit=()=>{const d=Math.min(devicePixelRatio||1,1.5);W=sky.clientWidth;Hc=sky.clientHeight;sky.width=W*d;sky.height=Hc*d;sx=sky.getContext('2d');sx.setTransform(d,0,0,d,0,0);
@@ -427,20 +402,17 @@ else if(!FINE){const ct=()=>{const m=lt.scrollLeft+lt.clientWidth/2;lcs.forEach(
 const GD=[['D','không màu',['#16264f','#86a9dc','#ffffff'],1],['F','không màu',['#1a2a50','#92acd4','#ffffff'],.86],['H','gần không màu',['#262c48','#a3aec4','#fffdf6'],.68],['J','gần không màu',['#34321f','#b9b596','#fffbe6'],.52],['L','phớt vàng',['#42380f','#cdbf7c','#fff6cc'],.38]];
 let gi=0;const c4=$('#c4g'),ct=$('#ct'),gd=$('#gd'),vn=n=>n.toFixed(1).replace('.',',');
 gd.innerHTML=GD.map((g,i)=>`<button data-g="${i}" class="${i?'':'on'}" aria-pressed="${!i}" aria-label="Cấp màu ${g[0]}, ${g[1]}">${g[0]}</button>`).join('');
-const c4u=re=>{const v=+ct.value,k=Math.cbrt(v/5);if(re)c4.innerHTML=gem('br',GD[gi][2],100,0);$('#c4s').style.setProperty('--k',(.42+.58*k).toFixed(3));
+const c4u=re=>{const v=+ct.value,k=Math.cbrt(v/5);$('#c4s').style.setProperty('--k',(.42+.58*k).toFixed(3));
  $('#ctv').textContent=vn(v)+' ct';ct.setAttribute('aria-valuetext',vn(v)+' carat');$('#c4o').innerHTML=`<b>${vn(v)} carat</b>đường kính ≈ ${vn(6.5*Math.cbrt(v))} mm`;$('#gdv').textContent=GD[gi][0]+' · '+GD[gi][1];
  $('#est').textContent='Từ '+vnd(Math.round(21e7*Math.pow(v,1.9)*GD[gi][3]/1e7)*1e7)};
 c4u(1);let cu=0;ct.addEventListener('input',()=>{cu=1;c4u()});
 if(!RM&&'IntersectionObserver' in window){const o=new IntersectionObserver(e=>{if(!e[0].isIntersecting)return;o.disconnect();const t0=performance.now();(function f(t){if(cu)return;const q=cl((t-t0)/1800);ct.value=(.5+1.5*(1-Math.pow(1-q,4))).toFixed(1);c4u();q<1&&requestAnimationFrame(f)})(t0)},{threshold:.5});o.observe($('#c4s'))}
 gd.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;gi=+b.dataset.g;$$('button',gd).forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});c4u(1)});
 /* bộ sưu tập */
-const gr=$('#gr'),fl=$('#fl'),mt=$('#mt'),F=['Tất cả',...new Set(J.map(j=>j.g))];
+const gr=$('#gr'),fl=$('#fl'),F=['Tất cả',...new Set(J.map(j=>j.g))];
 fl.innerHTML=F.map((f,i)=>`<button class="${i?'':'on'}" aria-pressed="${!i}" data-f="${f}">${f}</button>`).join('');
-mt.innerHTML=ME.map((m,i)=>`<button data-v="${i}" class="${i?'':'on'}" aria-pressed="${!i}"><i style="background:${m[1]}"></i>${m[0]}</button>`).join('');
 gr.innerHTML=J.map((j,i)=>`<button class="cd" data-i="${i}" data-f="${j.g}" data-c="Xem" data-r style="--i:${i%4}" aria-label="${j.n}, ${j.t}, ${vnd(j.p)}. Xem chi tiết"><span class="po"${i?'':' data-vt'}>${piece(i)}</span><span class="ty">${j.t}</span><span class="nm">${j.n}</span><span class="pr">${j.p?'Từ '+vnd(j.p):vnd(0)}</span></button>`).join('');
-const repaint=()=>$$('.po',gr).forEach((p,i)=>p.innerHTML=piece(i));
-const metal=i=>{cm=i;$$('button',mt).forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-pressed',k===i)});repaint()};
-mt.addEventListener('click',e=>{const b=e.target.closest('button');b&&metal(+b.dataset.v)});
+const metal=i=>{cm=i};
 fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.classList.contains('on'))return;$$('button',fl).forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});
  gr.classList.add('sw');setTimeout(()=>{$$('.cd',gr).forEach(c=>{c.hidden=b.dataset.f!=='Tất cả'&&c.dataset.f!==b.dataset.f;c.classList.add('in')});gr.classList.remove('sw')},RM?0:424)});
 const QS=[['Cỡ đá gốc',1],['Lớn hơn +0,5 ct',1.42],['Lớn hơn +1,0 ct',1.9]];

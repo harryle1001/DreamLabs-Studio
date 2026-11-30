@@ -1,6 +1,6 @@
 /* Phòng mẫu — Edit Video. Cảnh quay thật từ thư viện Pexels (nguồn ở tools/reel3/CREDITS.md), qua lớp dựng của Dream Labs (tools/reel3/films/video-*.js):
    cắt cảnh theo nhịp, speed ramp, chuyển cảnh, color grading, phụ đề và đồ họa. `before` là cùng khung hình với `poster` ở dạng màu phẳng (log),
-   chưa có đồ họa, để khung phòng mẫu làm thanh so sánh trước/sau. Thương hiệu đều là concept của Dream Labs. */
+   chưa có đồ họa, để khung phòng mẫu làm thanh so sánh trước/sau. Ba phim suongmoc, hienlam, merandis dựng bằng ffmpeg từ cảnh quay 4K (tools/realcut/, nguồn ở media/CREDITS.md). Thương hiệu đều là concept của Dream Labs. */
 (window.DL_SAMPLES = window.DL_SAMPLES || {}).video = [
   {
     id: 'video-lamky', title: 'Lam Kỳ — Trầm Sương', industry: 'Nước hoa',
@@ -55,5 +55,32 @@
     cover: 'img/sm-video-serac.webp', kind: 'video',
     src: 'media/sm-video-serac.mp4?v=r1', poster: 'media/sm-video-serac.webp', ratio: '16:9', duration: 8,
     before: 'img/sm-video-serac-before.webp'
+  },
+  {
+    id: 'video-suongmoc', title: 'Sương Mộc — Cà phê pha tay', industry: 'Cà phê',
+    desc: 'Reels 9:16 cho quán cà phê, 13 giây từ cảnh quay thật: phễu sứ, ấm cổ ngỗng rót vòng đầu, bình Chemex chờ chiết, phễu đỏ rót nước cuối. Cắt theo nhịp, chú thích theo mốc giờ buổi sáng, grade ấm, thẻ kết có giờ mở cửa. Cảnh quay thật từ thư viện Pexels; dựng, chỉnh màu và chữ do Dream Labs làm.',
+    tags: ['Reels 9:16', 'Cắt theo nhịp', 'Color grading'],
+    pkg: 'Edit Video — Chuyên nghiệp',
+    cover: 'img/sm-video-suongmoc.webp', kind: 'video',
+    src: 'media/sm-video-suongmoc.mp4?v=rc1', poster: 'media/sm-video-suongmoc.webp', ratio: '9:16', duration: 13,
+    before: 'img/sm-video-suongmoc-before.webp'
+  },
+  {
+    id: 'video-hienlam', title: 'Hiên Lam — Retreat', industry: 'Du lịch nghỉ dưỡng',
+    desc: 'Video giới thiệu khu nghỉ dưỡng 13 giây từ cảnh quay thật: flycam hồ bơi giữa rừng nhiệt đới, hồ bơi dưới hàng dừa, mặt hồ buổi sớm, góc hồ lúc chiều. Máy trượt ngang và đẩy chậm, chú thích từng khoảnh khắc, grade linen ấm thay cho màu gốc gắt, thẻ kết mời đặt phòng. Cảnh quay thật từ thư viện Pexels; dựng, chỉnh màu và chữ do Dream Labs làm.',
+    tags: ['Video nghỉ dưỡng', 'Color grading', 'Flycam'],
+    pkg: 'Edit Video — Cao cấp',
+    cover: 'img/sm-video-hienlam.webp', kind: 'video',
+    src: 'media/sm-video-hienlam.mp4?v=rc1', poster: 'media/sm-video-hienlam.webp', ratio: '16:9', duration: 13,
+    before: 'img/sm-video-hienlam-before.webp'
+  },
+  {
+    id: 'video-merandis', title: 'Clos Mérandis — Cuvée 09', industry: 'Rượu & ẩm thực',
+    desc: 'Video rượu vang 13 giây từ cảnh quay thật trong studio: ly vang dưới đèn ấm, dòng rượu rót trên nền xanh, góc nhìn từ trên xuống, ly đầy trên nền trắng. Bốn nền màu khác nhau được grade về một tông ấm thống nhất, chú thích ba nốt nếm, thẻ kết mời thử rượu. Cảnh quay thật từ thư viện Pexels; dựng, chỉnh màu và chữ do Dream Labs làm.',
+    tags: ['Phim sản phẩm', 'Color grading', 'Đồng bộ màu'],
+    pkg: 'Edit Video — Chuyên nghiệp',
+    cover: 'img/sm-video-merandis.webp', kind: 'video',
+    src: 'media/sm-video-merandis.mp4?v=rc1', poster: 'media/sm-video-merandis.webp', ratio: '16:9', duration: 13,
+    before: 'img/sm-video-merandis-before.webp'
   }
 ];

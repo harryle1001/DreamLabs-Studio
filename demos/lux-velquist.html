@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Velquist — nhà chế tác đồng hồ, xoay 360° và chọn dây (Concept)</title>
-<meta name="description" content="Website concept do Dream Labs thiết kế cho một nhà chế tác đồng hồ: xoay chiếc đồng hồ 360°, đổi màu mặt số, chọn dây da, cá sấu vân, thép mắt xích hay cao su ngay trên hình và đặt lịch xem riêng.">
+<title>Velquist — nhà chế tác đồng hồ, xem bốn góc và chọn dây (Concept)</title>
+<meta name="description" content="Website concept do Dream Labs thiết kế cho một nhà chế tác đồng hồ: xem chiếc đồng hồ qua bốn góc chụp thật, chọn mặt số, dây da, cá sấu vân, thép mắt xích hay cao su và đặt lịch xem riêng.">
 <style>
 @font-face{font-family:"Playfair Display";font-weight:400 900;font-style:normal;font-display:swap;src:url(fonts/playfair-display-vietnamese-wght-normal.woff2) format("woff2");unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
 @font-face{font-family:"Playfair Display";font-weight:400 900;font-style:normal;font-display:swap;src:url(fonts/playfair-display-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -62,7 +62,8 @@ img{display:block;width:100%;height:100%;object-fit:cover}picture{display:block;
 .st{display:grid;grid-template-columns:1.62fr 1fr;gap:var(--s5);align-items:start}
 .stage{position:relative;aspect-ratio:1/1.02;max-height:78svh;width:100%;background:radial-gradient(60% 52% at 50% 46%,#22362F 0%,#13211C 58%,#0D1613 100%);border:1px solid var(--ln);overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
 .stage.drag{cursor:grabbing}
-.stage svg{position:absolute;inset:0;width:100%;height:100%}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .424s;-webkit-user-drag:none}.stage img.o{opacity:.2}
+.stage::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,22,19,.72),transparent 22%,transparent 78%,rgba(13,22,19,.6));pointer-events:none}.stage .rd,.stage .ctl,.stage .hint{z-index:1}
 .stage .rd{position:absolute;left:var(--s4);top:var(--s4);right:var(--s4);display:flex;justify-content:space-between;gap:var(--s3);font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--mu);pointer-events:none}
 .stage .rd b{font-weight:400;color:var(--ac)}
 .ring{position:absolute;left:50%;bottom:var(--s5);transform:translateX(-50%);width:min(70%,420px);height:34px;pointer-events:none}
@@ -168,7 +169,7 @@ footer p{font-size:14px;color:var(--mu);max-width:60ch}footer a{text-decoration:
 <header class="hd" id="hd"><div class="w">
  <a class="back" href="../index.html" target="_top">← Dream Labs</a>
  <a class="lo" href="#top" aria-label="Velquist">Velquist</a>
- <nav class="nv" aria-label="Chính"><a href="#xoay">Xoay 360°</a><a href="#tham-chieu">Tham chiếu</a><a href="#xuong">Xưởng</a><a href="#xem-rieng">Xem riêng</a></nav>
+ <nav class="nv" aria-label="Chính"><a href="#xoay">Bốn góc</a><a href="#tham-chieu">Tham chiếu</a><a href="#xuong">Xưởng</a><a href="#xem-rieng">Xem riêng</a></nav>
  <button class="mb" id="mb" aria-label="Mở menu" aria-expanded="false"><i></i><i></i></button>
 </div></header>
 
@@ -181,40 +182,23 @@ footer p{font-size:14px;color:var(--mu);max-width:60ch}footer a{text-decoration:
    <h1 class="ser h1" style="margin-top:var(--s4)"><span class="l"><span>Cầm lên,</span></span><span class="l"><span>xoay một vòng,</span></span><span class="l"><span><em>rồi hãy chọn.</em></span></span></h1>
   </div>
   <div>
-   <p class="lead">Velquist làm ba tham chiếu mỗi năm. Trước khi hẹn xem tận tay, bạn có thể xoay chiếc đồng hồ đủ một vòng, đổi mặt số và thay dây ngay trên màn hình.</p>
-   <div class="cta"><a class="btn" href="#xoay">Xoay đồng hồ</a><a class="btn gh" href="#xem-rieng">Hẹn xem riêng</a></div>
+   <p class="lead">Velquist làm ba tham chiếu mỗi năm. Trước khi hẹn xem tận tay, bạn có thể xem chiếc đồng hồ qua bốn góc chụp, chọn mặt số và dây ngay trên màn hình.</p>
+   <div class="cta"><a class="btn" href="#xoay">Xem bốn góc</a><a class="btn gh" href="#xem-rieng">Hẹn xem riêng</a></div>
   </div>
  </div></div>
 </section>
 
 <section class="sec" id="xoay"><div class="w">
- <div class="sh rv"><p class="ey">01 — Xoay 360°</p><div><h2 class="ser h2">Nhìn từ <em>mọi phía</em></h2><p class="mu" style="margin-top:var(--s3)">Kéo ngang trên hình (hoặc chạm và vuốt) để xoay quanh trục. Mặt sau là kính sapphire nhìn thấy bộ máy và rotor đang quay.</p></div></div>
+ <div class="sh rv"><p class="ey">01 — Bốn góc nhìn</p><div><h2 class="ser h2">Nhìn từ <em>mọi phía</em></h2><p class="mu" style="margin-top:var(--s3)">Ảnh chụp thật ở bốn góc: mặt số, ba phần tư, cạnh núm và bộ máy. Vuốt ngang hoặc bấm mũi tên để đổi góc.</p></div></div>
  <div class="st">
   <div>
-   <div class="stage" id="stage" tabindex="0" role="slider" aria-label="Góc xoay đồng hồ" aria-valuemin="0" aria-valuemax="359" aria-valuenow="20" aria-valuetext="20 độ">
-    <div class="rd"><span>Velquist <b id="rdN">Aure 39</b></span><span>Góc <b id="rdA">20°</b></span></div>
-    <svg id="wv" viewBox="-300 -330 600 660" aria-hidden="true">
-     <defs>
-      <radialGradient id="dg" cx=".38" cy=".32" r=".9"><stop offset="0" id="dg0" stop-color="#F4EFE4"/><stop offset=".7" id="dg1" stop-color="#E2DACB"/><stop offset="1" id="dg2" stop-color="#B9AF9C"/></radialGradient>
-      <linearGradient id="mt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d6a63"/><stop offset=".35" stop-color="#E9E5DC"/><stop offset=".6" stop-color="#A9A59C"/><stop offset="1" stop-color="#4c4a45"/></linearGradient>
-      <linearGradient id="mtv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDEAE2"/><stop offset="1" stop-color="#7c7972"/></linearGradient>
-      <radialGradient id="cb" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2a2a28"/><stop offset="1" stop-color="#121211"/></radialGradient>
-      <linearGradient id="gls" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".06"/></linearGradient>
-      <pattern id="pCroc" width="26" height="22" patternUnits="userSpaceOnUse"><rect width="26" height="22" fill="var(--sc,#3b2418)"/><rect x="2" y="2" width="22" height="18" rx="7" fill="var(--sh,#5a3826)"/><rect x="5" y="5" width="9" height="7" rx="3" fill="#fff" opacity=".07"/></pattern>
-      <pattern id="pLink" width="120" height="30" patternUnits="userSpaceOnUse"><rect width="120" height="30" fill="#5d5a54"/><rect x="2" y="2" width="36" height="26" rx="3" fill="url(#mt)"/><rect x="42" y="2" width="36" height="26" rx="3" fill="url(#mtv)"/><rect x="82" y="2" width="36" height="26" rx="3" fill="url(#mt)"/></pattern>
-      <pattern id="pRub" width="40" height="16" patternUnits="userSpaceOnUse"><rect width="40" height="16" fill="var(--sc,#1c1c1c)"/><rect y="12" width="40" height="3" fill="#000" opacity=".35"/></pattern>
-      <pattern id="pCalf" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="var(--sc,#7a4a28)"/><circle cx="9" cy="12" r="1" fill="#000" opacity=".12"/><circle cx="28" cy="30" r="1.2" fill="#000" opacity=".1"/><circle cx="31" cy="8" r=".8" fill="#fff" opacity=".08"/></pattern>
-      <linearGradient id="sshade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".3" stop-color="#000" stop-opacity="0"/><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></linearGradient>
-      <clipPath id="dialClip"><circle r="118"/></clipPath>
-     </defs>
-     <ellipse cx="0" cy="318" rx="170" ry="10" fill="#000" opacity=".35"/>
-     <g id="strapT"></g><g id="strapB"></g>
-     <g id="body"></g>
-    </svg>
-    <div class="hint" id="hint">⟵ Kéo để xoay ⟶</div>
-    <div class="ctl"><button type="button" id="rl" aria-label="Xoay sang trái 45 độ">←</button><button type="button" id="rr" aria-label="Xoay sang phải 45 độ">→</button></div>
+   <div class="stage" id="stage" tabindex="0" role="group" aria-roledescription="bộ ảnh" aria-label="Ảnh chụp đồng hồ theo góc nhìn">
+    <div class="rd"><span>Velquist <b id="rdN">Aure 39</b></span><span>Góc <b id="rdA">Mặt số</b></span></div>
+    <img id="wv" src="../img/demo/velquist/day-da-1280.webp" srcset="../img/demo/velquist/day-da-640.webp 640w, ../img/demo/velquist/day-da-1280.webp 1280w, ../img/demo/velquist/day-da-1920.webp 1920w" sizes="(max-width:900px) 100vw, 56vw" width="1280" height="1600" alt="Đồng hồ mặt số trắng, vỏ vàng, dây da nâu đặt trên ván gỗ" loading="lazy" decoding="async" draggable="false">
+    <div class="hint" id="hint">⟵ Vuốt để đổi góc ⟶</div>
+    <div class="ctl"><button type="button" id="rl" aria-label="Góc trước">←</button><button type="button" id="rr" aria-label="Góc sau">→</button></div>
    </div>
-   <div class="views" id="views" role="group" aria-label="Góc nhìn có sẵn"><button type="button" data-a="0" aria-pressed="false">Mặt số</button><button type="button" data-a="45" aria-pressed="false">Ba phần tư</button><button type="button" data-a="90" aria-pressed="false">Cạnh núm</button><button type="button" data-a="180" aria-pressed="false">Mặt sau</button></div>
+   <div class="views" id="views" role="group" aria-label="Góc nhìn có sẵn"><button type="button" data-a="0" aria-pressed="false">Mặt số</button><button type="button" data-a="45" aria-pressed="false">Ba phần tư</button><button type="button" data-a="90" aria-pressed="false">Cạnh núm</button><button type="button" data-a="180" aria-pressed="false">Bộ máy</button></div>
   </div>
   <div class="op">
    <div class="og"><h3>Tham chiếu <span id="oR"></span></h3><div class="mat" id="gR"></div></div>
@@ -312,110 +296,31 @@ btns('#gR',REF,'r',r=>`><b>${r.n}</b><small>${r.t}</small>`);
 btns('#gD',DIAL,'d',d=>`aria-label="Mặt số ${d[0]}"><i style="background:radial-gradient(circle at 35% 30%,${d[1]},${d[2]} 60%,${d[3]})"></i>`);
 btns('#gS',SM,'s',s=>`><b>${s.n}</b><small>${pv(s.p)}</small>`);
 const drawC=()=>btns('#gC',SM[C.s].c,'c',c=>`aria-label="Dây ${c[0]}"><i style="background:linear-gradient(160deg,${c[2]},${c[1]})"></i>`);
-/* ===== vẽ đồng hồ xoay ===== */
-const NS='http://www.w3.org/2000/svg',body=$('#body'),sT=$('#strapT'),sB=$('#strapB');
-let ang=20,vel=0,last=0;
-const R0=158; // bán kính vỏ ở 41 mm
-const el=(t,a,p)=>{const e=D.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
-const strapFill=()=>{const s=SM[C.s],c=s.c[C.c]||s.c[0],sv=$('#wv');sv.style.setProperty('--sc',c[1]);sv.style.setProperty('--sh',c[2]);return{calf:'url(#pCalf)',croc:'url(#pCroc)',link:'url(#pLink)',rub:'url(#pRub)'}[s.k]};
-const now=()=>{const d=new Date();return{h:d.getHours()%12+d.getMinutes()/60,m:d.getMinutes()+d.getSeconds()/60,s:d.getSeconds()+d.getMilliseconds()/1000}};
-let dialG=null,backG=null,hands={};
-const buildFaces=()=>{
- const r=REF[C.r],dl=DIAL[C.d],R=R0*r.d/41,ink=dl[4];
- $('#dg0').setAttribute('stop-color',dl[1]);$('#dg1').setAttribute('stop-color',dl[2]);$('#dg2').setAttribute('stop-color',dl[3]);
- /* mặt số */
- dialG=D.createElementNS(NS,'g');
- el('circle',{r:R*.9,fill:'url(#dg)'},dialG);
- el('circle',{r:R*.86,fill:'none',stroke:ink,'stroke-opacity':.25,'stroke-width':.8},dialG);
- for(let i=0;i<60;i++){const a=i*6*Math.PI/180,big=i%5===0,r1=R*.84,r2=big?R*.72:R*.8;
-  if(big&&i===0){el('rect',{x:-4,y:-R*.84,width:8,height:R*.16,fill:'#C9A96E'},dialG);continue}
-  el('line',{x1:Math.sin(a)*r1,y1:-Math.cos(a)*r1,x2:Math.sin(a)*r2,y2:-Math.cos(a)*r2,stroke:big?'#C9A96E':ink,'stroke-width':big?4:1,'stroke-opacity':big?1:.5},dialG)}
- const tx=el('text',{y:-R*.38,'text-anchor':'middle','font-family':'Playfair Display, serif','font-size':R*.13,'letter-spacing':R*.04,fill:ink},dialG);tx.textContent='VELQUIST';
- const t2=el('text',{y:R*.44,'text-anchor':'middle','font-family':'Josefin Sans, sans-serif','font-size':R*.065,'letter-spacing':R*.03,fill:ink,'fill-opacity':.6},dialG);t2.textContent=r.n.toUpperCase()+' · HÀ NỘI';
- if(C.r===2){el('circle',{cy:R*.42,r:R*.2,fill:'none',stroke:ink,'stroke-opacity':.35},dialG);hands.ss=el('line',{x1:0,y1:R*.42,x2:0,y2:R*.25,stroke:'#C9A96E','stroke-width':1.5},dialG);t2.setAttribute('y',R*.15)}
- else if(C.r===1){t2.setAttribute('y',R*.62);[-1,1].forEach(k=>{el('circle',{cx:k*R*.38,r:R*.17,fill:'none',stroke:ink,'stroke-opacity':.35},dialG)});el('rect',{x:R*.5,y:-R*.06,width:R*.2,height:R*.12,fill:'#fff','fill-opacity':.9,stroke:ink,'stroke-opacity':.3},dialG)}
- else{el('rect',{x:R*.52,y:-R*.06,width:R*.18,height:R*.12,fill:'#fff','fill-opacity':.9,stroke:ink,'stroke-opacity':.3},dialG);const dt=el('text',{x:R*.61,y:R*.04,'text-anchor':'middle','font-size':R*.09,fill:'#111','font-family':'Josefin Sans, sans-serif'},dialG);dt.textContent=new Date().getDate()}
- hands.h=el('path',{d:`M-4 ${R*.1}L-3 ${-R*.46}L0 ${-R*.52}L3 ${-R*.46}L4 ${R*.1}Z`,fill:ink},dialG);
- hands.m=el('path',{d:`M-3 ${R*.12}L-2 ${-R*.72}L0 ${-R*.78}L2 ${-R*.72}L3 ${R*.12}Z`,fill:ink},dialG);
- hands.s=C.r===2?null:el('path',{d:`M-1 ${R*.2}L-.8 ${-R*.8}L.8 ${-R*.8}L1 ${R*.2}Z`,fill:'#C9A96E'},dialG);
- el('circle',{r:5,fill:'#C9A96E'},dialG);
- el('circle',{r:R*.9,fill:'url(#gls)'},dialG);
- /* mặt sau: kính lộ máy */
- backG=D.createElementNS(NS,'g');
- el('circle',{r:R*.92,fill:'url(#mt)'},backG);
- el('circle',{r:R*.7,fill:'#1a1a19'},backG);
- const mv=el('g',{},backG);
- el('circle',{r:R*.66,fill:'#b89a62'},mv);
- for(let i=0;i<9;i++)el('rect',{x:-R*.66,y:-R*.66+i*R*.15,width:R*1.32,height:R*.07,fill:'#fff','fill-opacity':.08},mv);
- [[-.3,-.25,.16],[.28,.22,.13],[-.18,.34,.1],[.32,-.3,.09]].forEach(([x,y,rr])=>{const g=el('g',{transform:`translate(${x*R} ${y*R})`},mv);const gi=el('g',{class:'gear'},g);el('circle',{r:rr*R,fill:'#d9c08a',stroke:'#7d6537','stroke-width':1},gi);for(let k=0;k<12;k++)el('rect',{x:-1.5,y:-rr*R-3,width:3,height:5,fill:'#7d6537',transform:`rotate(${k*30})`},gi);el('circle',{r:3,fill:'#8b1d2c'},g)});
- hands.bal=el('g',{transform:`translate(${R*.3} ${-R*.1})`},mv);el('circle',{r:R*.17,fill:'none',stroke:'#e9dcc0','stroke-width':3},hands.bal);el('line',{x1:-R*.17,x2:R*.17,stroke:'#e9dcc0','stroke-width':2},hands.bal);
- hands.rot=el('path',{d:`M0 0 L${-R*.64} 0 A${R*.64} ${R*.64} 0 0 1 ${R*.64} 0Z`,fill:'url(#mt)','fill-opacity':.92},mv);
- el('circle',{r:6,fill:'#333'},mv);
- const bt=el('text',{y:R*.83,'text-anchor':'middle','font-size':R*.05,'letter-spacing':R*.02,fill:'#2a2a28','font-family':'Josefin Sans, sans-serif'},backG);bt.textContent='VELQUIST · SAPPHIRE · 50 M';
- el('circle',{r:R*.7,fill:'url(#gls)'},backG);
-};
-const render=()=>{
- const r=REF[C.r],R=R0*r.d/41,T=R*r.th/41*1.6,a=ang*Math.PI/180,c=Math.cos(a),s=Math.sin(a),ac=Math.abs(c);
- body.innerHTML='';sT.innerHTML='';sB.innerHTML='';
- const fill=strapFill(),sw=R*.7,sx=Math.max(ac,.16)*sw;
- /* dây: phần trên và dưới, độ rộng co theo góc xoay */
- [[sT,-1],[sB,1]].forEach(([g,k])=>{const y0=k*(R*.78),y1=k*322;
-  el('path',{d:`M${-sx} ${y0} L${sx} ${y0} L${sx*.92} ${y1} L${-sx*.92} ${y1}Z`,fill},g);
-  el('path',{d:`M${-sx} ${y0} L${sx} ${y0} L${sx*.92} ${y1} L${-sx*.92} ${y1}Z`,fill:'url(#sshade)'},g);
-  if(SM[C.s].k==='calf'&&ac>.3){const ix=sx*.84;el('path',{d:`M${-ix} ${y0} L${-ix*.92} ${y1} M${ix} ${y0} L${ix*.92} ${y1}`,stroke:'#E3CFA3','stroke-opacity':.55,'stroke-dasharray':'5 5',fill:'none'},g)}
-  if(SM[C.s].k==='rub'&&ac>.3&&k>0){for(let i=0;i<4;i++)el('circle',{cy:R*1.55+i*26,r:4,fill:'#000','fill-opacity':.5},g)}
- });
- /* càng (lug) */
- [-1,1].forEach(k=>{const ly=k*R*.98,lx=R*.62;el('path',{d:`M${-lx*ac-6*Math.abs(s)} ${k*R*.62} L${lx*ac+6*Math.abs(s)} ${k*R*.62} L${lx*ac*.9+6*Math.abs(s)} ${ly} L${-lx*ac*.9-6*Math.abs(s)} ${ly}Z`,fill:'url(#mtv)'},body)});
- const fx=T/2*s,bx=-T/2*s,rx=Math.max(R*ac,.5);
- /* mặt khuất */
- el('ellipse',{cx:bx,cy:0,rx,ry:R,fill:'#55524c'},body);
- /* thân vỏ */
- el('rect',{x:Math.min(fx,bx),y:-R,width:Math.abs(fx-bx),height:2*R,fill:'url(#mtv)'},body);
- /* núm */
- const crx=(R+10)*c+(s>0?fx:bx)*0,cw=Math.max(8,18*Math.abs(s)+10*ac);
- const crown=el('rect',{x:crx-cw/2,y:-15,width:cw,height:30,rx:5,fill:'url(#mtv)'},null);
- if(c<0)body.appendChild(crown);
- /* mặt trước hoặc sau */
- el('ellipse',{cx:fx,cy:0,rx,ry:R,fill:'url(#mt)'},body);
- const face=c>=0?dialG:backG;face.setAttribute('transform',`translate(${fx} 0) scale(${Math.max(ac,.02)} 1)`);body.appendChild(face);
- if(c>=0)body.appendChild(crown);
- el('ellipse',{cx:fx,cy:0,rx:rx*.93,ry:R*.93,fill:'none',stroke:'#fff','stroke-opacity':.25,'stroke-width':1},body);
- const st=$('#stage'),A=((Math.round(ang)%360)+360)%360;st.setAttribute('aria-valuenow',A);st.setAttribute('aria-valuetext',A+' độ');$('#rdA').textContent=A+'°';
- $$('#views button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.a===A));
-};
-const tick=()=>{const t=now();
- if(hands.h){hands.h.setAttribute('transform',`rotate(${t.h*30})`);hands.m.setAttribute('transform',`rotate(${t.m*6})`);
-  const R=R0*REF[C.r].d/41;if(hands.s)hands.s.setAttribute('transform',`rotate(${Math.floor(t.s*8)/8*6})`);if(hands.ss)hands.ss.setAttribute('transform',`rotate(${Math.floor(t.s*6)/6*6} 0 ${R*.42})`);
-  const ms=performance.now();if(hands.bal)hands.bal.setAttribute('transform',hands.bal.getAttribute('transform').replace(/ rotate\([^)]*\)/,'')+` rotate(${Math.sin(ms/1000*Math.PI*8)*160})`);
-  if(hands.rot)hands.rot.setAttribute('transform',`rotate(${(ms/40)%360})`);
-  $$('.gear',backG).forEach((g,i)=>g.setAttribute('transform',`rotate(${(i%2?-1:1)*ms/(30+i*14)%360})`));}
-};
-let anim=null,auto=!RM;
-const goTo=to=>{auto=false;cancelAnimationFrame(anim);vel=0;const from=ang;let d=((to-from)%360+540)%360-180;if(RM){ang=from+d;render();return}const t0=performance.now();const run=t=>{const u=Math.min(1,(t-t0)/900),e=1-Math.pow(1-u,4);ang=from+d*e;render();if(u<1)anim=requestAnimationFrame(run)};anim=requestAnimationFrame(run)};
-/* kéo / vuốt */
-const stg=$('#stage');let drag=false,px=0,lt=0;
-stg.addEventListener('pointerdown',e=>{auto=false;drag=true;px=e.clientX;lt=performance.now();vel=0;cancelAnimationFrame(anim);stg.classList.add('drag');stg.setPointerCapture(e.pointerId);$('#hint').classList.add('off')});
-stg.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-px,t=performance.now();px=e.clientX;const k=360/Math.max(320,stg.clientWidth);ang+=dx*k;vel=Math.max(-9,Math.min(9,dx*k/Math.max(12,t-lt)*16));lt=t;render()});
-const up=()=>{if(!drag)return;drag=false;stg.classList.remove('drag');if(RM)return;const run=()=>{vel*=.94;ang+=vel;render();if(Math.abs(vel)>.05)anim=requestAnimationFrame(run)};anim=requestAnimationFrame(run)};
-stg.addEventListener('pointerup',up);stg.addEventListener('pointercancel',up);
-stg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();goTo(ang-15)}if(e.key==='ArrowRight'){e.preventDefault();goTo(ang+15)}});
-$('#rl').addEventListener('click',e=>{e.stopPropagation();goTo(ang-45)});$('#rr').addEventListener('click',e=>{e.stopPropagation();goTo(ang+45)});
-['pointerdown'].forEach(ev=>$$('.ctl button').forEach(b=>b.addEventListener(ev,e=>e.stopPropagation())));
-$('#views').addEventListener('click',e=>{const b=e.target.closest('[data-a]');b&&goTo(+b.dataset.a)});
+/* ===== bốn góc chụp thật ===== */
+const VW=[{a:0,n:'Mặt số',i:'day-da',t:'Đồng hồ mặt số trắng, vỏ vàng, dây da nâu đặt trên ván gỗ'},{a:45,n:'Ba phần tư',i:'hop',t:'Đồng hồ dây da đặt nghiêng trên gối đỏ'},{a:90,n:'Cạnh núm',i:'hero',t:'Cận cạnh vỏ và núm của một chiếc chronograph dây da'},{a:180,n:'Bộ máy',i:'banh-rang',t:'Cận bánh răng của bộ máy cơ'}];
+const stg=$('#stage'),wv=$('#wv');let vi=0;
+const show=(k,now)=>{vi=(k+VW.length)%VW.length;const v=VW[vi],src=`../img/demo/velquist/${v.i}-1280.webp`;$('#rdA').textContent=v.n;$$('#views button').forEach((b,j)=>b.setAttribute('aria-pressed',j===vi));
+ if(wv.getAttribute('src')===src)return;const put=()=>{wv.src=src;wv.srcset=`../img/demo/velquist/${v.i}-640.webp 640w, ../img/demo/velquist/${v.i}-1280.webp 1280w, ../img/demo/velquist/${v.i}-1920.webp 1920w`;wv.alt=v.t;wv.onload=()=>wv.classList.remove('o')};
+ if(now||RM){put();return}wv.classList.add('o');setTimeout(put,262)};
+let px=null;
+stg.addEventListener('pointerdown',e=>{px=e.clientX;$('#hint').classList.add('off')});
+stg.addEventListener('pointerup',e=>{if(px===null)return;const dx=e.clientX-px;px=null;if(Math.abs(dx)>42)show(vi+(dx<0?1:-1))});
+stg.addEventListener('pointercancel',()=>{px=null});
+stg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();show(vi-1)}if(e.key==='ArrowRight'){e.preventDefault();show(vi+1)}});
+$('#rl').addEventListener('click',e=>{e.stopPropagation();show(vi-1)});$('#rr').addEventListener('click',e=>{e.stopPropagation();show(vi+1)});
+$$('.ctl button').forEach(b=>b.addEventListener('pointerdown',e=>e.stopPropagation()));
+$('#views').addEventListener('click',e=>{const b=e.target.closest('[data-a]');b&&show(VW.findIndex(v=>v.a===+b.dataset.a))});
 /* cấu hình */
 const lbl=()=>{const r=REF[C.r],d=DIAL[C.d],s=SM[C.s],c=s.c[C.c];return `${r.n} · Mặt ${d[0].toLowerCase()} · ${s.n} ${c[0].toLowerCase()}`};
-const upd=()=>{if(C.c>=SM[C.s].c.length)C.c=0;drawC();buildFaces();render();tick();
+const upd=()=>{if(C.c>=SM[C.s].c.length)C.c=0;drawC();
  $$('[data-k]').forEach(b=>b.setAttribute('aria-pressed',C[b.dataset.k]==b.dataset.v));
  const r=REF[C.r],s=SM[C.s];$('#oR').textContent=r.d+' mm';$('#oD').textContent=DIAL[C.d][0];$('#oS').textContent=pv(s.p);$('#oC').textContent=s.c[C.c][0];$('#rdN').textContent=r.n;
  $('#tW').textContent=pv(r.p);$('#tS').textContent=pv(s.p)+' · '+s.n;$('#tT').textContent=pv(r.p+s.p);$('#bkC').textContent=lbl()};
 $('.op').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;C[b.dataset.k]=+b.dataset.v;if(b.dataset.k==='s')C.c=0;upd()});
-$('#rf').addEventListener('click',e=>{const b=e.target.closest('[data-ref]');if(!b)return;C.r=+b.dataset.ref;upd();goTo(30);go('#xoay')});
+$('#rf').addEventListener('click',e=>{const b=e.target.closest('[data-ref]');if(!b)return;C.r=+b.dataset.ref;upd();show(0,1);go('#xoay')});
 const go=s=>{const y=$(s).getBoundingClientRect().top+scrollY-68;scrollTo({top:y,behavior:RM?'auto':'smooth'})};
 $('#toBk').addEventListener('click',e=>{e.preventDefault();go('#xem-rieng')});
-upd();setInterval(tick,RM?1000:125);setTimeout(()=>$('#hint').classList.add('off'),4200);
-/* tự xoay nhẹ khi chưa chạm */
-if(!RM){let lastT=0;const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting&&auto){const spin=t=>{if(!auto)return;if(lastT)ang+=(t-lastT)*.012;lastT=t;render();if(ang<380)requestAnimationFrame(spin);else auto=false};requestAnimationFrame(spin);io.disconnect()}})},{threshold:.5});io.observe(stg)}
+upd();show(0,1);setTimeout(()=>$('#hint').classList.add('off'),4200);
 /* đặt lịch */
 const SL=['10:00','11:30','14:00','15:30','17:00'];let slot=1;
 $('#slots').innerHTML=SL.map((s,i)=>`<button type="button" data-sl="${i}" aria-pressed="${i===slot}">${s}</button>`).join('');

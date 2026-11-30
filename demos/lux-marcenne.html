@@ -70,8 +70,9 @@ img{display:block;width:100%;height:100%;object-fit:cover}picture{display:block;
 .cd{display:flex;flex-direction:column;gap:var(--s2);transition:opacity .4s,transform .6s var(--e)}
 .cd.hide{display:none}
 .cd .im{position:relative;aspect-ratio:1/1;background:var(--pp2);display:grid;place-items:center;overflow:hidden}
-.cd .im svg{width:78%;height:auto;transition:transform 1s var(--e)}
-.cd:hover .im svg{transform:rotate(-6deg) scale(1.04)}
+.cd .im>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s var(--e)}
+.cd .lot,.cd .gr{z-index:1;background:color-mix(in srgb,var(--pp2) 88%,transparent);padding:1px 6px}.cd .hrt{z-index:1;background:color-mix(in srgb,var(--pp2) 88%,transparent);border-radius:50%}
+.cd:hover .im>img{transform:scale(1.04)}
 .cd .lot{position:absolute;left:var(--s2);top:var(--s2)}
 .cd .gr{position:absolute;right:var(--s2);top:var(--s2);font-family:var(--fa);font-stretch:78%;font-size:11px;font-weight:600;border:1px solid var(--ol);color:var(--ol);padding:1px 6px;border-radius:2px}
 .cd .hrt{position:absolute;right:var(--s1);bottom:var(--s1);width:44px;height:44px;display:grid;place-items:center}
@@ -103,6 +104,8 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .stg{background:var(--pp2);aspect-ratio:4/3;position:relative}
 .stg svg{width:100%;height:100%;display:block}
 .stg .lg{position:absolute;left:var(--s3);top:var(--s3);display:flex;gap:var(--s4)}
+.stg .ph{position:absolute;right:var(--s3);bottom:var(--s3);width:26%;margin:0;background:var(--pp2)}.stg .ph img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}.stg .ph figcaption{font-size:11px;padding-top:4px}
+@media(max-width:560px){.stg .ph{position:static;width:42%;margin-top:var(--s2)}}
 @media(max-width:560px){.stg .lg{position:static;padding:var(--s2) 0}.stg{aspect-ratio:auto}.stg svg{aspect-ratio:4/3;height:auto}}
 /* inspection */
 .ins{display:grid;grid-template-columns:1fr 1fr;gap:var(--s6);align-items:start}
@@ -187,14 +190,14 @@ footer p{font-size:15px;max-width:62ch}footer a{text-decoration:underline;color:
 </div></section>
 
 <section class="sec" id="uom-co"><div class="w">
- <div class="sh rv"><p class="sm"><span class="bu">II.</span> Ướm cỡ</p><div><h2 class="h2">Đo cổ tay, <em>thấy ngay</em> chiếc nào vừa</h2><p class="d">Quấn thước dây hoặc sợi chỉ quanh cổ tay, ngay dưới xương cổ tay. Hình vẽ theo đúng tỉ lệ milimét.</p></div></div>
+ <div class="sh rv"><p class="sm"><span class="bu">II.</span> Ướm cỡ</p><div><h2 class="h2">Đo cổ tay, <em>thấy ngay</em> chiếc nào vừa</h2><p class="d">Quấn thước dây hoặc sợi chỉ quanh cổ tay, ngay dưới xương cổ tay. Sơ đồ vẽ theo đúng tỉ lệ milimét, kèm ảnh chụp thật của lô đang ướm.</p></div></div>
  <div class="sz">
   <div class="szc">
    <div><label class="sm mu" for="wc">Chu vi cổ tay</label><div class="wr"><input type="number" id="wc" min="13" max="22" step="0.5" value="16.5" inputmode="decimal"><span class="sm">cm</span></div><input type="range" id="wcr" min="13" max="22" step="0.5" value="16.5" aria-label="Chu vi cổ tay bằng thanh trượt"></div>
    <div><label class="sm mu" for="ws">Ướm lô</label><select id="ws"></select></div>
    <div class="rec" aria-live="polite"><span class="sm" style="color:#E9B7BE">Cỡ mặt gợi ý</span><span class="big" id="rcR"></span><span class="vd" id="rcV"></span><p id="rcP"></p></div>
   </div>
-  <div class="stg"><svg id="wsvg" viewBox="0 0 640 480" role="img" aria-label="Hình vẽ cổ tay và đồng hồ theo tỉ lệ"></svg><div class="lg"><span class="sm mu" id="lgW"></span><span class="sm mu" id="lgL"></span></div></div>
+  <div class="stg"><svg id="wsvg" viewBox="0 0 640 480" role="img" aria-label="Sơ đồ tỉ lệ: bề ngang cổ tay so với khoảng càng của đồng hồ"></svg><figure class="ph"><img id="wph" src="../img/demo/marcenne/hero-640.webp" width="640" height="800" alt="" loading="lazy" decoding="async"><figcaption class="sm mu" id="wpc"></figcaption></figure><div class="lg"><span class="sm mu" id="lgW"></span><span class="sm mu" id="lgL"></span></div></div>
  </div>
 </div></section>
 
@@ -256,17 +259,10 @@ const L=[[101,'Ardent Chronographe',1968,38,'Thép','Lên dây tay',46e6,'A','#E
  .map(([lot,n,y,d,mat,mv,p,g,dc,st])=>({lot,n,y,d,mat,mv,p,g,dc,st}));
 const caseC={'Thép':['#e5e3de','#8d8a84'],'Vàng 18K':['#f1d58c','#a77a2a'],'Mạ vàng':['#e8cf8f','#9c7d3b'],'Titan':['#b9bcbd','#5d6062']};
 const dark=c=>parseInt(c.slice(1,3),16)<120;
-const face=(w,uid)=>{const [c1,c2]=caseC[w.mat],ink=dark(w.dc)?'#F1ECE2':'#2B211A',acc=w.mat==='Thép'||w.mat==='Titan'?ink:'#9c7d3b';let s=`<svg viewBox="-110 -110 220 220" aria-hidden="true"><defs><linearGradient id="c${uid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs>`;
- s+=`<rect x="-34" y="-110" width="68" height="44" rx="6" fill="#4a3426"/><rect x="-34" y="66" width="68" height="44" rx="6" fill="#4a3426"/>`;
- s+=`<circle r="${w.st==='dive'?84:80}" fill="url(#c${uid})"/>`;
- if(w.st==='dive'){s+=`<circle r="80" fill="#1a1a1a"/>`;for(let i=0;i<12;i++)s+=`<rect x="-1.5" y="-79" width="3" height="${i%3?6:10}" fill="#eee" transform="rotate(${i*30})"/>`}
- s+=`<circle r="${w.st==='dive'?66:72}" fill="${w.dc}"/>`;
- for(let i=0;i<12;i++){const r=w.st==='dive'?62:68;if(w.st==='roman'){const R=['XII','I','II','III','IIII','V','VI','VII','VIII','IX','X','XI'][i],a=i*Math.PI/6;s+=`<text x="${(Math.sin(a)*54).toFixed(1)}" y="${(-Math.cos(a)*54+4).toFixed(1)}" text-anchor="middle" font-size="11" font-family="EB Garamond, serif" fill="${ink}">${R}</text>`}else s+=`<rect x="-1.5" y="${-r}" width="3" height="${i%3?7:12}" fill="${i%3?ink:acc}" transform="rotate(${i*30})"/>`}
- if(w.st==='chr')[-26,26].forEach(x=>s+=`<circle cx="${x}" cy="6" r="13" fill="none" stroke="${ink}" stroke-opacity=".5"/>`);
- if(w.st==='sec')s+=`<circle cy="30" r="14" fill="none" stroke="${ink}" stroke-opacity=".5"/><line x1="0" y1="30" x2="0" y2="20" stroke="${ink}"/>`;
- if(w.st==='date')s+=`<rect x="36" y="-6" width="16" height="12" fill="#fff" stroke="${ink}" stroke-opacity=".4"/>`;
- s+=`<text y="${w.st==="roman"?-22:-26}" text-anchor="middle" font-size="9" letter-spacing="2" font-family="EB Garamond, serif" fill="${ink}">MARCENNE</text>`;
- s+=`<g fill="${ink}"><rect x="-2.5" y="-40" width="5" height="44" rx="2" transform="rotate(-50)"/><rect x="-2" y="-58" width="4" height="62" rx="2" transform="rotate(62)"/></g><circle r="4" fill="${acc}"/><rect x="${w.st==='dive'?84:80}" y="-8" width="10" height="16" rx="2" fill="url(#c${uid})"/></svg>`;return s};
+/* ảnh chụp thật từng lô (Pexels, xem img/demo/CREDITS.md) */
+const PH=['marcenne/chrono-be','velquist/day-da','marcenne/rider','ostrel/hero','marcenne/chrono-xam','velquist/hop','ostrel/thep','marcenne/sao-den','kaelune/thep','marcenne/hero','velquist/hero','orvanthe/tuan-trang'];
+const PA=['Đồng hồ chronograph mặt số trắng, vỏ thép','Đồng hồ mặt số trắng, vỏ vàng, dây da nâu trên ván gỗ','Đồng hồ mặt số trắng, dây da nâu, in bóng trên mặt bàn','Đồng hồ lặn dây cao su cam','Đồng hồ chronograph mặt số trắng, dây da đen','Đồng hồ dây da đặt trên gối đỏ','Đồng hồ thép đeo trên cổ tay','Đồng hồ vỏ vàng mặt số đen trên cổ tay, dây da trắng','Đồng hồ chronograph dây thép mắt xích','Đồng hồ vỏ vàng mặt số La Mã, dây da đen','Đồng hồ chronograph mặt số đen, dây da','Cận mặt số bạc có lịch và ô tuần trăng'];
+const face=(w,i)=>`<img src="../img/demo/${PH[i]}-640.webp" srcset="../img/demo/${PH[i]}-640.webp 640w, ../img/demo/${PH[i]}-1280.webp 1280w" sizes="(max-width:560px) 50vw, 24vw" width="640" height="640" alt="Lô ${w.lot} · ${PA[i]}" loading="lazy" decoding="async">`;
 const bucket=d=>d<36?'s':d<40?'m':'l',pb=p=>p<10e6?'a':p<=20e6?'b':'c';
 const F={sz:new Set,mat:new Set,mv:new Set,pr:new Set};let fav=new Set;
 $('#gd').innerHTML=L.map((w,i)=>`<article class="cd" data-i="${i}"><div class="im">${face(w,i)}<span class="lot sm">Lô ${w.lot}</span><span class="gr" title="Hạng tình trạng">${w.g}</span><button type="button" class="hrt" data-fav="${i}" aria-pressed="false" aria-label="Thêm lô ${w.lot} vào danh sách chờ xem"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></button></div><h3>${w.n}</h3><p class="mt">${w.y} · ${w.d} mm · ${w.mat} · ${w.mv}</p><div class="ft"><b>${pv(w.p)}</b><button type="button" class="try" data-try="${i}">Ướm thử →</button></div></article>`).join('');
@@ -294,16 +290,13 @@ const size=()=>{let c=parseFloat(String($('#wc').value).replace(',','.'));if(!is
  $('#rcP').textContent=`${r[3]} (${c.toLocaleString('vi-VN')} cm). Bề ngang mặt trên cổ tay khoảng ${Math.round(ww)} mm; đầu càng tới đầu càng của lô này khoảng ${Math.round(lug)} mm, chiếm ${Math.round(ratio*100)}%.`;
  $('#lgW').textContent=`Cổ tay ${Math.round(ww)} mm`;$('#lgL').textContent=`Càng ${Math.round(lug)} mm`;
  const k=6.4,cx=320,cy=240,hw=ww*k/2,rr=w.d*k/2,lg=lug*k/2,[c1,c2]=caseC[w.mat];
- let s=`<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9B99B"/><stop offset=".5" stop-color="#E8CDB2"/><stop offset="1" stop-color="#C9A585"/></linearGradient><linearGradient id="cs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs>`;
- s+=`<path d="M-20 ${cy-hw*1.12} C200 ${cy-hw*1.02} 440 ${cy-hw} 660 ${cy-hw*.9} L660 ${cy+hw*.9} C440 ${cy+hw} 200 ${cy+hw*1.02} -20 ${cy+hw*1.12}Z" fill="url(#sk)"/>`;
- s+=`<path d="M-20 ${cy-hw*1.12} C200 ${cy-hw*1.02} 440 ${cy-hw} 660 ${cy-hw*.9}" fill="none" stroke="#B48B6A" stroke-width="2"/><path d="M-20 ${cy+hw*1.12} C200 ${cy+hw*1.02} 440 ${cy+hw} 660 ${cy+hw*.9}" fill="none" stroke="#B48B6A" stroke-width="2"/>`;
- s+=`<rect x="${cx-rr*.42}" y="${cy-hw*1.2}" width="${rr*.84}" height="${hw*2.4}" fill="#4a3426"/>`;
- s+=`<rect x="${cx-rr*.5}" y="${cy-lg}" width="${rr}" height="${lg*2}" rx="10" fill="url(#cs)"/><circle cx="${cx}" cy="${cy}" r="${rr}" fill="url(#cs)"/><circle cx="${cx}" cy="${cy}" r="${rr*.88}" fill="${w.dc}"/>`;
- const ink=dark(w.dc)?'#F1ECE2':'#2B211A';for(let i=0;i<12;i++)s+=`<rect x="${cx-1.5}" y="${cy-rr*.84}" width="3" height="${i%3?8:14}" fill="${ink}" transform="rotate(${i*30} ${cx} ${cy})"/>`;
- s+=`<rect x="${cx+rr-2}" y="${cy-9}" width="14" height="18" rx="3" fill="url(#cs)"/>`;
+ let s='';
+ s+=`<path d="M-20 ${cy-hw*1.12} C200 ${cy-hw*1.02} 440 ${cy-hw} 660 ${cy-hw*.9} L660 ${cy+hw*.9} C440 ${cy+hw} 200 ${cy+hw*1.02} -20 ${cy+hw*1.12}Z" fill="#2B211A" fill-opacity=".05" stroke="#2B211A" stroke-opacity=".5" stroke-dasharray="6 6"/>`;
+ s+=`<rect x="${cx-rr*.42}" y="${cy-hw*1.2}" width="${rr*.84}" height="${hw*2.4}" fill="none" stroke="#2B211A" stroke-opacity=".35"/>`;
+ s+=`<rect x="${cx-rr*.5}" y="${cy-lg}" width="${rr}" height="${lg*2}" rx="10" fill="none" stroke="#2B211A" stroke-width="1.5"/><circle cx="${cx}" cy="${cy}" r="${rr}" fill="#F3ECE2" stroke="#2B211A" stroke-width="1.5"/><circle cx="${cx}" cy="${cy}" r="3" fill="#7A2230"/><text x="${cx}" y="${cy+rr*.45}" text-anchor="middle" font-family="Archivo, sans-serif" font-size="16" fill="#2B211A">⌀ ${w.d} mm</text>`;
  s+=`<g stroke="#7A2230" stroke-width="1.2" fill="#7A2230" font-family="Archivo, sans-serif" font-size="20"><line x1="${cx+rr+50}" y1="${cy-lg}" x2="${cx+rr+50}" y2="${cy+lg}"/><line x1="${cx+rr+42}" y1="${cy-lg}" x2="${cx+rr+58}" y2="${cy-lg}"/><line x1="${cx+rr+42}" y1="${cy+lg}" x2="${cx+rr+58}" y2="${cy+lg}"/><text x="${cx+rr+62}" y="${cy+4}" stroke="none">${Math.round(lug)} mm</text>`;
  s+=`<line x1="40" y1="${cy-hw}" x2="40" y2="${cy+hw}" stroke="#2B211A"/><line x1="32" y1="${cy-hw}" x2="48" y2="${cy-hw}" stroke="#2B211A"/><line x1="32" y1="${cy+hw}" x2="48" y2="${cy+hw}" stroke="#2B211A"/><text x="54" y="${cy+4}" fill="#2B211A" stroke="none">${Math.round(ww)} mm</text></g>`;
- $('#wsvg').innerHTML=s;$('#fG').value=`Chu vi cổ tay ${c.toLocaleString('vi-VN')} cm, muốn ướm lô ${w.lot}.`};
+ $('#wsvg').innerHTML=s;const pi=+$('#ws').value,ph=$('#wph');ph.src=`../img/demo/${PH[pi]}-640.webp`;ph.alt=PA[pi];$('#wpc').textContent=`Lô ${w.lot} · ảnh chụp thật`;$('#fG').value=`Chu vi cổ tay ${c.toLocaleString('vi-VN')} cm, muốn ướm lô ${w.lot}.`};
 $('#wc').addEventListener('input',()=>{$('#wcr').value=$('#wc').value;size()});$('#wcr').addEventListener('input',()=>{$('#wc').value=$('#wcr').value;size()});$('#ws').addEventListener('change',size);
 apply();wl();size();
 /* form */

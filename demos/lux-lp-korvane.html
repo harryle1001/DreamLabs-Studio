@@ -73,11 +73,6 @@ header .w{display:flex;align-items:center;gap:var(--s3);height:68px}
 .on>.sk i{animation-play-state:running}
 @keyframes sk{0%{transform:translateX(-56vw) skewX(-21deg);opacity:0}8%{opacity:.85}46%{opacity:.5}58%,100%{transform:translateX(112vw) skewX(-21deg);opacity:0}}
 .bg{position:absolute;left:0;right:0;top:14%;text-align:center;font-family:var(--fd);font-weight:900;font-size:min(46vw,620px);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(241,240,236,.13);white-space:nowrap;pointer-events:none;-webkit-user-select:none;user-select:none}
-.cw{position:relative;width:min(100%,1180px);margin:0 auto;padding:0 var(--s3);animation:drv var(--d6) var(--ease) both}
-@keyframes drv{from{transform:translateX(-26%);opacity:0}}
-.car{translate:calc(var(--mx,0)*13px) calc(var(--my,0)*5px);transition:translate var(--d5) var(--ease);width:100%;overflow:visible;--p1:#FF9A6B;--p2:#FF5B1F;--p3:#A82C00;--r1:#C9CED3;--r2:#55595F;--cl:#F2C230}
-.car .sp{transform:rotate(calc(var(--sy,0)*.6deg))}
-.car .hl{animation:hl 4.24s ease-in-out infinite alternate}@keyframes hl{from{opacity:.5}to{opacity:1}}
 .hero .w{position:relative;z-index:2;display:grid;grid-template-columns:1.62fr 1fr;gap:var(--s5);align-items:end;margin-top:calc(-1*var(--s4))}
 h1{font-size:clamp(42px,5.8vw,84px);margin-top:var(--s3)}.h1 span{white-space:nowrap}
 .hr{display:grid;gap:var(--s4);justify-items:start;animation:fade var(--d6) var(--ease) .6s both}
@@ -145,7 +140,7 @@ h2{font-size:clamp(42px,6vw,89px)}
 .stg{position:sticky;top:84px;z-index:5;aspect-ratio:1.62/1;background:radial-gradient(ellipse 76% 30% at 50% 74%,#2C2C30 0,transparent 100%),linear-gradient(180deg,#050506,#18181A 61.8%,#0C0C0D);border:1px solid var(--ln);overflow:hidden}
 .vw{position:absolute;inset:0;display:grid;place-items:center;padding:var(--s4) var(--s3) 0;transition:opacity var(--d4) var(--ease),transform var(--d5) var(--ease)}
 .stg[data-v="0"] #v1,.stg[data-v="1"] #v0{opacity:0;transform:scale(.94);pointer-events:none}
-.vw .itr{width:min(86%,560px);--i1:#9A6337;--i2:#6E4322;--is:#E9C9A0}
+.vw.ph{padding:0;margin:0}.vw.ph picture,.vw.ph img{display:block;width:100%;height:100%;object-fit:cover}.vw.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,6,.62),transparent 30%)}.vw.ph figcaption{position:absolute;left:var(--s3);bottom:var(--s2);z-index:1;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(241,240,236,.82);text-shadow:0 1px 6px #000}
 .tabs{position:absolute;left:var(--s2);top:var(--s2);display:flex;z-index:2}
 .tabs button{min-height:42px;padding:0 var(--s3);font-size:13px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);border-bottom:2px solid transparent;transition:color var(--d2),border-color var(--d2)}
 .tabs button[aria-pressed=true]{color:var(--wh);border-color:var(--pa)}
@@ -200,7 +195,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s2
 .mo .mk figure::after{background:linear-gradient(0deg,rgba(10,10,11,.96) 22%,rgba(10,10,11,.6) 52%,rgba(10,10,11,.1) 80%)}
 .mo .mg{bottom:94px}
 .lc{flex-basis:80vw}.lr{gap:var(--s2)}
-.hero{padding:94px 0 var(--s4);min-height:0}.bg{top:68px;font-size:58vw}.cw{padding:0;margin-top:var(--s6);width:122%;margin-left:-11%}
+.hero{padding:94px 0 var(--s4);min-height:0}.bg{top:68px;font-size:58vw}
 .hero .w,.sh,.pg,.fm{grid-template-columns:1fr;gap:var(--s4)}.hero .w{margin-top:0}
 .hr .btn{margin-left:var(--s2)}
 .nb .w{grid-template-columns:1fr 1fr;padding:0}.nb div{padding:var(--s3) max(20px,4.4vw)}.nb div:nth-child(3){border-left:0}.nb div:nth-child(n+3){border-top:1px solid var(--ln)}
@@ -220,35 +215,6 @@ footer{padding-bottom:94px}
  <div class="hb"><div data-p=".1"><img src="../img/photo/sieu-xe-1499539.webp" width="2400" height="1600" alt="Vệt đèn xe màu vàng và đỏ uốn theo khúc cua trên đường cao tốc ban đêm" fetchpriority="high" decoding="async"></div></div>
  <div class="sk" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
  <div class="bg" aria-hidden="true" data-p="-.14">K13</div>
- <div class="cw">
-  <svg class="car" id="k0" viewBox="0 0 1000 380" role="img" aria-label="Siêu xe Korvane K13 nhìn ngang, hình vẽ bằng SVG">
-   <defs>
-    <linearGradient id="kP" x1="0" y1="0" x2="0" y2="1"><stop offset=".1" style="stop-color:var(--p1)"/><stop offset=".5" style="stop-color:var(--p2)"/><stop offset="1" style="stop-color:var(--p3)"/></linearGradient>
-    <linearGradient id="kL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-    <linearGradient id="kG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39424C"/><stop offset=".46" stop-color="#0B0D10"/><stop offset=".54" stop-color="#46505B"/><stop offset=".62" stop-color="#0B0D10"/></linearGradient>
-    <linearGradient id="kR" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--r1)"/><stop offset="1" style="stop-color:var(--r2)"/></linearGradient>
-    <linearGradient id="kF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-    <mask id="kM"><rect y="292" width="1000" height="88" fill="url(#kF)"/></mask>
-    <path id="kB" d="M96 264L84 228Q82 190 122 180L250 160Q330 116 430 110Q520 106 600 140Q720 158 830 186Q905 200 922 236L918 264L818 268A60 60 0 1 0 714 268L306 270A60 60 0 1 0 202 268Z"/>
-    <clipPath id="kC"><use href="#kB"/></clipPath>
-    <g id="kW"><circle r="54" fill="#0B0B0C"/><circle r="51" fill="none" stroke="#26262A" stroke-width="2"/><circle r="41" fill="#161618"/><circle r="30" fill="#3A3C40"/><circle r="22" fill="none" stroke="#5B5E63" stroke-width="14" stroke-dasharray="2 5" opacity=".6"/><path d="M12-27A29 29 0 0 1 28-8" fill="none" style="stroke:var(--cl)" stroke-width="11" stroke-linecap="round"/><g class="sp"><circle r="23" fill="none" stroke="url(#kR)" stroke-width="32" stroke-dasharray="5.5 8.95"/><circle r="40" fill="none" stroke="url(#kR)" stroke-width="4"/><circle r="8" fill="url(#kR)"/></g></g>
-   </defs>
-   <ellipse cx="508" cy="294" rx="446" ry="13" fill="#000" opacity=".8"/>
-   <g id="kc">
-    <use href="#kB" fill="url(#kP)"/>
-    <g clip-path="url(#kC)"><path d="M60 104h900v70H60z" fill="url(#kL)" opacity=".62"/><path d="M60 226h900v44H60z" fill="#000" opacity=".34"/><path d="M60 250h900v24H60z" fill="#0B0B0C"/><path d="M110 204Q500 176 904 232" fill="none" stroke="#fff" stroke-opacity=".34" stroke-width="1.6"/><path d="M110 208Q500 180 904 236" fill="none" stroke="#000" stroke-opacity=".3" stroke-width="3"/></g>
-    <path d="M356 164Q400 128 440 122Q520 116 590 148L612 164Z" fill="url(#kG)"/>
-    <path d="M338 198l64-9-9 48-62-2z" fill="#060607"/><path d="M344 204l48-6M342 214l48-5M340 224l48-4" stroke="#2A2A2E" stroke-width="2"/>
-    <path d="M438 166q-13 48-8 98M612 164q22 40 20 98" fill="none" stroke="#000" stroke-opacity=".34" stroke-width="1.4"/>
-    <path d="M92 174l100-15 7 7-101 16z" style="fill:var(--p3)"/><path d="M92 174l100-15" stroke="#fff" stroke-opacity=".4"/>
-    <path d="M600 158l22-3 4 8-20 3z" style="fill:var(--p2)"/>
-    <g class="hl"><path d="M848 213l58 16" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".2"/><path d="M848 213l58 16" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></g>
-    <path d="M86 206l20-3" stroke="#FF2A2A" stroke-width="5" stroke-linecap="round"/><path d="M86 206l20-3" stroke="#FF2A2A" stroke-width="13" stroke-linecap="round" opacity=".24"/>
-    <use href="#kW" x="254" y="238"/><use href="#kW" x="766" y="238"/>
-   </g>
-   <g mask="url(#kM)"><use href="#kc" transform="matrix(1 0 0 -1 0 584)"/></g>
-  </svg>
- </div>
  <div class="w">
   <div><p class="cap">K13 Đặt Riêng · 34 xe toàn cầu <span class="tc">Concept</span></p>
    <h1 class="h1"><span><i>Chiếc K13 của bạn</i></span><span><i><em>chưa từng tồn tại.</em></i></span></h1></div>
@@ -283,21 +249,12 @@ footer{padding-bottom:94px}
 </div></section>
 
 <section class="sec cz" id="chon"><div class="w">
- <div class="sh"><p class="cap">Cấu hình</p><h2 data-r>Vẽ chiếc <em>của bạn.</em></h2><p data-r style="--i:1">Mọi lựa chọn đổi ngay trên hình vẽ. Giá tham khảo cập nhật theo cấu hình.</p></div>
+ <div class="sh"><p class="cap">Cấu hình</p><h2 data-r>Vẽ chiếc <em>của bạn.</em></h2><p data-r style="--i:1">Ảnh là mẫu chụp thật; màu, mâm và da còn lại xem bằng mẫu vật tại xưởng. Mã cấu hình và giá tham khảo cập nhật theo lựa chọn.</p></div>
  <div class="ch">
   <div class="stg" id="stg" data-v="0">
    <div class="tabs"><button type="button" data-t="0" aria-pressed="true">Ngoại thất</button><button type="button" data-t="1" aria-pressed="false">Nội thất</button></div><span class="code" id="cd">K13-CH-TI-VA-NA</span>
-   <div class="vw" id="v0"></div>
-   <div class="vw" id="v1"><svg class="itr" id="itr" viewBox="0 0 400 250" role="img" aria-label="Khoang lái K13 nhìn từ trên xuống, hình vẽ bằng SVG">
-    <defs><pattern id="cf" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#101012"/><path d="M0 0h4v4H0zM4 4h4v4H4z" fill="#1B1B1E"/></pattern>
-    <g id="seat"><rect x="150" y="0" width="112" height="84" rx="22" style="fill:var(--i1)"/><rect x="92" y="4" width="74" height="76" rx="20" style="fill:var(--i2)"/><rect x="70" y="24" width="30" height="36" rx="10" style="fill:var(--i1)"/><path d="M178 8v68M202 8v68M226 8v68M112 14v56M136 12v60" style="stroke:var(--is)" stroke-dasharray="4 3" fill="none"/><path d="M150 14q-6 28 0 56" fill="none" stroke="#000" stroke-opacity=".34" stroke-width="3"/></g></defs>
-    <rect x="34" y="14" width="336" height="222" rx="62" fill="url(#cf)" stroke="#2E2E32" stroke-width="2"/>
-    <rect x="62" y="22" width="250" height="13" rx="6" style="fill:var(--i2)"/><rect x="62" y="215" width="250" height="13" rx="6" style="fill:var(--i2)"/>
-    <use href="#seat" y="40"/><use href="#seat" y="126"/>
-    <rect x="120" y="118" width="210" height="14" rx="7" fill="#0A0A0B" stroke="#2E2E32"/><circle cx="286" cy="125" r="5" fill="var(--pa)"/><path d="M150 125h100" stroke="#2E2E32" stroke-width="2" stroke-dasharray="13 6"/>
-    <path d="M326 30q30 95 0 190l-16-4q24-91 0-182z" style="fill:var(--i2)"/><path d="M318 38q22 87 0 174" fill="none" style="stroke:var(--is)" stroke-dasharray="4 3"/>
-    <circle cx="292" cy="82" r="29" fill="none" stroke="#0A0A0B" stroke-width="9"/><circle cx="292" cy="82" r="29" fill="none" style="stroke:var(--i1)" stroke-width="9" stroke-dasharray="40 51"/><path d="M266 82h52M292 82v26" stroke="#0A0A0B" stroke-width="6"/><circle cx="292" cy="82" r="7" fill="#2E2E32"/>
-   </svg></div>
+   <figure class="vw ph" id="v0"><picture><source type="image/avif" srcset="../img/demo/korvane/k13-ngoai-640.avif 640w, ../img/demo/korvane/k13-ngoai-1280.avif 1280w, ../img/demo/korvane/k13-ngoai-1920.avif 1920w" sizes="(max-width:900px) 100vw, 60vw"><img src="../img/demo/korvane/k13-ngoai-1280.webp" srcset="../img/demo/korvane/k13-ngoai-640.webp 640w, ../img/demo/korvane/k13-ngoai-1280.webp 1280w, ../img/demo/korvane/k13-ngoai-1920.webp 1920w" sizes="(max-width:900px) 100vw, 60vw" width="1280" height="790" loading="lazy" decoding="async" alt="Đầu xe thể thao màu cam, mâm trắng, ảnh chụp thật"></picture><figcaption>Ảnh chụp mẫu sơn cam</figcaption></figure>
+   <figure class="vw ph" id="v1"><picture><source type="image/avif" srcset="../img/demo/kestrane/noi-that-640.avif 640w, ../img/demo/kestrane/noi-that-1280.avif 1280w, ../img/demo/kestrane/noi-that-1920.avif 1920w" sizes="(max-width:900px) 100vw, 60vw"><img src="../img/demo/kestrane/noi-that-1280.webp" srcset="../img/demo/kestrane/noi-that-640.webp 640w, ../img/demo/kestrane/noi-that-1280.webp 1280w, ../img/demo/kestrane/noi-that-1920.webp 1920w" sizes="(max-width:900px) 100vw, 60vw" width="1280" height="790" loading="lazy" decoding="async" alt="Ghế da đỏ trong khoang lái xe thể thao, ảnh chụp thật"></picture><figcaption>Ảnh chụp mẫu nội thất da</figcaption></figure>
   </div>
   <div>
    <div class="gp" data-vw="0"><h3>Màu sơn <span id="n0"></span></h3><div class="sw" id="g0"></div></div>
@@ -386,8 +343,7 @@ const onS=()=>{tk=0;const y=scrollY,vh=innerHeight;hd&&hd.classList.toggle('s',y
 addEventListener('scroll',()=>{tk||(tk=requestAnimationFrame(onS))},{passive:true});onS();
 $$('form').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const m=$('.msg',f),ok=$$('[required]',f).every(i=>i.value.trim());m.textContent=ok?(f.dataset.ok||'Cảm ơn bạn. Đây là trang mẫu của Dream Labs nên chưa có thông tin nào được gửi đi.'):'Bạn điền giúp các ô còn trống nhé.';m.classList.toggle('ok',ok)}));
 try{parent!==window&&parent.postMessage({wkDemo:'lux-lp-korvane',smDemo:'lux-lp-korvane'},'*')}catch(e){}
-const k0=$('#k0'),itr=$('#itr'),stg=$('#stg');
-$('#v0').innerHTML=k0.outerHTML.replace('id="k0"','id="k1"').replace(/<defs>[^]*?<\/defs>/,'').replace('id="kc"','id="kd"').replace('#kc','#kd');
+const stg=$('#stg');
 /* [tên, mã, phụ thu tỷ, màu…] */
 const G=[[['Cam Hoàng Hôn','CH',0,'#FF9A6B','#FF5B1F','#A82C00','#FF5B1F'],['Xanh Vịnh','XV',0,'#3FB4C0','#0E6F7A','#06363D','#35C2D0'],['Trắng Sứ','TS',0,'#FFFFFF','#E4E2DC','#9C9A94','#F1F0EC'],['Xám Bão','XB',0,'#9A9FA6','#5A5E63','#2A2C2F','#B7BCC3'],['Đỏ Sơn Mài','DS',.5,'#F0505A','#B0121B','#5C060C','#F0434E'],['Rêu Đêm','RD',.5,'#4F7A64','#1F3B2E','#0D1A14','#7FBF9C']],
  [['Titan xám','TI',0,'#C9CED3','#55595F'],['Đen bóng','DB',0,'#4A4A4E','#0C0C0D'],['Đồng thau','DT',.3,'#E7C58C','#7A5A26']],
@@ -396,8 +352,7 @@ const G=[[['Cam Hoàng Hôn','CH',0,'#FF9A6B','#FF5B1F','#A82C00','#FF5B1F'],['X
 G.forEach((g,i)=>$('#g'+i).innerHTML=g.map((o,j)=>`<button type="button" data-g="${i}" data-v="${j}" aria-label="${o[0]}"><i style="background:linear-gradient(135deg,${o[3]},${o[4]||o[3]})"></i></button>`).join(''));
 const tỷ=v=>v.toLocaleString('vi-VN',{minimumFractionDigits:1,maximumFractionDigits:1}),view=v=>{stg.dataset.v=v;$$('.tabs button').forEach((b,i)=>b.setAttribute('aria-pressed',i==v))};
 const up=()=>{const o=S.map((v,i)=>G[i][v]),p=34+o.reduce((a,x)=>a+x[2],0),code='K13-'+o.map(x=>x[1]).join('-');
- [['--p1',o[0][3]],['--p2',o[0][4]],['--p3',o[0][5]],['--r1',o[1][3]],['--r2',o[1][4]],['--cl',o[2][3]]].forEach(([k,v])=>k0.style.setProperty(k,v));
- H.style.setProperty('--pa',o[0][6]);[['--i1',o[3][3]],['--i2',o[3][4]],['--is',o[3][5]==='#FF5B1F'?o[0][6]:o[3][5]]].forEach(([k,v])=>itr.style.setProperty(k,v));
+ H.style.setProperty('--pa',o[0][6]);
  $$('[data-g]').forEach(b=>b.setAttribute('aria-pressed',S[b.dataset.g]==b.dataset.v));
  o.forEach((x,i)=>{$('#n'+i).textContent=x[0]+(x[2]?` · +${tỷ(x[2])} tỷ`:'');$('#b'+i).textContent=x[0]});
  $('#cd').textContent=$('#b4').textContent=code;$('#b5').textContent=tỷ(p)+' tỷ ₫';tween($('#pr'),p,tỷ,686)};
