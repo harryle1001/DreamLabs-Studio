@@ -211,14 +211,14 @@
  },
  {
   id: 'product-real-bottle-frost',
-  title: 'Lam Tuyết — Ảnh chụp thật',
+  title: 'Lam Tuyết — Chai thủy tinh mờ',
   industry: 'Mỹ phẩm',
-  desc: 'Chai thủy tinh mờ vai vuông, nắp pha lê, cổ kim loại. Hai góc chụp. Ảnh chụp sản phẩm thật từ thư viện Pexels; tách nền, dựng độ sâu và trình xem do Dream Labs làm: di chuột hoặc kéo để nghiêng sản phẩm, đổi góc chụp, soi chi tiết bằng kính phóng.',
-  tags: ['Ảnh chụp thật', 'Hiệu ứng 2.5D', 'Nhiều góc chụp'],
+  desc: 'Chai thủy tinh phun cát mờ vai vuông, nút pha lê cắt vát, vòng cổ thép bóng. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với softbox, nền liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Hai ảnh chụp thật từ thư viện Pexels ở hàng ảnh phụ.',
+  tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
   pkg: 'Thiết kế sản phẩm — Chuyên nghiệp',
   cover: 'img/real/bottle-frost/01-p.webp',
   kind: 'product',
-  spin: {dir: 'img/real/bottle-frost/', depth: true, frames: 2, loop: false, tone: 'dark', bg: '#46555f', amp: 0.4, shots: [{name: 'Chính diện', ground: [80.2, 33.9]}, {name: 'Nghiêng', ground: [80.0, 34.2]}]},
+  spin: {dir: 'img/real/bottle-frost-360/', frames: 72, turntable: true, small: 'm/', tone: 'dark'},
   variants: [
    {name: 'Chính diện', swatch: '#46555f', img: 'img/real/bottle-frost/01-p.webp'},
    {name: 'Nghiêng', swatch: '#46555f', img: 'img/real/bottle-frost/02-p.webp'}
