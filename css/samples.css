@@ -666,6 +666,12 @@ dialog.sm-room::backdrop{background:color-mix(in oklab,var(--sm-night) 61.8%,tra
 .spin-thumb{position:absolute;top:50%;left:0;width:2px;height:22px;margin:-11px 0 0 -1px;border-radius:2px;background:currentColor}
 .spin-thumb::after{content:"";position:absolute;left:-4px;top:-4px;width:10px;height:10px;border-radius:50%;background:currentColor}
 .spin-track:focus-visible .spin-thumb{box-shadow:0 0 0 3px var(--sl),0 0 0 5px var(--sf)}
+/* bàn xoay 3D: chữ "Kéo để xoay 360°" trên thước góc mảnh */
+.spin.is-tt .spin-track::before{top:auto;bottom:6px;height:6px;margin:0;opacity:.3}
+.spin.is-tt .spin-thumb{top:auto;bottom:6px;height:10px;margin:0 0 -2px -1px}
+.spin.is-tt .spin-thumb::after{top:-6px;left:-3px;width:8px;height:8px}
+.spin-lbl{position:absolute;left:0;right:0;top:0;bottom:16px;display:flex;align-items:center;justify-content:center;gap:6px;font:500 10px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;pointer-events:none;opacity:.9}
+.spin-lbl svg{flex:none;width:26px;height:12px}
 .spin-deg{flex:none;min-width:3.1em;text-align:right;font:500 12px/1 var(--f-body);font-variant-numeric:tabular-nums;letter-spacing:.04em}
 .spin.is-rm .spin-t i{opacity:1;transform:none;filter:none;animation:none}
 @container (max-width:330px){.spin-h small{display:none}.spin-h p{max-width:46cqw}.spin-tape{display:none}}
