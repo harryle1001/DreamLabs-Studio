@@ -6,6 +6,8 @@ File mô tả: {"<id>": {"vi": "...", "en": "...", "ja": "..."}}. Ảnh chụp t
 import json, re, sys, os
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sid, d, descf = sys.argv[1:4]
+if not d.startswith('img/'):
+    d = 'img/real/' + d.strip('/') + '/'
 D = json.load(open(descf, encoding='utf-8'))[sid]
 p = os.path.join(ROOT, 'js', 'samples-product.js')
 s = open(p, encoding='utf-8').read()
@@ -16,7 +18,7 @@ old_desc = re.search(r"desc: '((?:[^'\\]|\\.)*)'", blk).group(1)
 tone = re.search(r"tone: '(\w+)'", blk).group(1)
 nb = blk.replace(f"desc: '{old_desc}'", "desc: '" + D['vi'].replace("'", "\\'") + "'")
 nb = re.sub(r"tags: \[[^\]]*\]", "tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật']", nb)
-nb = re.sub(r"spin: \{.*?\]\}", f"spin: {{dir: '{d}', frames: 72, turntable: true, small: 'm/', tone: '{tone}'}}", nb, count=1)
+nb = re.sub(r"spin: \{.*", f"spin: {{dir: '{d}', frames: 72, turntable: true, small: 'm/', tone: '{tone}'}},", nb, count=1)
 s = s[:i] + nb + s[j:]
 open(p, 'w', encoding='utf-8').write(s)
 for L in ('en', 'ja'):
