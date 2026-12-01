@@ -6,6 +6,7 @@ Repo này là mã nguồn https://dreamlabs.vn. GitHub Pages phục vụ thẳng
 - Trả lời người dùng bằng tiếng Việt, ngắn, dễ hiểu (người dùng không phải lập trình viên).
 - Nạp skill trước khi làm: `dreamlabs-web` (luật thương hiệu + repo), `ui-ux-pro-max`, `design-system`, `frontend-design` — đều có trong `.claude/skills/`.
 - Quy tắc tỷ lệ vàng φ = 1.61803 cho MỌI con số thiết kế: lấy từ token trong `css/tokens.css` (chữ 10/16/26/42/68/110, khoảng cách 6/10/16/26/42/68/110, chia 61.8/38.2, thời lượng 162/262/424/686 ms). Không dùng số lẻ ngoài thang.
+- BẢO MẬT: quy tắc thiết kế nội bộ (thang tỷ lệ, token, các con số ở dòng trên) KHÔNG bao giờ được ghi vào chữ hiển thị cho khách: nội dung trang, mô tả mẫu/demo, i18n EN/JA, blog, meta, alt ảnh, caption mạng xã hội. Mô tả thiết kế bằng lời thường (nhịp chậm, cân đối, thoáng…). Trước khi đẩy: `git grep -iE 'tỷ lệ vàng|golden|黄金比|1\.618|φ' -- ':!.claude' ':!CLAUDE.md' ':!tools'` phải rỗng.
 - Ảnh trên trang khách: chỉ ảnh thật (ảnh của khách hoặc Pexels có sẵn trong `img/`), không vẽ/tạo ảnh giả.
 - Giữ nguyên liên kết `zalo.me`, `tel:` và `js/track.js`.
 
