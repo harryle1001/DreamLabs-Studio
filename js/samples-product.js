@@ -196,14 +196,14 @@
  },
  {
   id: 'product-real-headphone-black',
-  title: 'Huyền Âm — Ảnh chụp thật',
+  title: 'Huyền Âm — Tai nghe chụp tai',
   industry: 'Thiết bị âm thanh',
-  desc: 'Tai nghe chụp tai không dây màu đen nhám, chụp tai bầu, gọng mảnh. Hai góc chụp. Ảnh chụp sản phẩm thật từ thư viện Pexels; tách nền, dựng độ sâu và trình xem do Dream Labs làm: di chuột hoặc kéo để nghiêng sản phẩm, đổi góc chụp, soi chi tiết bằng kính phóng.',
-  tags: ['Ảnh chụp thật', 'Hiệu ứng 2.5D', 'Nhiều góc chụp'],
+  desc: 'Tai nghe chụp tai không dây màu đen nhám, chụp tai bầu dục, đệm da dày, gọng mảnh với thanh trượt kim loại xám khói, lỗ micro trên mặt chụp. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với softbox, nền liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Hai ảnh chụp thật từ thư viện Pexels ở hàng ảnh phụ.',
+  tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
   pkg: 'Thiết kế sản phẩm — Chuyên nghiệp',
   cover: 'img/real/headphone-black/01-p.webp',
   kind: 'product',
-  spin: {dir: 'img/real/headphone-black/', depth: true, frames: 2, loop: false, tone: 'light', bg: '#e6e2dc', shots: [{name: 'Nghiêng', ground: [71.4, 72.0]}, {name: 'Chính diện', ground: [76.0, 72.0]}]},
+  spin: {dir: 'img/real/headphone-black-360/', frames: 72, turntable: true, small: 'm/', tone: 'light'},
   variants: [
    {name: 'Nghiêng', swatch: '#e6e2dc', img: 'img/real/headphone-black/01-p.webp'},
    {name: 'Chính diện', swatch: '#e6e2dc', img: 'img/real/headphone-black/02-p.webp'}
