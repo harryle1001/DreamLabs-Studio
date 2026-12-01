@@ -36,7 +36,7 @@ foreach ($j in $Jobs) {
   Write-Host "=== $name ($script) -> $out"
   $bargs = @('-b', '-P', "tools\blender\$script", '--') + ($extra -split ' ' | Where-Object { $_ }) + @('--size', $Size, '--samples', $spp, '--frames', $Frames, '--out', $out)
   & $Blender @bargs 2>&1 | Select-String -Pattern 'khung|frame|gpu|Error|error|xong' | ForEach-Object { $_.Line }
-  $n = (Get-ChildItem $out -Filter '*.png').Count
+  $n = (Get-ChildItem $out -Filter '*.png' | Where-Object { $_.Name -match '^\d{3}\.png$' }).Count
   if ($n -ge $Frames) {
     & $Py tools\blender\watch360_pack.py --src $out --dst "img\real\$dst" --big 1200 --small 780 --q 88
   } else { Write-Host "  !! $name moi co $n/$Frames khung, chua nen" }
