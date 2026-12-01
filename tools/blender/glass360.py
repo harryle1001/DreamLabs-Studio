@@ -548,6 +548,20 @@ cy.max_bounces = 16; cy.diffuse_bounces = 3; cy.glossy_bounces = 6; cy.transmiss
 cy.caustics_reflective = False; cy.caustics_refractive = False
 cy.blur_glossy = 0.5
 cy.device = 'CPU'
+if not '--cpu' in sys.argv:
+    try:
+        pr = bpy.context.preferences.addons['cycles'].preferences
+        for kind in ('OPTIX', 'CUDA', 'HIP', 'METAL'):
+            try:
+                pr.compute_device_type = kind; pr.get_devices()
+                if any(d.type == kind for d in pr.devices):
+                    for d in pr.devices:
+                        d.use = d.type == kind
+                    cy.device = 'GPU'; print('[gpu]', kind, flush=True); break
+            except Exception:
+                continue
+    except Exception:
+        pass
 scn.view_settings.view_transform = 'AgX'
 try:
     scn.view_settings.look = 'AgX - Medium High Contrast'
