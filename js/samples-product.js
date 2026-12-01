@@ -88,12 +88,12 @@
   id: 'product-van-son',
   title: 'Vân Sơn — Bình decanter pha lê',
   industry: 'Rượu & ẩm thực',
-  desc: 'Bình decanter thủy tinh vuông không nhãn, rượu màu hổ phách, ly cognac bầu, chụp trên nền đen. Hai góc 2.5D và ba ảnh cận cảnh. Ảnh chụp sản phẩm thật từ thư viện Pexels; tách nền, dựng độ sâu và trình xem do Dream Labs làm: di chuột hoặc kéo để nghiêng sản phẩm, đổi góc chụp, soi chi tiết bằng kính phóng.',
-  tags: ['Ảnh chụp thật', 'Hiệu ứng 2.5D', 'Nhiều góc chụp'],
+  desc: 'Bình decanter pha lê vuông đáy dày, không nhãn, rượu màu hổ phách, đặt trên bệ đá granite đen, nền đen. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với softbox, nền liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Năm ảnh chụp thật từ thư viện Pexels ở hàng ảnh phụ.',
+  tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
   pkg: 'Thiết kế sản phẩm — Chuyên nghiệp',
   cover: 'img/real/decanter/01-p.webp',
   kind: 'product',
-  spin: {dir: 'img/real/decanter/', depth: true, frames: 2, loop: false, tone: 'dark', bg: '#0b0b0b', shots: [{name: 'Bình & ly', ground: [100.0, 100.0]}, {name: 'Chính diện', ground: [100.0, 100.0]}]},
+  spin: {dir: 'img/real/decanter-360/', frames: 72, turntable: true, small: 'm/', tone: 'dark'},
   variants: [
    {name: 'Bình & ly', swatch: '#0b0b0b', img: 'img/real/decanter/01-p.webp'},
    {name: 'Chính diện', swatch: '#0b0b0b', img: 'img/real/decanter/02-p.webp'}
