@@ -36,7 +36,7 @@
   },
   {
     id: 'motion-ophelise', title: 'Ophélise — Haute Joaillerie', industry: 'Trang sức',
-    desc: 'Phim trang sức 15 giây từ cảnh quay macro thật trong xưởng kim hoàn: khung nhẫn vàng, thợ giũa tay, viên đá bắt nắng, lam ngọc viền kim cương, chiếc nhẫn trên cánh hồng. Máy quay đẩy chậm, chuyển cảnh mềm theo nhịp tỷ lệ vàng, màu ấm kiểu linen, tiêu đề serif và chú thích tiếng Việt. Cảnh quay thật 4K từ thư viện Pexels; dựng, chỉnh màu và chữ do Dream Labs làm.',
+    desc: 'Phim trang sức 15 giây từ cảnh quay macro thật trong xưởng kim hoàn: khung nhẫn vàng, thợ giũa tay, viên đá bắt nắng, lam ngọc viền kim cương, chiếc nhẫn trên cánh hồng. Máy quay đẩy chậm, chuyển cảnh mềm theo nhịp chậm, màu ấm kiểu linen, tiêu đề serif và chú thích tiếng Việt. Cảnh quay thật 4K từ thư viện Pexels; dựng, chỉnh màu và chữ do Dream Labs làm.',
     tags: ['Phim sản phẩm', 'Cảnh quay thật 4K', 'Macro'],
     pkg: 'Motion Graphic — Chuyên nghiệp',
     cover: 'img/sm-motion-ophelise.webp', kind: 'video',
