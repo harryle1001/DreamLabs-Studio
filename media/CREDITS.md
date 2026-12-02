@@ -86,3 +86,16 @@ Dựng lại: tải nguồn về `<RC_BASE>/src/<mã>.mp4` rồi `RC_BASE=<thư 
 
 Nhạc nền sm-video-fine-dining: tự tổng hợp bằng code (`tools/realcut/fine-dining-music.py` — piano điện FM, bass tròn, chổi trống, celesta, pad; lounge chậm cung Rê thứ),
 không dùng bản ghi hay mẫu âm thanh của bên thứ ba → Dream Labs giữ toàn quyền, dùng thương mại tự do. Mỗi điểm cắt cảnh là một lần đổi hợp âm; fade 0,262 s vào / 1,11 s ra, chuẩn hóa -16 LUFS.
+
+## video-noi-that — Concept Nội thất cao cấp · Nắng Chiều (thêm 2026-12-02)
+
+Cảnh quay thật từ Pexels, giấy phép Pexels (https://www.pexels.com/license/), bản 4K tải thẳng từ videos.pexels.com. Không có logo, chữ hãng hay người trong khung. Không đặt tên thương hiệu: phim chỉ ghi "Concept · Nội thất cao cấp".
+
+| Cảnh | Mã Pexels — link | Độ phân giải nguồn | Tác giả |
+|---|---|---|---|
+| Phòng khách villa ngập nắng (mở phim) | [5744424](https://www.pexels.com/video/modern-house-interior-5744424/) | 3840×2160 | cộng tác viên Pexels |
+| Đèn chùm | [5900940](https://www.pexels.com/video/a-beautiful-modern-chandelier-5900940/) | 3840×2160 | Curtis Adams |
+| Phòng khách, ghế da | [7578546](https://www.pexels.com/video/video-of-a-house-interior-7578546/) | 3840×2160 | cộng tác viên Pexels |
+| Phòng tắm đá marble | [7578550](https://www.pexels.com/video/luxurious-bedroom-and-bathroom-7578550/) | 3840×2160 | cộng tác viên Pexels |
+
+Nhạc nền: "Nắng Chiều", piano lounge tự tổng hợp bằng code (numpy, không dùng mẫu âm thanh ngoài) — Dream Labs toàn quyền sử dụng. Ô nhịp khớp điểm cắt cảnh; fade vào 0,262 s, fade ra 1,11 s, chuẩn hóa -16 LUFS.

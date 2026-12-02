@@ -136,5 +136,14 @@
     cover: 'img/sm-video-fine-dining.webp', kind: 'video',
     src: 'media/sm-video-fine-dining.mp4?v=r1', poster: 'media/sm-video-fine-dining.webp', ratio: '9:16', duration: 14.2,
     before: 'img/sm-video-fine-dining-before.webp'
+  },
+  {
+    id: 'video-noi-that', title: 'Concept Nội thất cao cấp — Nắng Chiều', industry: 'Nội thất cao cấp',
+    desc: 'Video nội thất 13 giây từ cảnh quay thật: máy lướt chậm qua phòng khách villa ngập nắng, đèn chùm ánh vàng, ghế da dưới trần gỗ, phòng tắm đá marble lúc nắng chiều. Cắt theo nhịp nhạc piano, máy đẩy và trượt chậm, chuyển cảnh mềm, grade ấm sang trọng, chú thích tiếng Việt từng không gian và thẻ kết tối giản. Cảnh quay thật 4K từ thư viện Pexels; dựng, chỉnh màu, chữ và nhạc nền do Dream Labs làm.',
+    tags: ['Video nội thất', 'Cắt theo nhịp', 'Color grading'],
+    pkg: 'Edit Video — Cao cấp',
+    cover: 'img/sm-video-noi-that.webp', kind: 'video',
+    src: 'media/sm-video-noi-that.mp4?v=r1', poster: 'media/sm-video-noi-that.webp', ratio: '16:9', duration: 13,
+    before: 'img/sm-video-noi-that-before.webp'
   }
 ];
