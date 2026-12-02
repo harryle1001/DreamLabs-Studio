@@ -100,7 +100,7 @@ function film(name) {
   // web
   const vert = f.H > f.W, web = `${ROOT}/media/sm-${name}.mp4`;
   for (const crf of [24, 26, 28, 30]) {
-    run(['-i', master, '-vf', `scale=${f.W}:${f.H}:flags=lanczos,format=yuv420p`, '-an', '-c:v', 'libx264', '-preset', 'slow', '-crf', String(crf), '-profile:v', 'high', '-level', '4.1', '-movflags', '+faststart', web]);
+    run(['-i', master, '-vf', `scale=${f.W}:${f.H}:flags=lanczos,format=yuv420p`, '-an', '-c:v', 'h264_nvenc', '-preset', 'p6', '-cq', String(crf, '-b:v', '0'), '-profile:v', 'high', '-level', '4.1', '-movflags', '+faststart', web]);
     if (fs.statSync(web).size / 1048576 < MAXMB) break;
   }
   // poster + bìa: khung có thẻ tiêu đề

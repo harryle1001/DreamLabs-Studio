@@ -420,13 +420,13 @@ def encode(sc, a, wav=None):
         au = ['-c:a', 'aac', '-b:a', '192k', '-shortest'] if wav else []
         if a.uhd:
             outs.append(a.video)
-            subprocess.run(base + ['-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-profile:v', 'high'] + vf + au + [a.video], check=True)
+            subprocess.run(base + ['-c:v', 'h264_nvenc', '-preset', 'p6', '-cq', '16', '-b:v', '0', '-profile:v', 'high'] + vf + au + [a.video], check=True)
             h265 = a.video.replace('.mp4', '_h265.mp4')
-            r = subprocess.run(base + ['-c:v', 'libx265', '-preset', 'medium', '-crf', '18', '-tag:v', 'hvc1'] + vf + au + [h265])
+            r = subprocess.run(base + ['-c:v', 'hevc_nvenc', '-preset', 'p5', '-cq', '18', '-b:v', '0', '-tag:v', 'hvc1'] + vf + au + [h265])
             if r.returncode == 0:
                 outs.append(h265)
         else:
-            subprocess.run(base + ['-c:v', 'libx264', '-preset', 'slow', '-crf', '24', '-maxrate', '2.4M', '-bufsize', '4M']
+            subprocess.run(base + ['-c:v', 'h264_nvenc', '-preset', 'p6', '-cq', '24', '-b:v', '0', '-maxrate', '2.4M', '-bufsize', '4M']
                            + vf + au + [a.video], check=True)
             outs.append(a.video)
     else:

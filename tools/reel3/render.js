@@ -31,7 +31,7 @@ const kb=f=>fs.statSync(f).size/1024,pad=n=>String(n).padStart(4,'0');
   if(step>1){const cols=info.W>info.H?4:info.W===info.H?6:8,cw=info.W>info.H?480:info.W===info.H?300:220,out=path.join(shots,name+'-sheet.jpg');
     ff(['-framerate','1','-i',path.join(dir,'f%04d.png'),'-vf',`scale=${cw}:-1,tile=${cols}x${Math.ceil(n/cols)}:padding=4:color=0x333333`,'-frames:v','1','-q:v','3',out]);console.log('sheet',out);await b.close();return}
   const out=path.join(ROOT,'media',`sm-${name}.mp4`);let crf=+process.env.CRF||20;
-  if(!REUSE)for(;;crf++){ff(['-framerate',String(info.fps),'-i',path.join(dir,'f%04d.png'),'-c:v','libx264','-profile:v','high','-pix_fmt','yuv420p','-crf',String(crf),'-preset','slower','-x264-params','aq-mode=3','-movflags','+faststart','-an',out]);
+  if(!REUSE)for(;;crf++){ff(['-framerate',String(info.fps),'-i',path.join(dir,'f%04d.png'),'-c:v','h264_nvenc','-profile:v','high','-pix_fmt','yuv420p','-cq',String(crf,'-b:v','0'),'-preset','p7','-movflags','+faststart','-an',out]);
     if(kb(out)<=MAXKB||crf>=34)break;crf+=Math.max(0,Math.ceil(6*Math.log2(kb(out)/MAXKB))-1)}
   const pf=Math.min(info.frames-1,Math.round(info.poster*info.fps)),pPng=path.join(dir,`f${pad(pf)}.png`),poster=path.join(ROOT,'media',`sm-${name}.webp`);
   ff(['-i',pPng,'-c:v','libwebp','-quality','82','-compression_level','6',poster]);

@@ -435,10 +435,10 @@ def encode(a, frames_dir, dst_noext, wav=None):
             'loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000', '-shortest'] if wav else []
     outs = []
     if a['mode'] == 'preview':
-        jobs = [('.mp4', ['-c:v', 'libx264', '-preset', 'slow', '-crf', '24', '-pix_fmt', 'yuv420p', '-movflags', '+faststart'])]
+        jobs = [('.mp4', ['-c:v', 'h264_nvenc', '-preset', 'p6', '-cq', '24', '-b:v', '0', '-pix_fmt', 'yuv420p', '-movflags', '+faststart'])]
     else:
-        jobs = [('_h264.mp4', ['-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-pix_fmt', 'yuv420p', '-movflags', '+faststart']),
-                ('_h265.mp4', ['-c:v', 'libx265', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p10le', '-tag:v', 'hvc1', '-movflags', '+faststart'])]
+        jobs = [('_h264.mp4', ['-c:v', 'h264_nvenc', '-preset', 'p6', '-cq', '16', '-b:v', '0', '-pix_fmt', 'yuv420p', '-movflags', '+faststart']),
+                ('_h265.mp4', ['-c:v', 'hevc_nvenc', '-preset', 'p5', '-cq', '18', '-b:v', '0', '-pix_fmt', 'yuv420p10le', '-tag:v', 'hvc1', '-movflags', '+faststart'])]
     for suf, vc in jobs:
         dst = dst_noext + suf
         cmd = [ff, '-y', '-loglevel', 'error'] + inp + aud + vc + (amap if wav else []) + [dst]

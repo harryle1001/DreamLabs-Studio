@@ -42,7 +42,7 @@ const prod=()=>{const p=P.find(x=>x.id===id||x.slug===id);if(!p){console.log('Kh
   for(let f=0;f<FR;f++){const o=path.join(d,String(f).padStart(5,'0')+'.png');if(fs.existsSync(o))continue;await pg.evaluate(f=>window.__film(f),f);await pg.screenshot({path:o});
    if(f%30===0)console.log('film',f+'/'+FR,Math.round((Date.now()-t0)/1000)+'s')}
   await b.close();const mp4=path.join(ROOT,'media/sm-motion-studio3d.mp4');
-  execFileSync('ffmpeg',['-y','-loglevel','error','-framerate','30','-i',path.join(d,'%05d.png'),'-vf','scale=1280:720:flags=lanczos,format=yuv420p','-c:v','libx264','-preset','slow','-crf','23','-movflags','+faststart',mp4]);
+  execFileSync('ffmpeg',['-y','-loglevel','error','-framerate','30','-i',path.join(d,'%05d.png'),'-vf','scale=1280:720:flags=lanczos,format=yuv420p','-c:v','h264_nvenc','-preset','p6','-cq','23','-b:v','0','-movflags','+faststart',mp4]);
   const pick=n=>path.join(d,String(n).padStart(5,'0')+'.png');
   await sharp(pick(54+66*0+40)).resize(1280,720).webp({quality:80}).toFile(path.join(ROOT,'media/sm-motion-studio3d.webp'));
   await sharp(pick(54+66*1+40)).resize(1280,791,{fit:'cover'}).webp({quality:80}).toFile(path.join(ROOT,'img/sm-motion-studio3d.webp'));

@@ -24,7 +24,7 @@ const ROOT=path.join(__dirname,'../..'),PORT=process.env.PORT||4103,CRF=process.
   await b.close();console.log('captured',n,'frames in',((Date.now()-t0)/1000).toFixed(0)+'s',errs.length?errs:'');
   if(step>1)return;
   const out=path.join(ROOT,'media',V?'dreamlab-ad-9x16.mp4':'showreel.mp4'),poster=path.join(ROOT,'media',V?'dreamlab-ad-9x16-poster.webp':'showreel-poster.webp');
-  execFileSync('ffmpeg',['-y','-loglevel','error','-framerate','30','-i',path.join(dir,'f%04d.png'),'-c:v','libx264','-profile:v','high','-pix_fmt','yuv420p','-crf',String(CRF),'-preset','slow','-movflags','+faststart','-an',out]);
+  execFileSync('ffmpeg',['-y','-loglevel','error','-framerate','30','-i',path.join(dir,'f%04d.png'),'-c:v','h264_nvenc','-profile:v','high','-pix_fmt','yuv420p','-cq',String(CRF,'-b:v','0'),'-preset','p6','-movflags','+faststart','-an',out]);
   const pf=Math.round((info.duration-.3)*info.fps);
   execFileSync('ffmpeg',['-y','-loglevel','error','-i',path.join(dir,`f${String(pf).padStart(4,'0')}.png`),'-c:v','libwebp','-quality','82',poster]);
   console.log(out,(fs.statSync(out).size/1048576).toFixed(2)+'MB',poster,(fs.statSync(poster).size/1024).toFixed(0)+'KB');
