@@ -20,6 +20,7 @@ Dựng lại: `node tools/realcut/overlays.mjs` rồi `node tools/realcut/cut.mj
 | video-merandis | [7102288](https://www.pexels.com/video/7102288/) · [20243314](https://www.pexels.com/video/20243314/) · [19826636](https://www.pexels.com/video/19826636/) · [10163756](https://www.pexels.com/video/10163756/) | 3840×2160 (7102288, 19826636: 1920×1080) | cộng tác viên Pexels |
 | video-ao-cuoi | [8776998](https://www.pexels.com/video/8776998/) · [8775893](https://www.pexels.com/video/8775893/) · [8462340](https://www.pexels.com/video/8462340/) · [5104031](https://www.pexels.com/video/5104031/) | 2160×3840 / 3840×2160 / 4096×2160 (5104031: 1440×2560) | Pavel Danilyuk (8776998, 8775893), MART PRODUCTION (8462340), Gustavo Fring (5104031) |
 | video-spa (thêm 2026-12-02) | [6629946](https://www.pexels.com/video/6629946/) · [6768508](https://www.pexels.com/video/6768508/) · [6629947](https://www.pexels.com/video/6629947/) · [6811826](https://www.pexels.com/video/6811826/) | 4096×2160 (cắt dọc 9:16) | Kaboompics (6629946, 6629947), Katrin Bolovtsova (6768508), cộng tác viên Pexels (6811826) |
+| video-golf | [4475017](https://www.pexels.com/video/4475017/) · [8065880](https://www.pexels.com/video/8065880/) · [6573525](https://www.pexels.com/video/6573525/) · [7901676](https://www.pexels.com/video/7901676/) | 3840×2160 (6573525: 1920×1080, bản lớn nhất Pexels có) | cộng tác viên Pexels (6573525: Kindel Media) |
 
 Các phim mẫu khác (orvele, valmere, calvente, navelia, lamky, belmora, nere, halden, vandinh, serac): nguồn ở `tools/reel3/CREDITS.md`.
 
@@ -38,6 +39,7 @@ Nhạc từ thư viện nhạc miễn phí bản quyền của HeyGen (Astral Ge
 | sm-video-merandis | Astral Generated Music: 7fac4336 (elegant lounge jazz) |
 | sm-video-ao-cuoi | Tự tổng hợp bằng code (`tools/realcut/music-ao-cuoi.py`, piano + dây, không dùng mẫu âm thanh ngoài) — của Dream Labs, dùng thương mại tự do |
 | sm-video-spa | Dream Labs tự tổng hợp bằng code (`tools/music/gen.py`, bản "am": drone 432 Hz + bát hát), toàn quyền dùng thương mại, không dùng mẫu âm thanh ngoài; đoạn từ 0,4 s để tiếng bát hát rơi đúng nhịp cắt |
+| sm-video-golf | Tự tổng hợp bằng code (numpy, hàm của `tools/music/gen.py`): pad ấm Fa trưởng 7 + đàn điện rải hợp âm, bát hát trầm đúng mỗi điểm chuyển cảnh. Dream Labs giữ toàn quyền, không dùng mẫu âm thanh ngoài. Dựng trong phiên cloud bằng libx264/libx265 (master 4K HEVC lưu ngoài repo) |
 
 ## video-du-thuyen (thêm 2026-12-02)
 

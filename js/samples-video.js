@@ -163,5 +163,14 @@
     cover: 'img/sm-video-tra.webp', kind: 'video',
     src: 'media/sm-video-tra.mp4?v=r1', poster: 'media/sm-video-tra.webp', ratio: '1:1', duration: 12,
     before: 'img/sm-video-tra-before.webp'
+  },
+  {
+    id: 'video-golf', title: 'Concept Golf club — Sương sớm trên sân', industry: 'Golf club',
+    desc: 'Video giới thiệu sân golf 13 giây từ cảnh quay thật: flycam sân lúc sớm còn hơi sương, cú swing có speed ramp nhanh rồi chậm, bóng lăn vào lỗ trên green, xe điện chạy dọc fairway. Grade xanh trầm, highlight kem, chú thích từng khoảnh khắc, thẻ kết mời đặt giờ phát bóng. Cảnh quay thật từ thư viện Pexels; dựng, chỉnh màu và chữ do Dream Labs làm.',
+    tags: ['Slow-motion', 'Speed ramp', 'Color grading'],
+    pkg: 'Edit Video — Cao cấp',
+    cover: 'img/sm-video-golf.webp', kind: 'video',
+    src: 'media/sm-video-golf.mp4?v=r1', poster: 'media/sm-video-golf.webp', ratio: '16:9', duration: 13,
+    before: 'img/sm-video-golf-before.webp'
   }
 ];
