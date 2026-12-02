@@ -18,6 +18,7 @@ Dựng lại: `node tools/realcut/overlays.mjs` rồi `node tools/realcut/cut.mj
 | video-suongmoc | [7930824](https://www.pexels.com/video/7930824/) · [40047525](https://www.pexels.com/video/40047525/) · [15033362](https://www.pexels.com/video/15033362/) · [4794521](https://www.pexels.com/video/4794521/) | 2160×3840 (4794521: 2732×1440, cắt dọc) | cộng tác viên Pexels |
 | video-hienlam | [30093012](https://www.pexels.com/video/30093012/) · [29897831](https://www.pexels.com/video/29897831/) · [31030570](https://www.pexels.com/video/31030570/) · [34639660](https://www.pexels.com/video/34639660/) | 3840×2160 (31030570: 2160×3840, cắt ngang) | cộng tác viên Pexels |
 | video-merandis | [7102288](https://www.pexels.com/video/7102288/) · [20243314](https://www.pexels.com/video/20243314/) · [19826636](https://www.pexels.com/video/19826636/) · [10163756](https://www.pexels.com/video/10163756/) | 3840×2160 (7102288, 19826636: 1920×1080) | cộng tác viên Pexels |
+| video-ao-cuoi | [8776998](https://www.pexels.com/video/8776998/) · [8775893](https://www.pexels.com/video/8775893/) · [8462340](https://www.pexels.com/video/8462340/) · [5104031](https://www.pexels.com/video/5104031/) | 2160×3840 / 3840×2160 / 4096×2160 (5104031: 1440×2560) | Pavel Danilyuk (8776998, 8775893), MART PRODUCTION (8462340), Gustavo Fring (5104031) |
 
 Các phim mẫu khác (orvele, valmere, calvente, navelia, lamky, belmora, nere, halden, vandinh, serac): nguồn ở `tools/reel3/CREDITS.md`.
 
@@ -34,6 +35,7 @@ Nhạc từ thư viện nhạc miễn phí bản quyền của HeyGen (Astral Ge
 | sm-video-suongmoc | Astral Generated Music: b1220701 (acoustic lo-fi café) |
 | sm-video-hienlam | Astral Generated Music: 4decfd93 (relaxing tropical chill) |
 | sm-video-merandis | Astral Generated Music: 7fac4336 (elegant lounge jazz) |
+| sm-video-ao-cuoi | Tự tổng hợp bằng code (`tools/realcut/music-ao-cuoi.py`, piano + dây, không dùng mẫu âm thanh ngoài) — của Dream Labs, dùng thương mại tự do |
 
 ## video-du-thuyen (thêm 2026-12-02)
 

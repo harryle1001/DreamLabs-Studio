@@ -6,7 +6,7 @@ import path from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { FILMS } from './films.mjs';
 
-const require = createRequire('D:/CLAUDE CODE/package.json');
+const require = createRequire(process.env.RC_REQUIRE || 'D:/CLAUDE CODE/package.json');
 const { chromium } = require('playwright');
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '../..');
@@ -40,7 +40,7 @@ function hdr(f) {
   const { W, H } = f, pad = V(W, H) ? 42 : 42;
   return `<div class="shade" style="background:linear-gradient(180deg,rgba(21,18,28,.42),rgba(21,18,28,0) 178px)"></div>
   <div class="sc" style="position:absolute;left:${pad}px;top:${pad}px;opacity:.85">${esc(f.brand)} · ${esc(f.line)}</div>
-  <div class="sc" style="position:absolute;right:${pad}px;top:${pad}px;opacity:.62">Concept</div>`;
+  ${f.brand === 'Concept' ? '' : `<div class="sc" style="position:absolute;right:${pad}px;top:${pad}px;opacity:.62">Concept</div>`}`;
 }
 
 function cap(f, [eb, line]) {

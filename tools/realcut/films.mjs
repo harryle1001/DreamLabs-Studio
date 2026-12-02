@@ -1,7 +1,8 @@
 /* Phim mẫu "cảnh quay thật" (Pexels) dựng theo phong cách Dream Labs bằng ffmpeg.
    Mỗi phim: danh sách cảnh { id: mã video Pexels, ss: giây bắt đầu, d: thời lượng, mv: chuyển động máy, cx/cy: tâm khung cắt (0–1),
    cap: chữ trên cảnh }. Cảnh đầu mang thẻ tiêu đề, cuối phim có thẻ kết. Thời lượng theo φ: 4.236 / 2.618, chuyển cảnh 0.424 s.
-   Thương hiệu đều là concept do Dream Labs đặt tên. Nguồn + tác giả: media/CREDITS.md. */
+   Thương hiệu đều là concept do Dream Labs đặt tên (phim mới: chỉ ghi "Concept" + ngành).
+   zm: phóng sẵn trước khi cắt khung (cận chi tiết); ramp: speed ramp nhanh → chậm (giây nguồn chạy nhanh trước khi chậm lại). Nguồn + tác giả: media/CREDITS.md. */
 export const PHI = 1.61803;
 export const T = 4.236, S = 2.618, X = 0.424;
 
@@ -81,6 +82,17 @@ export const FILMS = {
       { id: 20243314, ss: 10, d: S, mv: 'in', cap: ['Rót', 'Chậm, để rượu kịp thở.'] },
       { id: 19826636, ss: 4, d: S, mv: 'out', cap: ['Màu', 'Đỏ hồng ngọc, sâu và trong.'] },
       { id: 10163756, ss: 1.5, d: S, mv: 'in', cap: ['Hương', 'Anh đào chín, gỗ sồi, chút tiêu.'] },
+    ],
+  },
+  'video-ao-cuoi': {
+    W: 1080, H: 1920, brand: 'Concept', line: 'Váy cưới cao cấp', music: 'ao-cuoi',
+    title: { eyebrow: 'Bộ sưu tập Thu Đông', name: 'Voan & Ren', sub: 'Ren thêu tay, voan lụa mỏng.' },
+    end: { name: 'Voan & Ren', sub: 'Thử váy theo lịch hẹn riêng' }, cover: { t: 2.2, y: 0.3 },
+    shots: [
+      { id: 8776998, ss: 1, d: T, mv: 'in' },
+      { id: 8775893, ss: 2, d: S, mv: 'in', zm: 1.236, cx: 0.042, cy: 0.6, cap: ['01 — Ren thêu tay', 'Từng cánh hoa ren đính trên lụa.'] },
+      { id: 8462340, ss: 6, d: S, mv: 'out', zm: 1.236, cx: 0.41, cy: 0.2, ramp: 0.8, cap: ['02 — Voan bay', 'Lớp voan bồng theo từng vòng xoay.'] },
+      { id: 5104031, ss: 6.4, d: S, mv: 'in', cap: ['03 — Nhẫn cưới', 'Cho một lời hẹn trọn đời.'] },
     ],
   },
 };

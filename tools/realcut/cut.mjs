@@ -15,6 +15,11 @@ const BASE = process.env.RC_BASE || 'D:/ai-cache/dreamlabs-video';
 const SRC = `${BASE}/src`, WORK = `${BASE}/work`, OUT = `${BASE}/out`;
 const FPS = 30, K = 2; // ×2: thiết kế 1920 → master 3840
 const MAXMB = 6;
+/* RC_CPU=1: máy không có GPU (phiên cloud) → libx264/libx265 thay NVENC */
+const CPU = !!process.env.RC_CPU;
+const ENC_SEG = CPU ? ['-c:v', 'libx264', '-preset', 'medium', '-crf', '12'] : ['-c:v', 'h264_nvenc', '-preset', 'p6', '-rc', 'vbr', '-cq', '14', '-b:v', '0'];
+const ENC_MASTER = CPU ? ['-c:v', 'libx265', '-preset', 'medium', '-crf', '18', '-x265-params', 'log-level=error'] : ['-c:v', 'hevc_nvenc', '-preset', 'p7', '-rc', 'vbr', '-cq', '17', '-b:v', '0'];
+const ENC_WEB = crf => CPU ? ['-c:v', 'libx264', '-preset', 'slow', '-crf', String(crf - 2)] : ['-c:v', 'h264_nvenc', '-preset', 'p6', '-cq', String(crf), '-b:v', '0'];
 
 const run = (args, quiet = true) => execFileSync('ffmpeg', ['-hide_banner', '-v', quiet ? 'error' : 'info', '-y', ...args], { stdio: ['ignore', 'inherit', 'inherit'] });
 const probe = f => { const o = execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', f]).toString().trim().split('\n')[0].split(','); return { w: +o[0], h: +o[1] } };
@@ -32,12 +37,15 @@ function shotFilter(f, s, D, grade = true) {
   const W = f.W * K, H = f.H * K, src = probe(`${SRC}/${s.id}.mp4`), a = W / H;
   let cw = src.w, ch = src.h;
   if (src.w / src.h > a) cw = Math.round(src.h * a / 2) * 2; else ch = Math.round(src.w / a / 2) * 2;
+  if (s.zm) { cw = Math.round(cw / s.zm / 2) * 2; ch = Math.round(ch / s.zm / 2) * 2; }
   const cx = Math.round((src.w - cw) * (s.cx ?? 0.5)), cy = Math.round((src.h - ch) * (s.cy ?? 0.5));
   const p = `(t/${D})`, ease = `(${p}*${p}*(3-2*${p}))`, Z = 0.0618;
   const z = s.mv === 'out' ? `(1+${Z}-${Z}*${ease})` : s.mv === 'in' ? `(1+${Z}*${ease})` : `${1 + Z}`;
   const xs = s.mv === 'right' ? `(iw-${W})*${ease}` : s.mv === 'left' ? `(iw-${W})*(1-${ease})` : `(iw-${W})/2`;
   return [
-    'setpts=PTS-STARTPTS', `fps=${FPS}`, `crop=${cw}:${ch}:${cx}:${cy}`,
+    'setpts=PTS-STARTPTS', `crop=${cw}:${ch}:${cx}:${cy}`,
+    ...(s.ramp ? ['minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1', `setpts='if(lt(T,${s.ramp}),T/1.618,${s.ramp}/1.618+(T-${s.ramp})*2)/TB'`] : []),
+    `fps=${FPS}`,
     `scale=w='2*trunc(${W}*${z}/2)':h='2*trunc(${H}*${z}/2)':eval=frame:flags=lanczos`,
     `crop=${W}:${H}:'${xs}':'(ih-${H})/2'`,
     ...(grade ? [GRADE] : []), 'format=yuv420p',
@@ -46,7 +54,8 @@ function shotFilter(f, s, D, grade = true) {
 
 function renderShot(name, f, i) {
   const s = f.shots[i], D = s.d, ov = `${WORK}/${name}/ov`, out = `${WORK}/${name}/seg${i}.mp4`;
-  const inputs = ['-ss', String(s.ss), '-t', String(D + 0.5), '-i', `${SRC}/${s.id}.mp4`];
+  const need = s.ramp ? s.ramp + (D - s.ramp / 1.618) / 2 : D; // giây nguồn cần cho D giây ra
+  const inputs = ['-ss', String(s.ss), '-t', String(r3(need + 0.5)), '-i', `${SRC}/${s.id}.mp4`];
   const lay = [];
   lay.push({ file: 'hdr.png', fin: i === 0 ? [0.262, 0.686] : null, fout: null, slide: 0 });
   if (i === 0) lay.push({ file: 'title.png', fin: [0.424, 0.686], fout: [D - X - 0.686, 0.424], slide: 26 * K });
@@ -62,7 +71,7 @@ function renderShot(name, f, i) {
     last = `v${n}`;
   });
   fc += `;[${last}]format=yuv420p,trim=duration=${D}[out]`;
-  run([...inputs, '-filter_complex', fc, '-map', '[out]', '-an', '-c:v', 'h264_nvenc', '-preset', 'p6', '-rc', 'vbr', '-cq', '14', '-b:v', '0', '-r', String(FPS), out]);
+  run([...inputs, '-filter_complex', fc, '-map', '[out]', '-an', ...ENC_SEG, '-r', String(FPS), out]);
   return out;
 }
 
@@ -71,7 +80,7 @@ function renderEnd(name, f) {
   const z = `(1+0.0236*(t/${D}))`;
   run(['-loop', '1', '-framerate', String(FPS), '-t', String(D), '-i', `${WORK}/${name}/ov/end.png`, '-filter_complex',
     `[0:v]format=rgb24,scale=w='2*trunc(${W}*${z}/2)':h='2*trunc(${H}*${z}/2)':eval=frame:flags=lanczos,crop=${W}:${H},noise=alls=3:allf=t,format=yuv420p[out]`,
-    '-map', '[out]', '-c:v', 'h264_nvenc', '-preset', 'p6', '-rc', 'vbr', '-cq', '14', '-b:v', '0', '-r', String(FPS), out]);
+    '-map', '[out]', ...ENC_SEG, '-r', String(FPS), out]);
   return out;
 }
 
@@ -96,11 +105,14 @@ function film(name) {
   }
   const total = r3(durs.reduce((a, b) => a + b, 0) - X * (segs.length - 1));
   const master = `${OUT}/${name}-4k.mp4`;
-  run([...inputs, '-filter_complex', fc, '-map', '[out]', '-an', '-c:v', 'hevc_nvenc', '-preset', 'p7', '-rc', 'vbr', '-cq', '17', '-b:v', '0', '-tag:v', 'hvc1', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', master]);
+  /* nhạc nền (nếu có): ${BASE}/music/<music>.m4a — đã fade 0,262 s vào / 1,11 s ra, chuẩn hóa -16 LUFS, dài đúng phim */
+  const mus = f.music && `${BASE}/music/${f.music}.m4a`, A = mus && fs.existsSync(mus) ? ['-i', mus] : [];
+  const AM = n => A.length ? ['-map', `${n}:a`, '-c:a', 'aac', '-b:a', '128k', '-shortest'] : ['-an'];
+  run([...inputs, ...A, '-filter_complex', fc, '-map', '[out]', ...AM(segs.length), ...ENC_MASTER, '-tag:v', 'hvc1', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', master]);
   // web
   const vert = f.H > f.W, web = `${ROOT}/media/sm-${name}.mp4`;
   for (const crf of [24, 26, 28, 30]) {
-    run(['-i', master, '-vf', `scale=${f.W}:${f.H}:flags=lanczos,format=yuv420p`, '-an', '-c:v', 'h264_nvenc', '-preset', 'p6', '-cq', String(crf, '-b:v', '0'), '-profile:v', 'high', '-level', '4.1', '-movflags', '+faststart', web]);
+    run(['-i', master, '-vf', `scale=${f.W}:${f.H}:flags=lanczos,format=yuv420p`, ...(A.length ? ['-c:a', 'aac', '-b:a', '128k'] : ['-an']), ...ENC_WEB(crf), '-profile:v', 'high', '-level', '4.1', '-movflags', '+faststart', web]);
     if (fs.statSync(web).size / 1048576 < MAXMB) break;
   }
   // poster + bìa: khung có thẻ tiêu đề

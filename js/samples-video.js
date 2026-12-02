@@ -91,5 +91,14 @@
     cover: 'img/sm-video-du-thuyen.webp', kind: 'video',
     src: 'media/sm-video-du-thuyen.mp4?v=r1', poster: 'media/sm-video-du-thuyen.webp', ratio: '16:9', duration: 14.2,
     before: 'img/sm-video-du-thuyen-before.webp'
+  },
+  {
+    id: 'video-ao-cuoi', title: 'Concept Váy cưới cao cấp — Voan & Ren', industry: 'Váy cưới cao cấp',
+    desc: 'Reels 9:16 cho váy cưới, 13 giây từ cảnh quay 4K thật: cô dâu bước vào lối đi với voan dài, cận ren thêu trên lưng váy, lớp voan bồng xoay chậm nhờ speed ramp, khoảnh khắc trao nhẫn. Grade kem ấm, chú thích từng chi tiết, nhạc piano nhẹ, thẻ kết mời hẹn thử váy. Cảnh quay thật từ thư viện Pexels; dựng, chỉnh màu, chữ và nhạc do Dream Labs làm.',
+    tags: ['Reels 9:16', 'Speed ramp', 'Color grading'],
+    pkg: 'Edit Video — Cao cấp',
+    cover: 'img/sm-video-ao-cuoi.webp', kind: 'video',
+    src: 'media/sm-video-ao-cuoi.mp4?v=r1', poster: 'media/sm-video-ao-cuoi.webp', ratio: '9:16', duration: 13,
+    before: 'img/sm-video-ao-cuoi-before.webp'
   }
 ];
