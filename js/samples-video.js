@@ -82,5 +82,14 @@
     cover: 'img/sm-video-merandis.webp', kind: 'video',
     src: 'media/sm-video-merandis.mp4?v=rc1', poster: 'media/sm-video-merandis.webp', ratio: '16:9', duration: 13,
     before: 'img/sm-video-merandis-before.webp'
+  },
+  {
+    id: 'video-du-thuyen', title: 'Concept Du thuyền — Hoàng hôn trên vịnh', industry: 'Du thuyền',
+    desc: 'Phim du thuyền 16:9, 14 giây từ cảnh quay thật 4K: flycam du thuyền trắng rẽ sóng trên vịnh xanh, boong tàu lướt gió, mặt vịnh chuyển hồng lúc chiều, khách nâng ly khi hoàng hôn. Cắt theo nhịp nhạc, máy đẩy và trượt chậm, chú thích từng khoảnh khắc, grade ấm sang trọng, nhạc nền lounge, thẻ kết. Cảnh quay thật từ thư viện Pexels; dựng, chỉnh màu, chữ và nhạc do Dream Labs làm.',
+    tags: ['Video du thuyền', 'Flycam', 'Color grading'],
+    pkg: 'Edit Video — Cao cấp',
+    cover: 'img/sm-video-du-thuyen.webp', kind: 'video',
+    src: 'media/sm-video-du-thuyen.mp4?v=r1', poster: 'media/sm-video-du-thuyen.webp', ratio: '16:9', duration: 14.2,
+    before: 'img/sm-video-du-thuyen-before.webp'
   }
 ];

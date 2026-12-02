@@ -34,3 +34,13 @@ Nhạc từ thư viện nhạc miễn phí bản quyền của HeyGen (Astral Ge
 | sm-video-suongmoc | Astral Generated Music: b1220701 (acoustic lo-fi café) |
 | sm-video-hienlam | Astral Generated Music: 4decfd93 (relaxing tropical chill) |
 | sm-video-merandis | Astral Generated Music: 7fac4336 (elegant lounge jazz) |
+
+## video-du-thuyen (thêm 2026-12-02)
+
+Cảnh quay thật từ Pexels, giấy phép Pexels (https://www.pexels.com/license/), tải bản 4K từ CDN videos.pexels.com. Phim không đặt tên hãng: chỉ ghi "Concept · Du thuyền". Không có logo, tên hãng hay người nhìn thẳng ống kính trong khung.
+
+| Phim | Mã Pexels — link | Độ phân giải nguồn | Tác giả |
+|---|---|---|---|
+| video-du-thuyen | [2711239](https://www.pexels.com/video/2711239/) (flycam du thuyền rẽ sóng) · [16067627](https://www.pexels.com/video/16067627/) (boong tàu) · [5668626](https://www.pexels.com/video/5668626/) (vịnh lúc chiều) · [5664596](https://www.pexels.com/video/5664596/) (du thuyền lúc hoàng hôn) · [8530513](https://www.pexels.com/video/8530513/) (nâng ly) | 3840×2160 (5668626: 4096×2160) | cộng tác viên Pexels |
+
+Nhạc nền sm-video-du-thuyen: tự tổng hợp bằng code (pad hợp âm Rê trưởng, rhodes rải nốt 109 BPM, bass trầm, điểm nhấn đúng nhát cắt), không dùng mẫu âm thanh của bên thứ ba, Dream Labs giữ toàn quyền. Fade 0,262 s vào / 1,11 s ra, chuẩn hóa -16 LUFS.
