@@ -74,3 +74,15 @@ Thương hiệu trong phim chỉ ghi "Concept · Resort biển" (không đặt t
 Nhạc nền: **tự tổng hợp bằng code** (`tools/realcut/music-resort-bien.mjs`: pad hợp âm, piano rải, bass, tiếng gió đón chuyển cảnh),
 không dùng mẫu âm thanh bên ngoài → thuộc Dream Labs, không cần giấy phép. Hợp âm đổi đúng điểm cắt; fade vào 0,262 s, ra 1,11 s, chuẩn hóa -16 LUFS.
 Dựng lại: `node tools/realcut/music-resort-bien.mjs x.wav` → `ffmpeg -i x.wav -t 14.206 -af "afade=t=in:d=0.262,afade=t=out:st=13.096:d=1.11,loudnorm=I=-16:TP=-1.5" -c:a aac $RC_BASE/music/resort-bien.m4a`, rồi `overlays.mjs` + `cut.mjs video-resort-bien` (máy không NVIDIA: `RC_CPU=1`).
+
+## video-fine-dining (thêm 2026-12-02)
+
+Cảnh quay thật từ Pexels (giấy phép Pexels, dùng thương mại miễn phí, không cần ghi công). Không có logo/tên hãng trong khung, không ai nhìn thẳng ống kính.
+Dựng lại: tải nguồn về `<RC_BASE>/src/<mã>.mp4` rồi `RC_BASE=<thư mục> RC_CPU=1 node tools/realcut/fine-dining.mjs` (bỏ `RC_CPU` nếu có GPU NVIDIA).
+
+| Phim | Mã Pexels — link | Độ phân giải nguồn | Tác giả |
+|---|---|---|---|
+| video-fine-dining | [39498949](https://www.pexels.com/video/39498949/) (bếp trưởng bày món bằng nhíp, Oğuzhan Kara) · [34129124](https://www.pexels.com/video/34129124/) (flambé, Evgenij Mikhailov) · [34174981](https://www.pexels.com/video/34174981/) (rót vang đỏ, Evgenij Mikhailov) · [6839675](https://www.pexels.com/video/6839675/) (bàn ăn ánh nến, cottonbro studio) | 3840×2160 / 2160×3840 (6839675: 2160×4096) | như cột mã |
+
+Nhạc nền sm-video-fine-dining: tự tổng hợp bằng code (`tools/realcut/fine-dining-music.py` — piano điện FM, bass tròn, chổi trống, celesta, pad; lounge chậm cung Rê thứ),
+không dùng bản ghi hay mẫu âm thanh của bên thứ ba → Dream Labs giữ toàn quyền, dùng thương mại tự do. Mỗi điểm cắt cảnh là một lần đổi hợp âm; fade 0,262 s vào / 1,11 s ra, chuẩn hóa -16 LUFS.

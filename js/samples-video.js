@@ -127,5 +127,14 @@
     cover: 'img/sm-video-spa.webp', kind: 'video',
     src: 'media/sm-video-spa.mp4?v=r1', poster: 'media/sm-video-spa.webp', ratio: '9:16', duration: 13,
     before: 'img/sm-video-spa-before.webp'
+  },
+  {
+    id: 'video-fine-dining', title: 'Concept Nhà hàng fine dining — Bữa tối chậm', industry: 'Nhà hàng fine dining',
+    desc: 'Reels 9:16 cho nhà hàng fine dining, 14 giây từ cảnh quay 4K thật: bếp trưởng cầm nhíp bày món, từng chi tiết đặt lên đĩa, lửa flambé bùng trên chảo rồi chậm lại nhờ speed ramp, vang đỏ rót chậm, bàn ăn dưới ánh nến. Cắt đúng nhịp nhạc lounge, grade tối ấm như ánh nến, chú thích bốn khoảnh khắc, thẻ kết mời đặt bàn. Cảnh quay thật từ thư viện Pexels; dựng, chỉnh màu, chữ và nhạc nền do Dream Labs làm.',
+    tags: ['Reels 9:16', 'Speed ramp', 'Cắt theo nhịp'],
+    pkg: 'Edit Video — Cao cấp',
+    cover: 'img/sm-video-fine-dining.webp', kind: 'video',
+    src: 'media/sm-video-fine-dining.mp4?v=r1', poster: 'media/sm-video-fine-dining.webp', ratio: '9:16', duration: 14.2,
+    before: 'img/sm-video-fine-dining-before.webp'
   }
 ];
