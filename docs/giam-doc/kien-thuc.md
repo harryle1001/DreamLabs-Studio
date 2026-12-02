@@ -1,6 +1,7 @@
 # Sổ kiến thức — Dream Labs
 
 ## Bài học
+- 2026-12-03: 10 phim mẫu ngành cao cấp làm xong trong 1 ngày bằng cảnh Pexels + nhạc tự tổng hợp → chi phí ngoài ~0; điểm nghẽn không còn là sản xuất mà là bán. Mỗi mẫu mới phải kèm 1 khách đích để gửi, nếu không chỉ là kho (giả thuyết).
 - 2026-11-30 (sửa): Repo DreamLabs-Studio CÔNG KHAI; GitHub Pages phục vụ thẳng `main`, không có Actions/dreamlabs-web (README commit 6fe45b7e). Mọi thứ commit đều lộ → không commit sổ nội bộ, email, khóa.
 - 2026-11-30: Giá VN công khai cho edit video/chatbot gần như không có trên web → so giá phải hỏi trực tiếp đối thủ, đừng tin blog nhà cung cấp.
 

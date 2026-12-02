@@ -2,6 +2,12 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-03 — NGÀY: ĐẠT
+- 12 commit: 10 phim Concept ngành cao cấp (du thuyền, váy cưới, whisky, resort, spa, fine dining, nội thất, xe sang, trà, golf); bỏ tên thương hiệu tự đặt → "Concept <ngành>" (VI/EN/JA, blog).
+- Web 0,5 s. Quét lộ quy tắc thiết kế: chỉ trúng file font nhị phân (giả). Không khóa bí mật.
+- Tên cũ (belmora, calvente…) chỉ còn trong tên file ảnh/video, khách không đọc — chấp nhận.
+- Đề xuất: gom 10 phim thành trang "Video ngành cao cấp" + gói giá riêng; gửi 5 resort/spa.
+
 ## 2026-12-02 — NGÀY: ĐẠT
 - 20 commit: 14 mẫu sản phẩm xoay 360° dựng 3D, render lại bằng GPU (1600px); bỏ cụm từ thiết kế nội bộ khỏi mô tả motion (VI/EN/JA); CLAUDE.md thêm luật cấm lộ.
 - Web 0,5 s. Quét từ khóa thiết kế nội bộ trên main: chỉ còn link Pexels "golden" (ảnh nhẫn vàng) — không lỗi. Không thấy khóa bí mật.
