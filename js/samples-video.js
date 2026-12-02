@@ -154,5 +154,14 @@
     cover: 'img/sm-video-xe-sang.webp', kind: 'video',
     src: 'media/sm-video-xe-sang.mp4?v=r1', poster: 'media/sm-video-xe-sang.webp', ratio: '16:9', duration: 13,
     before: 'img/sm-video-xe-sang-before.webp'
+    },
+  {
+    id: 'video-tra', title: 'Concept Trà cao cấp — Nghệ thuật pha trà', industry: 'Trà cao cấp',
+    desc: 'Video vuông 1:1 cho thương hiệu trà, 12 giây từ một buổi quay thật duy nhất: ấm cổ ngỗng rót nước sôi lên búp trà trong ấm thủy tinh, lọc trà ngâm trong chén men, trà màu hổ phách rót ra chén, cận cảnh dòng trà. Cắt theo nhịp nhạc, speed ramp ở cảnh rót trà, grade ấm, chú thích ngắn, thẻ kết tối giản và nhạc nền nhẹ. Cảnh quay thật từ thư viện Pexels; dựng, chỉnh màu, chữ và nhạc do Dream Labs làm.',
+    tags: ['Video vuông 1:1', 'Cắt theo nhịp', 'Speed ramp'],
+    pkg: 'Edit Video — Chuyên nghiệp',
+    cover: 'img/sm-video-tra.webp', kind: 'video',
+    src: 'media/sm-video-tra.mp4?v=r1', poster: 'media/sm-video-tra.webp', ratio: '1:1', duration: 12,
+    before: 'img/sm-video-tra-before.webp'
   }
 ];

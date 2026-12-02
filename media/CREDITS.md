@@ -112,3 +112,12 @@ làm mờ biển hiệu quán ở nền (13643105), cắt khung chỉ lấy thâ
 Nhạc nền: tự tổng hợp bằng code (Python/numpy: pad Rê thứ, sub-bass, whoosh và boom đúng điểm cắt cảnh, chuông thẻ kết), do Dream Labs làm,
 không dùng mẫu âm thanh của bên thứ ba — toàn quyền dùng thương mại. Fade 0,262 s vào / 1,11 s ra, chuẩn hóa -16 LUFS.
 Bản dựng trên máy cloud: libx264/libx265 thay NVENC; master 4K không lưu trong repo.
+
+## video-tra (thêm 2026-12-02, phiên cloud)
+
+| Phim | Mã Pexels — link | Độ phân giải nguồn | Tác giả |
+|---|---|---|---|
+| video-tra | [8295360](https://www.pexels.com/video/8295360/) · [8296123](https://www.pexels.com/video/8296123/) · [8298059](https://www.pexels.com/video/8298059/) · [8296117](https://www.pexels.com/video/8296117/) (cùng một buổi quay) | 2160×3840, cắt vuông 1:1 | Anna Pou (Pexels) |
+
+Giấy phép Pexels. Thương hiệu trong phim chỉ ghi "Concept · Trà cao cấp". Dựng: `RC_BASE=<thư mục> node tools/realcut/tra.mjs` (ffmpeg CPU), master 4K lưu ngoài repo.
+Nhạc nền sm-video-tra: tự tổng hợp bằng code trong `tools/realcut/tra.mjs` (pad Rê trưởng + gảy dây ngũ cung, nhấn đúng điểm cắt), không dùng mẫu âm thanh bên ngoài, Dream Labs giữ toàn quyền. Fade 0,262 s vào / 1,11 s ra, chuẩn hóa -16 LUFS.
