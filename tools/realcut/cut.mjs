@@ -45,6 +45,8 @@ function shotFilter(f, s, D, grade = true) {
   return [
     'setpts=PTS-STARTPTS', `crop=${cw}:${ch}:${cx}:${cy}`,
     ...(s.ramp ? ['minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1', `setpts='if(lt(T,${s.ramp}),T/1.618,${s.ramp}/1.618+(T-${s.ramp})*2)/TB'`] : []),
+    // rampK: [k, R] → R giây nguồn đầu chạy nhanh ×k rồi về tốc độ thật (video-resort-bien)
+    ...(s.rampK ? [`setpts='(if(lt(T,${s.rampK[1]}),T/${s.rampK[0]},${r3(s.rampK[1] / s.rampK[0])}+(T-${s.rampK[1]})))/TB'`] : []),
     `fps=${FPS}`,
     `scale=w='2*trunc(${W}*${z}/2)':h='2*trunc(${H}*${z}/2)':eval=frame:flags=lanczos`,
     `crop=${W}:${H}:'${xs}':'(ih-${H})/2'`,
@@ -54,7 +56,7 @@ function shotFilter(f, s, D, grade = true) {
 
 function renderShot(name, f, i) {
   const s = f.shots[i], D = s.d, ov = `${WORK}/${name}/ov`, out = `${WORK}/${name}/seg${i}.mp4`;
-  const need = s.ramp ? s.ramp + (D - s.ramp / 1.618) / 2 : D; // giây nguồn cần cho D giây ra
+  const need = s.ramp ? s.ramp + (D - s.ramp / 1.618) / 2 : s.rampK ? D + s.rampK[1] * (1 - 1 / s.rampK[0]) : D; // giây nguồn cần cho D giây ra
   const inputs = ['-ss', String(s.ss), '-t', String(r3(need + 0.5)), '-i', `${SRC}/${s.id}.mp4`];
   const lay = [];
   lay.push({ file: 'hdr.png', fin: i === 0 ? [0.262, 0.686] : null, fout: null, slide: 0 });

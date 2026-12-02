@@ -95,4 +95,16 @@ export const FILMS = {
       { id: 5104031, ss: 6.4, d: S, mv: 'in', cap: ['03 — Nhẫn cưới', 'Cho một lời hẹn trọn đời.'] },
     ],
   },
+  'video-resort-bien': { // không đặt tên hãng: chỉ "Concept · Resort biển"
+    W: 1920, H: 1080, brand: 'Concept', line: 'Resort biển', music: 'resort-bien',
+    title: { eyebrow: 'Concept · Resort biển', name: 'Sáng trên biển', sub: 'Một ngày bắt đầu từ mặt nước.' },
+    end: { name: 'Resort biển', sub: 'Concept · Đặt phòng mùa nắng' },
+    shots: [
+      { id: 4387815, ss: 1, d: T, mv: 'in', rampK: [1.618, 2.618] },
+      { id: 4022224, ss: 26, d: S, mv: 'in', cap: ['01 — Hồ bơi vô cực', 'Mặt nước tràn ra phía biển.'] },
+      { id: 10975123, ss: 6, d: S, mv: 'out', cap: ['02 — Villa', 'Hồ riêng giữa vườn nhiệt đới.'] },
+      { id: 1893746, ss: 9, d: 1.618, mv: 'in', rampK: [2.618, 1.618] },
+      { id: 9717139, ss: 3, d: S, mv: 'in', cap: ['03 — Hoàng hôn', 'Ngắm nắng tắt bên mép sóng.'] },
+    ],
+  },
 };

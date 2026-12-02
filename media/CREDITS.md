@@ -58,3 +58,17 @@ Dựng lại: tải nguồn về `<RC_BASE>/src/<mã>.mp4` rồi `RC_BASE=<thư 
 
 Nhạc nền sm-video-whisky: tự tổng hợp bằng code (`tools/realcut/whisky-music.mjs` — piano điện, contrabass, chổi trống, pad; lounge jazz chậm cung Rê thứ),
 không dùng bản ghi hay mẫu âm thanh của bên thứ ba → Dream Labs giữ toàn quyền, dùng thương mại tự do. Ô nhịp khớp điểm cắt cảnh; fade 0,262 s vào / 1,11 s ra, chuẩn hóa -16 LUFS.
+
+
+## video-resort-bien (thêm 2026-12-02, dựng ở phiên cloud)
+
+| Phim | Mã Pexels — link | Độ phân giải nguồn | Tác giả |
+|---|---|---|---|
+| video-resort-bien | [4387815](https://www.pexels.com/video/4387815/) (flycam bờ biển, Tom Fisk) · [4022224](https://www.pexels.com/video/4022224/) (resort hồ bơi vô cực, Shiyaz) · [10975123](https://www.pexels.com/video/10975123/) (villa có hồ) · [1893746](https://www.pexels.com/video/1893746/) (sóng vỗ bờ) · [9717139](https://www.pexels.com/video/9717139/) (hoàng hôn, Taryn Elliott) | 3840×2160 | cộng tác viên Pexels |
+
+Giấy phép Pexels (https://www.pexels.com/license/). Không có logo/tên hãng thật hay người nhìn thẳng ống kính trong khung.
+Thương hiệu trong phim chỉ ghi "Concept · Resort biển" (không đặt tên hãng). Chưa có clip ly cocktail 4K ngang phù hợp trên Pexels nên cảnh cuối là hoàng hôn trên biển.
+
+Nhạc nền: **tự tổng hợp bằng code** (`tools/realcut/music-resort-bien.mjs`: pad hợp âm, piano rải, bass, tiếng gió đón chuyển cảnh),
+không dùng mẫu âm thanh bên ngoài → thuộc Dream Labs, không cần giấy phép. Hợp âm đổi đúng điểm cắt; fade vào 0,262 s, ra 1,11 s, chuẩn hóa -16 LUFS.
+Dựng lại: `node tools/realcut/music-resort-bien.mjs x.wav` → `ffmpeg -i x.wav -t 14.206 -af "afade=t=in:d=0.262,afade=t=out:st=13.096:d=1.11,loudnorm=I=-16:TP=-1.5" -c:a aac $RC_BASE/music/resort-bien.m4a`, rồi `overlays.mjs` + `cut.mjs video-resort-bien` (máy không NVIDIA: `RC_CPU=1`).

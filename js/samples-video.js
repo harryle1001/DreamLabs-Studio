@@ -109,5 +109,14 @@
     cover: 'img/sm-video-whisky.webp', kind: 'video',
     src: 'media/sm-video-whisky.mp4?v=r1', poster: 'media/sm-video-whisky.webp', ratio: '9:16', duration: 13,
     before: 'img/sm-video-whisky-before.webp'
+  },
+  {
+    id: 'video-resort-bien', title: 'Concept Resort biển — Sáng trên biển', industry: 'Du lịch nghỉ dưỡng',
+    desc: 'Video resort biển 14 giây từ cảnh quay 4K thật, có nhạc nền: flycam bờ biển lúc rạng đông, hồ bơi vô cực sát bãi cát, villa có hồ riêng giữa vườn nhiệt đới, sóng vỗ bờ, hoàng hôn trên biển. Cắt đúng nhịp nhạc, speed ramp ở cảnh flycam và cảnh sóng, máy đẩy chậm, chú thích từng khoảnh khắc, grade ấm sang trọng, thẻ kết mời đặt phòng. Cảnh quay thật từ thư viện Pexels; dựng, chỉnh màu, chữ và nhạc do Dream Labs làm.',
+    tags: ['Video nghỉ dưỡng', 'Speed ramp', 'Flycam'],
+    pkg: 'Edit Video — Cao cấp',
+    cover: 'img/sm-video-resort-bien.webp', kind: 'video',
+    src: 'media/sm-video-resort-bien.mp4?v=r1', poster: 'media/sm-video-resort-bien.webp', ratio: '16:9', duration: 14,
+    before: 'img/sm-video-resort-bien-before.webp'
   }
 ];
