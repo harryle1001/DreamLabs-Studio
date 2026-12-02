@@ -1,87 +1,87 @@
 /* Phòng mẫu — Edit Video. Cảnh quay thật từ thư viện Pexels (nguồn ở tools/reel3/CREDITS.md), qua lớp dựng của Dream Labs (tools/reel3/films/video-*.js):
    cắt cảnh theo nhịp, speed ramp, chuyển cảnh, color grading, phụ đề và đồ họa. `before` là cùng khung hình với `poster` ở dạng màu phẳng (log),
-   chưa có đồ họa, để khung phòng mẫu làm thanh so sánh trước/sau. Ba phim suongmoc, hienlam, merandis dựng bằng ffmpeg từ cảnh quay 4K (tools/realcut/, nguồn ở media/CREDITS.md). Thương hiệu đều là concept của Dream Labs. */
+   chưa có đồ họa, để khung phòng mẫu làm thanh so sánh trước/sau. Ba phim suongmoc, hienlam, merandis dựng bằng ffmpeg từ cảnh quay 4K (tools/realcut/, nguồn ở media/CREDITS.md). Không dùng tên thương hiệu: mẫu đặt tên "Concept <ngành> — <tên phim>", chữ trong khung hình là CONCEPT + ngành. */
 (window.DL_SAMPLES = window.DL_SAMPLES || {}).video = [
   {
-    id: 'video-lamky', title: 'Lam Kỳ — Trầm Sương', industry: 'Nước hoa',
+    id: 'video-lamky', title: 'Concept Nước hoa — Trầm Sương', industry: 'Nước hoa',
     desc: 'Reels 9:16 giới thiệu nước hoa từ cảnh quay thật, xem không cần bật tiếng: phụ đề động bật từng từ, năm cảnh cắt theo nhịp, speed ramp ở cận cảnh, whip-pan và flash chuyển cảnh, grade teal – cam, thẻ kết có ngày mở bán. Cảnh quay từ thư viện Pexels; dựng, chỉnh màu và đồ họa do Dream Labs làm.',
     tags: ['Reels 9:16', 'Phụ đề động', 'Color grading'],
     pkg: 'Edit Video — Chuyên nghiệp',
-    cover: 'img/sm-video-lamky.webp', kind: 'video',
-    src: 'media/sm-video-lamky.mp4?v=r1', poster: 'media/sm-video-lamky.webp', ratio: '9:16', duration: 8,
-    before: 'img/sm-video-lamky-before.webp'
+    cover: 'img/sm-video-lamky.webp?v=c2', kind: 'video',
+    src: 'media/sm-video-lamky.mp4?v=c2', poster: 'media/sm-video-lamky.webp?v=c2', ratio: '9:16', duration: 8,
+    before: 'img/sm-video-lamky-before.webp?v=c2'
   },
   {
-    id: 'video-belmora', title: 'Belmora — Sienna', industry: 'Túi xách',
-    desc: 'TVC 16:9 cho túi da, bản cắt 8 giây từ cảnh quay thật ở xưởng: trải da, cắt, khâu chỉ sáp, miết cạnh, cài khóa đồng rồi tới chiếc túi hoàn thiện; lower-third từng công đoạn, whip-pan, tiêu đề hiện từng chữ, khung letterbox, grade ấm kiểu nắng chiều và thẻ thương hiệu kết phim. Cảnh quay từ thư viện Pexels; dựng, chỉnh màu và đồ họa do Dream Labs làm.',
+    id: 'video-belmora', title: 'Concept Túi xách — Sienna', industry: 'Túi xách',
+    desc: 'TVC 16:9 cho túi da, bản cắt 8 giây từ cảnh quay thật ở xưởng: trải da, cắt, khâu chỉ sáp, miết cạnh, cài khóa đồng rồi tới chiếc túi hoàn thiện; lower-third từng công đoạn, whip-pan, tiêu đề hiện từng chữ, khung letterbox, grade ấm kiểu nắng chiều và thẻ CONCEPT kết phim. Cảnh quay từ thư viện Pexels; dựng, chỉnh màu và đồ họa do Dream Labs làm.',
     tags: ['TVC 16:9', 'Chuyển cảnh', 'Color grading'],
     pkg: 'Edit Video — Cao cấp',
-    cover: 'img/sm-video-belmora.webp', kind: 'video',
-    src: 'media/sm-video-belmora.mp4?v=r1', poster: 'media/sm-video-belmora.webp', ratio: '16:9', duration: 8,
-    before: 'img/sm-video-belmora-before.webp'
+    cover: 'img/sm-video-belmora.webp?v=c2', kind: 'video',
+    src: 'media/sm-video-belmora.mp4?v=c2', poster: 'media/sm-video-belmora.webp?v=c2', ratio: '16:9', duration: 8,
+    before: 'img/sm-video-belmora-before.webp?v=c2'
   },
   {
-    id: 'video-nere', title: 'Nère — Lookbook Thu Đông', industry: 'Giày',
+    id: 'video-nere', title: 'Concept Giày — Lookbook Thu Đông', industry: 'Giày',
     desc: 'Video lookbook dọc 8 giây từ cảnh quay thật 50 khung/giây: người mẫu đi bốt cao cổ giữa công viên mùa thu, speed ramp nhanh – chậm – nhanh, slow-motion bước chân, cận cảnh, thanh tốc độ chạy theo, khung chữ và thẻ kết. Cảnh quay từ thư viện Pexels; dựng, chỉnh màu và đồ họa do Dream Labs làm.',
     tags: ['Lookbook 9:16', 'Speed ramp', 'Slow-motion'],
     pkg: 'Edit Video — Chuyên nghiệp',
-    cover: 'img/sm-video-nere.webp', kind: 'video',
-    src: 'media/sm-video-nere.mp4?v=r1', poster: 'media/sm-video-nere.webp', ratio: '9:16', duration: 8,
-    before: 'img/sm-video-nere-before.webp'
+    cover: 'img/sm-video-nere.webp?v=c2', kind: 'video',
+    src: 'media/sm-video-nere.mp4?v=c2', poster: 'media/sm-video-nere.webp?v=c2', ratio: '9:16', duration: 8,
+    before: 'img/sm-video-nere-before.webp?v=c2'
   },
   {
-    id: 'video-halden', title: 'Halden — Unboxing Réserve 39', industry: 'Đồng hồ',
+    id: 'video-halden', title: 'Concept Đồng hồ — Unboxing', industry: 'Đồng hồ',
     desc: 'Video unboxing vuông 7,5 giây từ cảnh quay thật: hộp gỗ mở nắp với speed ramp chậm dần, đồng hồ lên tay, cận cảnh mặt số và dây da, phụ đề động có ô nhấn từng từ, thanh tiến trình bốn bước, flash theo nhịp và thẻ kết. Cảnh quay từ thư viện Pexels; dựng, chỉnh màu và đồ họa do Dream Labs làm.',
     tags: ['Unboxing 1:1', 'Phụ đề động', 'Speed ramp'],
     pkg: 'Edit Video — Chuyên nghiệp',
-    cover: 'img/sm-video-halden.webp', kind: 'video',
-    src: 'media/sm-video-halden.mp4?v=r1', poster: 'media/sm-video-halden.webp', ratio: '1:1', duration: 7.5,
-    before: 'img/sm-video-halden-before.webp'
+    cover: 'img/sm-video-halden.webp?v=c2', kind: 'video',
+    src: 'media/sm-video-halden.mp4?v=c2', poster: 'media/sm-video-halden.webp?v=c2', ratio: '1:1', duration: 7.5,
+    before: 'img/sm-video-halden-before.webp?v=c2'
   },
   {
-    id: 'video-vandinh', title: 'Vân Đỉnh — Penthouse 68', industry: 'Bất động sản',
+    id: 'video-vandinh', title: 'Concept Bất động sản — Penthouse 68', industry: 'Bất động sản',
     desc: 'Video tour căn hộ 9 giây từ cảnh quay gimbal thật: máy trượt qua bếp mở, phòng khách, bàn tiệc, hiên, phòng ngủ rồi ra tầm nhìn thành phố lúc chạng vạng; whip-pan nối cảnh, lower-third từng khu, thanh hành trình sáu chặng, grade teal – cam. Cảnh quay từ thư viện Pexels; dựng, chỉnh màu và đồ họa do Dream Labs làm.',
     tags: ['Tour bất động sản', 'Lower-third', 'Color grading'],
     pkg: 'Edit Video — Cao cấp',
-    cover: 'img/sm-video-vandinh.webp', kind: 'video',
-    src: 'media/sm-video-vandinh.mp4?v=r1', poster: 'media/sm-video-vandinh.webp', ratio: '16:9', duration: 9,
-    before: 'img/sm-video-vandinh-before.webp'
+    cover: 'img/sm-video-vandinh.webp?v=c2', kind: 'video',
+    src: 'media/sm-video-vandinh.mp4?v=c2', poster: 'media/sm-video-vandinh.webp?v=c2', ratio: '16:9', duration: 9,
+    before: 'img/sm-video-vandinh-before.webp?v=c2'
   },
   {
-    id: 'video-serac', title: 'Maison Sérac — Đêm ra mắt', industry: 'Rượu & ẩm thực',
+    id: 'video-serac', title: 'Concept Rượu & ẩm thực — Đêm ra mắt', industry: 'Rượu & ẩm thực',
     desc: 'Recap sự kiện 8 giây từ cảnh quay thật: bảy nhát cắt theo nhịp, slow-motion khoảnh khắc chạm ly và pháo giấy, flash chuyển cảnh, lower-third theo mốc giờ, khung letterbox, grade xanh – vàng điện ảnh và logo kết. Cảnh quay từ thư viện Pexels; dựng, chỉnh màu và đồ họa do Dream Labs làm.',
     tags: ['Recap sự kiện', 'Cắt theo nhịp', 'Lower-third'],
     pkg: 'Edit Video — Chuyên nghiệp',
-    cover: 'img/sm-video-serac.webp', kind: 'video',
-    src: 'media/sm-video-serac.mp4?v=r1', poster: 'media/sm-video-serac.webp', ratio: '16:9', duration: 8,
-    before: 'img/sm-video-serac-before.webp'
+    cover: 'img/sm-video-serac.webp?v=c2', kind: 'video',
+    src: 'media/sm-video-serac.mp4?v=c2', poster: 'media/sm-video-serac.webp?v=c2', ratio: '16:9', duration: 8,
+    before: 'img/sm-video-serac-before.webp?v=c2'
   },
   {
-    id: 'video-suongmoc', title: 'Sương Mộc — Cà phê pha tay', industry: 'Cà phê',
+    id: 'video-suongmoc', title: 'Concept Cà phê — Pha tay', industry: 'Cà phê',
     desc: 'Reels 9:16 cho quán cà phê, 13 giây từ cảnh quay thật: phễu sứ, ấm cổ ngỗng rót vòng đầu, bình Chemex chờ chiết, phễu đỏ rót nước cuối. Cắt theo nhịp, chú thích theo mốc giờ buổi sáng, grade ấm, thẻ kết có giờ mở cửa. Cảnh quay thật từ thư viện Pexels; dựng, chỉnh màu và chữ do Dream Labs làm.',
     tags: ['Reels 9:16', 'Cắt theo nhịp', 'Color grading'],
     pkg: 'Edit Video — Chuyên nghiệp',
-    cover: 'img/sm-video-suongmoc.webp', kind: 'video',
-    src: 'media/sm-video-suongmoc.mp4?v=rc1', poster: 'media/sm-video-suongmoc.webp', ratio: '9:16', duration: 13,
-    before: 'img/sm-video-suongmoc-before.webp'
+    cover: 'img/sm-video-suongmoc.webp?v=c2', kind: 'video',
+    src: 'media/sm-video-suongmoc.mp4?v=c2', poster: 'media/sm-video-suongmoc.webp?v=c2', ratio: '9:16', duration: 13,
+    before: 'img/sm-video-suongmoc-before.webp?v=c2'
   },
   {
-    id: 'video-hienlam', title: 'Hiên Lam — Retreat', industry: 'Du lịch nghỉ dưỡng',
+    id: 'video-hienlam', title: 'Concept Nghỉ dưỡng — Retreat', industry: 'Du lịch nghỉ dưỡng',
     desc: 'Video giới thiệu khu nghỉ dưỡng 13 giây từ cảnh quay thật: flycam hồ bơi giữa rừng nhiệt đới, hồ bơi dưới hàng dừa, mặt hồ buổi sớm, góc hồ lúc chiều. Máy trượt ngang và đẩy chậm, chú thích từng khoảnh khắc, grade linen ấm thay cho màu gốc gắt, thẻ kết mời đặt phòng. Cảnh quay thật từ thư viện Pexels; dựng, chỉnh màu và chữ do Dream Labs làm.',
     tags: ['Video nghỉ dưỡng', 'Color grading', 'Flycam'],
     pkg: 'Edit Video — Cao cấp',
-    cover: 'img/sm-video-hienlam.webp', kind: 'video',
-    src: 'media/sm-video-hienlam.mp4?v=rc1', poster: 'media/sm-video-hienlam.webp', ratio: '16:9', duration: 13,
-    before: 'img/sm-video-hienlam-before.webp'
+    cover: 'img/sm-video-hienlam.webp?v=c2', kind: 'video',
+    src: 'media/sm-video-hienlam.mp4?v=c2', poster: 'media/sm-video-hienlam.webp?v=c2', ratio: '16:9', duration: 13,
+    before: 'img/sm-video-hienlam-before.webp?v=c2'
   },
   {
-    id: 'video-merandis', title: 'Clos Mérandis — Cuvée 09', industry: 'Rượu & ẩm thực',
+    id: 'video-merandis', title: 'Concept Rượu vang — Cuvée 09', industry: 'Rượu & ẩm thực',
     desc: 'Video rượu vang 13 giây từ cảnh quay thật trong studio: ly vang dưới đèn ấm, dòng rượu rót trên nền xanh, góc nhìn từ trên xuống, ly đầy trên nền trắng. Bốn nền màu khác nhau được grade về một tông ấm thống nhất, chú thích ba nốt nếm, thẻ kết mời thử rượu. Cảnh quay thật từ thư viện Pexels; dựng, chỉnh màu và chữ do Dream Labs làm.',
     tags: ['Phim sản phẩm', 'Color grading', 'Đồng bộ màu'],
     pkg: 'Edit Video — Chuyên nghiệp',
-    cover: 'img/sm-video-merandis.webp', kind: 'video',
-    src: 'media/sm-video-merandis.mp4?v=rc1', poster: 'media/sm-video-merandis.webp', ratio: '16:9', duration: 13,
-    before: 'img/sm-video-merandis-before.webp'
+    cover: 'img/sm-video-merandis.webp?v=c2', kind: 'video',
+    src: 'media/sm-video-merandis.mp4?v=c2', poster: 'media/sm-video-merandis.webp?v=c2', ratio: '16:9', duration: 13,
+    before: 'img/sm-video-merandis-before.webp?v=c2'
   },
   {
     id: 'video-du-thuyen', title: 'Concept Du thuyền — Hoàng hôn trên vịnh', industry: 'Du thuyền',

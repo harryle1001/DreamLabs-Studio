@@ -1,7 +1,7 @@
 # Nguồn ảnh / cảnh quay của 12 phim mẫu (nội bộ)
 
 Tất cả lấy từ Pexels, giấy phép Pexels (https://www.pexels.com/license/): dùng thương mại được, không bắt buộc ghi công.
-Ảnh: `https://www.pexels.com/photo/<id>/` · Video: `https://www.pexels.com/video/<id>/`. Tên thương hiệu trong phim là concept của Dream Labs.
+Ảnh: `https://www.pexels.com/photo/<id>/` · Video: `https://www.pexels.com/video/<id>/`. Phim không dùng tên thương hiệu: chữ trong khung hình là CONCEPT + ngành.
 Clip có logo / tên hãng thật đã bị loại (ví dụ clip hộp đồng hồ có logo trên nắp hộp và mặt số); không có tên hãng thật nào xuất hiện trong phim.
 Tác giả video: trang video Pexels không đọc được tự động trong phiên dựng nên ghi "cộng tác viên Pexels" kèm mã clip; ảnh ghi theo tên trên trang.
 Dựng lại: tải nguồn về `<thư mục>/srcB|srcC/<phim>/<id>.mp4|jpg`, chạy `python3 tools/reel3/prep.py <thư mục>` rồi `node tools/reel3/render.js <tên phim>`; nhạc nền: `tools/music/`.

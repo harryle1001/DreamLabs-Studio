@@ -5,7 +5,7 @@
      bước = 1 : chụp đủ khung -> media/sm-<tên>.mp4 (H.264 yuv420p, faststart, ≤ MAXKB) + media/sm-<tên>.webp (poster)
                 + img/sm-<tên>.webp (ảnh bìa 1280×791) + với video-*: img/sm-<tên>-before.webp (cùng khung poster, bản ?raw)
    Nguồn ảnh/clip gốc nằm ở tools/reel3/_assets (không commit; danh sách ở tools/reel3/CREDITS.md, dựng lại bằng prep.py).
-   Biến môi trường: PORT, SCR (thư mục tạm chứa khung hình), CRF, MAXKB, REUSE=1 (chỉ xuất lại poster / ảnh bìa / before từ khung đã chụp) */
+   Biến môi trường: R3_CPU=1 (máy không NVENC → libx264), PORT, SCR (thư mục tạm chứa khung hình), CRF, MAXKB, REUSE=1 (chỉ xuất lại poster / ảnh bìa / before từ khung đã chụp) */
 const {chromium}=require('playwright'),{execFileSync}=require('child_process'),fs=require('fs'),path=require('path'),os=require('os');
 const [name,stepArg='1']=process.argv.slice(2),step=+stepArg||1;
 if(!name){console.error('thiếu tên phim');process.exit(1)}
@@ -31,7 +31,7 @@ const kb=f=>fs.statSync(f).size/1024,pad=n=>String(n).padStart(4,'0');
   if(step>1){const cols=info.W>info.H?4:info.W===info.H?6:8,cw=info.W>info.H?480:info.W===info.H?300:220,out=path.join(shots,name+'-sheet.jpg');
     ff(['-framerate','1','-i',path.join(dir,'f%04d.png'),'-vf',`scale=${cw}:-1,tile=${cols}x${Math.ceil(n/cols)}:padding=4:color=0x333333`,'-frames:v','1','-q:v','3',out]);console.log('sheet',out);await b.close();return}
   const out=path.join(ROOT,'media',`sm-${name}.mp4`);let crf=+process.env.CRF||20;
-  if(!REUSE)for(;;crf++){ff(['-framerate',String(info.fps),'-i',path.join(dir,'f%04d.png'),'-c:v','h264_nvenc','-profile:v','high','-pix_fmt','yuv420p','-cq',String(crf,'-b:v','0'),'-preset','p7','-movflags','+faststart','-an',out]);
+  if(!REUSE)for(;;crf++){ff(['-framerate',String(info.fps),'-i',path.join(dir,'f%04d.png'),...(process.env.R3_CPU?['-c:v','libx264','-preset','slow','-crf',String(crf)]:['-c:v','h264_nvenc','-cq',String(crf),'-b:v','0','-preset','p7']),'-profile:v','high','-pix_fmt','yuv420p','-movflags','+faststart','-an',out]);
     if(kb(out)<=MAXKB||crf>=34)break;crf+=Math.max(0,Math.ceil(6*Math.log2(kb(out)/MAXKB))-1)}
   const pf=Math.min(info.frames-1,Math.round(info.poster*info.fps)),pPng=path.join(dir,`f${pad(pf)}.png`),poster=path.join(ROOT,'media',`sm-${name}.webp`);
   ff(['-i',pPng,'-c:v','libwebp','-quality','82','-compression_level','6',poster]);

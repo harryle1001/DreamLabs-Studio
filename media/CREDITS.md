@@ -2,7 +2,7 @@
 
 Các phim dưới đây dựng từ cảnh quay **thật** (không có cảnh CG/AI) tải từ Pexels, giấy phép Pexels
 (https://www.pexels.com/license/): dùng thương mại và chỉnh sửa được, không bắt buộc ghi công. Ghi lại để tra nguồn.
-Tên thương hiệu trong phim (Ophélise, Clémora, Hiên Mộc, Lysève, Sương Mộc, Hiên Lam, Clos Mérandis) là concept do Dream Labs đặt.
+Phim không dùng tên thương hiệu: chữ trong khung hình là CONCEPT + ngành (đổi ngày 02/12; bản dựng lại tải lại nguồn theo mã Pexels bên dưới).
 Không clip nào có logo hay tên hãng thật trong khung hình (đã loại các clip đồng hồ có logo hãng).
 
 Tác giả: trang video Pexels chặn truy cập tự động (Cloudflare) trong phiên dựng nên ghi "cộng tác viên Pexels" kèm mã clip;

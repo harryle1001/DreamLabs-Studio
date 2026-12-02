@@ -1,4 +1,4 @@
-/* Maison Sérac — Đêm ra mắt · recap sự kiện 16:9, 8 giây. Cảnh quay thật (Pexels); dựng: cắt theo nhịp, flash, slow-motion khoảnh khắc chạm ly và pháo giấy, lower-third theo mốc giờ, grade xanh – vàng, logo kết. */
+/* Concept Rượu & ẩm thực — Đêm ra mắt · recap sự kiện 16:9, 8 giây. Cảnh quay thật (Pexels); dựng: cắt theo nhịp, flash, slow-motion khoảnh khắc chạm ly và pháo giấy, lower-third theo mốc giờ, grade xanh – vàng, logo kết. */
 R3.film({W:1920,H:1080,dur:8,poster:2.9,
   grade:{filter:'contrast(1.16) saturate(1.2) brightness(.97)',tint:['#0a1e3a','#ffcf7a'],tintA:.46,vig:.45,grain:.07},
   shots:[
@@ -16,7 +16,7 @@ R3.film({W:1920,H:1080,dur:8,poster:2.9,
       .end{inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(6,12,26,.5)}
       .end h1{font:500 140px/1 "Playfair Display",serif;letter-spacing:.22em;text-transform:uppercase}.end small{font-size:20px;letter-spacing:.5em;text-transform:uppercase;color:#f4d59a;margin-bottom:22px}.end p{margin-top:26px;font:italic 400 40px "Playfair Display",serif}`;document.head.appendChild(css);
     R.letterbox(84);
-    R.show(tl,R.el(g,'hd sh','<span>Maison Sérac</span><span>Đêm ra mắt · Concept</span>'),.2,6.6,{y:-10});
+    R.show(tl,R.el(g,'hd sh','<span>Concept</span><span>Rượu &amp; ẩm thực · Đêm ra mắt</span>'),.2,6.6,{y:-10});
     [[.2,1.95,'19:30','Ly đã sẵn trên quầy'],[2.1,3.35,'20:15','Chạm ly'],[3.5,4.15,'20:40','Quầy bar kín chỗ'],[4.35,5.75,'21:00','Pháo giấy bung'],[5.9,6.65,'22:10','Và một đêm để nhớ']].forEach(([a,b,h,t])=>R.show(tl,R.el(g,'l3 sh','<small>'+h+'</small><span>'+t+'</span>'),a,b,{x:-36},{d:.35,dOut:.16}));
-    const e=R.el(g,'end sh','<small>Maison</small><h1>Sérac</h1><p>Cảm ơn đã đến.</p>');R.show(tl,e,6.85,null,{},{d:.45});tl.from(e.children,{y:30,autoAlpha:0,stagger:.13,duration:.55,ease:'power3.out'},6.9);
+    const e=R.el(g,'end sh','<small>Concept</small><h1>Ra mắt</h1><p>Cảm ơn đã đến.</p>');R.show(tl,e,6.85,null,{},{d:.45});tl.from(e.children,{y:30,autoAlpha:0,stagger:.13,duration:.55,ease:'power3.out'},6.9);
   }});

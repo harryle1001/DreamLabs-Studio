@@ -13,7 +13,7 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '../..');
 const BASE = process.env.RC_BASE || 'D:/ai-cache/dreamlabs-video';
 const SRC = `${BASE}/src`, WORK = `${BASE}/work`, OUT = `${BASE}/out`;
-const FPS = 30, K = 2; // ×2: thiết kế 1920 → master 3840
+const FPS = 30, K = +(process.env.RC_K || 2); // ×2: thiết kế 1920 → master 3840 (RC_K=1: master 1080p cho máy không GPU)
 const MAXMB = 6;
 /* RC_CPU=1: máy không có GPU (phiên cloud) → libx264/libx265 thay NVENC */
 const CPU = !!process.env.RC_CPU;

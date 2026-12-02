@@ -3,7 +3,7 @@
 (window.DL_SAMPLES = window.DL_SAMPLES || {}).product = [
  {
   id: 'product-khue-lam',
-  title: 'Khuê Lam — Nước hoa hổ phách',
+  title: 'Concept Nước hoa — Chai hổ phách',
   industry: 'Nước hoa',
   desc: 'Chai nước hoa thủy tinh khối đáy dày, nước màu hổ phách, nắp trụ thép bóng, ống hút trong. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với softbox, nền liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Hai ảnh chụp thật từ thư viện Pexels ở hàng ảnh phụ.',
   tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
@@ -18,7 +18,7 @@
  },
  {
   id: 'product-tinh-van',
-  title: 'Tịnh Vân — Túi vòm da vân',
+  title: 'Concept Túi xách — Túi vòm da vân',
   industry: 'Túi xách',
   desc: 'Túi xách dáng vòm bằng da dập vân sóng ngang, hai quai tròn gắn khoen vàng, khóa kéo mạ vàng chạy qua đỉnh. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với softbox, phông liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Năm ảnh chụp thật (bản đen và bản đỏ rượu vang) từ thư viện Pexels ở hàng ảnh phụ.',
   tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
@@ -36,7 +36,7 @@
  },
  {
   id: 'product-vu-hac',
-  title: 'Vũ Hạc — Giày slingback da bò',
+  title: 'Concept Giày — Slingback da bò',
   industry: 'Giày',
   desc: 'Đôi giày slingback mũi vuông, gót khối, quai sau gót mảnh có khóa cài vàng, da màu nâu bò, lót da sáng màu. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với softbox, phông liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Năm ảnh chụp thật từ thư viện Pexels ở hàng ảnh phụ.',
   tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
@@ -54,7 +54,7 @@
  },
  {
   id: 'product-thien-truc',
-  title: 'Thiên Trục — Đồng hồ dây da',
+  title: 'Concept Đồng hồ — Dây da',
   industry: 'Đồng hồ',
   desc: 'Đồng hồ vỏ thép mỏng, mặt số trắng tối giản, dây da nâu. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với softbox, nền liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Ba ảnh chụp thật từ thư viện Pexels ở hàng ảnh phụ.',
   tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
@@ -70,7 +70,7 @@
  },
  {
   id: 'product-anh-trieu',
-  title: 'Ánh Triêu — Nhẫn vàng hồng',
+  title: 'Concept Trang sức — Nhẫn vàng hồng',
   industry: 'Trang sức',
   desc: 'Nhẫn vàng hồng đai mài giác, ổ sáu chấu giữ viên kim cương giác tròn, đứng trên nền xám dưới nắng xiên qua rèm. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với nắng, softbox và bóng sắc như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Ba ảnh chụp thật (nhẫn chủ, nhẫn halo, cặp nhẫn cưới) từ thư viện Pexels ở hàng ảnh phụ.',
   tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
@@ -86,7 +86,7 @@
  },
  {
   id: 'product-van-son',
-  title: 'Vân Sơn — Bình decanter pha lê',
+  title: 'Concept Rượu & ẩm thực — Decanter pha lê',
   industry: 'Rượu & ẩm thực',
   desc: 'Bình decanter pha lê vuông đáy dày, không nhãn, rượu màu hổ phách, đặt trên bệ đá granite đen, nền đen. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với softbox, nền liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Năm ảnh chụp thật từ thư viện Pexels ở hàng ảnh phụ.',
   tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
@@ -102,7 +102,7 @@
  },
  {
   id: 'product-tinh-da',
-  title: 'Tĩnh Dạ — Nến thơm cốc xanh',
+  title: 'Concept Nến thơm — Cốc xanh',
   industry: 'Khác',
   desc: 'Nến thơm trong cốc thủy tinh xanh rêu, nắp gỗ óc chó, nhãn giấy ghi CONCEPT, đế đá cẩm thạch xanh. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với softbox, nền liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Bốn ảnh chụp thật từ thư viện Pexels ở hàng ảnh phụ.',
   tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
@@ -119,7 +119,7 @@
  },
  {
   id: 'product-bach-lien',
-  title: 'Bạch Liên Privé — Bộ dưỡng da',
+  title: 'Concept Mỹ phẩm — Bộ dưỡng da',
   industry: 'Khác',
   desc: 'Bộ chai vòi nhấn vuông nhựa trắng mờ, hai cỡ, đặt cùng khối đá xám rỗ và hộp giấy; bao bì để trống, chỉ in chữ concept nhỏ. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với softbox, phông liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Năm ảnh chụp thật từ thư viện Pexels ở hàng ảnh phụ.',
   tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
@@ -161,7 +161,7 @@
  },
  {
   id: 'product-real-perfume-pink',
-  title: 'Hồng Sương — Nước hoa chai mài giác',
+  title: 'Concept Nước hoa — Chai mài giác',
   industry: 'Nước hoa',
   desc: 'Chai nước hoa thủy tinh mài giác, nước màu hồng đào, vòng cổ thép khía và đầu xịt kim loại. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với softbox, nền liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Năm ảnh chụp thật từ thư viện Pexels ở hàng ảnh phụ.',
   tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
@@ -179,7 +179,7 @@
  },
  {
   id: 'product-real-headphone-white',
-  title: 'Vân Bạch — Tai nghe chụp tai',
+  title: 'Concept Âm thanh — Tai nghe trắng',
   industry: 'Thiết bị âm thanh',
   desc: 'Tai nghe chụp tai không dây màu trắng nhám, đệm tai da mềm có nếp gấp, gọng đệm êm, thanh trượt chỉnh cỡ, nút bấm và cổng sạc ở mép chụp. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với softbox, nền liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Bốn ảnh chụp thật từ thư viện Pexels ở hàng ảnh phụ.',
   tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
@@ -196,7 +196,7 @@
  },
  {
   id: 'product-real-headphone-black',
-  title: 'Huyền Âm — Tai nghe chụp tai',
+  title: 'Concept Âm thanh — Tai nghe đen',
   industry: 'Thiết bị âm thanh',
   desc: 'Tai nghe chụp tai không dây màu đen nhám, chụp tai bầu dục, đệm da dày, gọng mảnh với thanh trượt kim loại xám khói, lỗ micro trên mặt chụp. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với softbox, nền liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Hai ảnh chụp thật từ thư viện Pexels ở hàng ảnh phụ.',
   tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
@@ -211,7 +211,7 @@
  },
  {
   id: 'product-real-bottle-frost',
-  title: 'Lam Tuyết — Chai thủy tinh mờ',
+  title: 'Concept Mỹ phẩm — Chai thủy tinh mờ',
   industry: 'Mỹ phẩm',
   desc: 'Chai thủy tinh phun cát mờ vai vuông, nút pha lê cắt vát, vòng cổ thép bóng. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với softbox, nền liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Hai ảnh chụp thật từ thư viện Pexels ở hàng ảnh phụ.',
   tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
@@ -226,7 +226,7 @@
  },
  {
   id: 'product-real-vase-white',
-  title: 'Bạch Sứ — Bộ ba bình gốm',
+  title: 'Concept Gốm — Bộ ba bình men trắng',
   industry: 'Gốm & trang trí',
   desc: 'Bộ ba bình gốm men trắng mờ: bình vai tròn, bình cổ cao và bình bầu thấp, vân tay tiện và chấm men li ti như gốm thủ công. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với softbox, nền liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Hai ảnh chụp thật từ thư viện Pexels ở hàng ảnh phụ.',
   tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],
@@ -241,7 +241,7 @@
  },
  {
   id: 'product-real-vase-blue',
-  title: 'Thanh Lam — Bình gốm và tách',
+  title: 'Concept Gốm — Bình và tách men lam',
   industry: 'Gốm & trang trí',
   desc: 'Bình gốm cổ cao men lam xám đậm dần về đáy và tách cắt giác, lòng tráng men hồng bóng. Bản xoay 360° gồm 72 khung dựng 3D và render trong studio ảo (Blender) với softbox, nền liền và bóng mềm như một buổi chụp thật; kéo hoặc vuốt để xoay liên tục, thả tay thì chậm dần, soi chi tiết bằng kính phóng. Ba ảnh chụp thật từ thư viện Pexels ở hàng ảnh phụ.',
   tags: ['Xoay 360°', 'Dựng 3D', 'Ảnh chụp thật'],

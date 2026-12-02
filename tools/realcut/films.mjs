@@ -1,16 +1,16 @@
 /* Phim mẫu "cảnh quay thật" (Pexels) dựng theo phong cách Dream Labs bằng ffmpeg.
    Mỗi phim: danh sách cảnh { id: mã video Pexels, ss: giây bắt đầu, d: thời lượng, mv: chuyển động máy, cx/cy: tâm khung cắt (0–1),
    cap: chữ trên cảnh }. Cảnh đầu mang thẻ tiêu đề, cuối phim có thẻ kết. Thời lượng theo φ: 4.236 / 2.618, chuyển cảnh 0.424 s.
-   Thương hiệu đều là concept do Dream Labs đặt tên (phim mới: chỉ ghi "Concept" + ngành).
+   Không dùng tên thương hiệu: chữ trên phim là CONCEPT + ngành (phim mới: brand 'Concept', line = ngành; phim cũ: brand = ngành, line = tên sản phẩm).
    zm: phóng sẵn trước khi cắt khung (cận chi tiết); ramp: speed ramp nhanh → chậm (giây nguồn chạy nhanh trước khi chậm lại). Nguồn + tác giả: media/CREDITS.md. */
 export const PHI = 1.61803;
 export const T = 4.236, S = 2.618, X = 0.424;
 
 export const FILMS = {
   'motion-ophelise': {
-    W: 1920, H: 1080, brand: 'Ophélise', line: 'Haute Joaillerie',
-    title: { eyebrow: 'Haute Joaillerie · Concept', name: 'Ophélise', sub: 'Ánh sáng, giữ lại trong vàng.' },
-    end: { name: 'Ophélise', sub: 'Chế tác tay · Atelier Sài Gòn' },
+    W: 1920, H: 1080, brand: 'Trang sức', line: 'Haute Joaillerie',
+    title: { eyebrow: 'Concept · Trang sức', name: 'Haute Joaillerie', sub: 'Ánh sáng, giữ lại trong vàng.' },
+    end: { name: 'Concept', sub: 'Trang sức · Chế tác tay' },
     shots: [
       { id: 6262754, ss: 6, d: T, mv: 'in' },
       { id: 6263486, ss: 4, d: S, mv: 'right', cap: ['01 — Chế tác', 'Từng đường giũa bằng tay.'] },
@@ -20,9 +20,9 @@ export const FILMS = {
     ],
   },
   'motion-clemora': {
-    W: 1080, H: 1920, brand: 'Clémora', line: 'Petit Sac',
-    title: { eyebrow: 'Bộ sưu tập Thu · Concept', name: 'Clémora', sub: 'Petit Sac 01' },
-    end: { name: 'Clémora', sub: 'Mở bán 12 · 12' }, cover: { t: 5.4, y: 0.6 },
+    W: 1080, H: 1920, brand: 'Túi xách', line: 'Petit Sac',
+    title: { eyebrow: 'Concept · Túi xách', name: 'Petit Sac', sub: 'Bộ sưu tập Thu.' },
+    end: { name: 'Concept', sub: 'Túi xách · Mở bán 12 · 12' }, cover: { t: 5.4, y: 0.6 },
     shots: [
       { id: 8798366, ss: 3, d: T, mv: 'in', cy: 0.5 },
       { id: 8798371, ss: 2, d: S, mv: 'in', cap: ['Da bê thuộc thảo mộc', 'Mềm từ lần chạm đầu.'] },
@@ -31,9 +31,9 @@ export const FILMS = {
     ],
   },
   'motion-hienmoc': {
-    W: 1920, H: 1080, brand: 'Hiên Mộc', line: 'Residences',
-    title: { eyebrow: 'Residences · Concept', name: 'Hiên Mộc', sub: 'Nhà của nắng và gỗ.' },
-    end: { name: 'Hiên Mộc', sub: 'Nhà mẫu mở cửa cuối tuần' },
+    W: 1920, H: 1080, brand: 'Nội thất', line: 'Residences',
+    title: { eyebrow: 'Concept · Nội thất', name: 'Residences', sub: 'Nhà của nắng và gỗ.' },
+    end: { name: 'Concept', sub: 'Nội thất · Nhà mẫu mở cửa cuối tuần' },
     shots: [
       { id: 40807450, ss: 0.4, d: T, mv: 'in' },
       { id: 40807458, ss: 0.8, d: T, mv: 'out', cap: ['01 — Phòng khách', 'Trần cao, nắng vào cả ngày.'] },
@@ -41,9 +41,9 @@ export const FILMS = {
     ],
   },
   'motion-lyseve': {
-    W: 1920, H: 1080, brand: 'Lysève', line: 'Crème de Nuit',
-    title: { eyebrow: 'Soin de nuit · Concept', name: 'Lysève', sub: 'Crème de Nuit' },
-    end: { name: 'Lysève', sub: 'Dưỡng ẩm ban đêm · 50 ml' },
+    W: 1920, H: 1080, brand: 'Mỹ phẩm', line: 'Crème de Nuit',
+    title: { eyebrow: 'Concept · Mỹ phẩm', name: 'Crème de Nuit', sub: 'Dưỡng ẩm ban đêm.' },
+    end: { name: 'Concept', sub: 'Mỹ phẩm · Dưỡng ẩm ban đêm · 50 ml' },
     shots: [
       { id: 12326425, ss: 3, d: T, mv: 'in', cx: 0.3 },
       { id: 8141586, ss: 0.3, d: S, mv: 'in', cap: ['01 — Kết cấu', 'Mỏng như lụa, thấm thật nhanh.'] },
@@ -52,9 +52,9 @@ export const FILMS = {
     ],
   },
   'video-suongmoc': {
-    W: 1080, H: 1920, brand: 'Sương Mộc', line: 'Cà phê pha tay',
-    title: { eyebrow: 'Cà phê pha tay · Concept', name: 'Sương Mộc', sub: 'Chậm lại một tách.' },
-    end: { name: 'Sương Mộc', sub: 'Mở cửa 6:30 mỗi sáng' }, cover: { t: 7.2, y: 0.4 },
+    W: 1080, H: 1920, brand: 'Cà phê', line: 'Pha tay',
+    title: { eyebrow: 'Concept · Cà phê', name: 'Pha tay', sub: 'Chậm lại một tách.' },
+    end: { name: 'Concept', sub: 'Cà phê · Mở cửa 6:30 mỗi sáng' }, cover: { t: 7.2, y: 0.4 },
     shots: [
       { id: 7930824, ss: 3, d: T, mv: 'in' },
       { id: 40047525, ss: 1.5, d: S, mv: 'in', cap: ['06:30 — Rót vòng đầu', 'Nước 92 độ, rót thật chậm.'] },
@@ -63,9 +63,9 @@ export const FILMS = {
     ],
   },
   'video-hienlam': {
-    W: 1920, H: 1080, brand: 'Hiên Lam', line: 'Retreat',
-    title: { eyebrow: 'Retreat · Concept', name: 'Hiên Lam', sub: 'Nơi buổi chiều đi chậm.' },
-    end: { name: 'Hiên Lam', sub: 'Đặt phòng mùa khô từ hôm nay' },
+    W: 1920, H: 1080, brand: 'Nghỉ dưỡng', line: 'Retreat',
+    title: { eyebrow: 'Concept · Nghỉ dưỡng', name: 'Retreat', sub: 'Nơi buổi chiều đi chậm.' },
+    end: { name: 'Concept', sub: 'Nghỉ dưỡng · Đặt phòng mùa khô từ hôm nay' },
     shots: [
       { id: 30093012, ss: 4, d: T, mv: 'in' },
       { id: 29897831, ss: 2, d: S, mv: 'right', cap: ['Hồ bơi', 'Giữa vườn dừa, sát biển.'] },
@@ -74,9 +74,9 @@ export const FILMS = {
     ],
   },
   'video-merandis': {
-    W: 1920, H: 1080, brand: 'Clos Mérandis', line: 'Cuvée 09',
-    title: { eyebrow: 'Vin rouge · Concept', name: 'Mérandis', sub: 'Cuvée 09' },
-    end: { name: 'Clos Mérandis', sub: 'Thử rượu tối thứ Sáu' },
+    W: 1920, H: 1080, brand: 'Rượu vang', line: 'Cuvée 09',
+    title: { eyebrow: 'Concept · Rượu vang', name: 'Cuvée 09', sub: 'Vang đỏ, ủ chậm.' },
+    end: { name: 'Concept', sub: 'Rượu vang · Thử rượu tối thứ Sáu' },
     shots: [
       { id: 7102288, ss: 2, d: T, mv: 'in' },
       { id: 20243314, ss: 10, d: S, mv: 'in', cap: ['Rót', 'Chậm, để rượu kịp thở.'] },

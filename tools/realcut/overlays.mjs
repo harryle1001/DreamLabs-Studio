@@ -39,8 +39,9 @@ const V = (W, H) => H > W;
 function hdr(f) {
   const { W, H } = f, pad = V(W, H) ? 42 : 42;
   return `<div class="shade" style="background:linear-gradient(180deg,rgba(21,18,28,.42),rgba(21,18,28,0) 178px)"></div>
-  <div class="sc" style="position:absolute;left:${pad}px;top:${pad}px;opacity:.85">${esc(f.brand)} · ${esc(f.line)}</div>
-  ${f.brand === 'Concept' ? '' : `<div class="sc" style="position:absolute;right:${pad}px;top:${pad}px;opacity:.62">Concept</div>`}`;
+  ${f.brand === 'Concept' ? `<div class="sc" style="position:absolute;left:${pad}px;top:${pad}px;opacity:.85">Concept · ${esc(f.line)}</div>`
+    : `<div class="sc" style="position:absolute;left:${pad}px;top:${pad}px;opacity:.85">Concept · ${esc(f.brand)}</div>
+  <div class="sc" style="position:absolute;right:${pad}px;top:${pad}px;opacity:.62">${esc(f.line)}</div>`}`;
 }
 
 function cap(f, [eb, line]) {
@@ -80,7 +81,7 @@ function end(f) {
     <div class="sc" style="margin-top:16px;color:var(--peach)">${esc(e.sub)}</div>
     <i style="display:block;width:42px;height:1px;background:var(--lav);margin:42px 0 26px"></i>
     <div style="display:flex;align-items:center;gap:10px">${LOGO}<span class="disp" style="font-size:26px">Dream <span class="it" style="font-weight:300">Labs</span></span></div>
-    <div class="sc" style="margin-top:10px;font-size:10px;opacity:.62">Phim mẫu · thương hiệu concept · dreamlabs.vn</div>
+    <div class="sc" style="margin-top:10px;font-size:10px;opacity:.62">Phim mẫu concept · dreamlabs.vn</div>
   </div>`;
 }
 

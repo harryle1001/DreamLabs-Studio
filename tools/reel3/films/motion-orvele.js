@@ -1,4 +1,4 @@
-/* Maison Orvèle — Ambre Minuit · quảng cáo nước hoa 16:9, 8 giây. Ảnh chụp thật (Pexels) + khói thật phủ lớp; Ken Burns, chữ serif hiện từng ký tự, lặp mượt về đen. */
+/* Concept Nước hoa — Ambre Minuit · quảng cáo nước hoa 16:9, 8 giây. Ảnh chụp thật (Pexels) + khói thật phủ lớp; Ken Burns, chữ serif hiện từng ký tự, lặp mượt về đen. */
 R3.film({W:1920,H:1080,dur:8,poster:5.9,
   grade:{filter:'contrast(1.1) saturate(1.15) brightness(.96)',tint:['#2a1404','#ffcc8a'],tintA:.4,vig:.55,grain:.06,fade:[.5,.6]},
   shots:[
@@ -12,7 +12,7 @@ R3.film({W:1920,H:1080,dur:8,poster:5.9,
       .w{left:120px;bottom:150px;font:italic 400 64px/1.2 "Playfair Display",serif;max-width:900px}
       .T{right:130px;top:300px;text-align:right}.T h1{font:400 150px/1 "Playfair Display",serif}.T h1 i{color:#e9c690}
       .T p{margin-top:26px;font:italic 400 34px "Playfair Display",serif;opacity:.9}.T small{display:block;margin-top:34px;font-size:16px;letter-spacing:.34em;text-transform:uppercase;color:#e9c690}`;document.head.appendChild(css);
-    R.show(tl,R.el(g,'k sh','Maison Orvèle · Concept'),.5,7.3,{y:-10});
+    R.show(tl,R.el(g,'k sh','Concept · Nước hoa'),.5,7.3,{y:-10});
     R.type(tl,R.el(g,'w sh','Hổ phách tan trong thủy tinh,'),.6,2.2,{stagger:.028});
     R.type(tl,R.el(g,'w sh','một giọt lơ lửng lúc nửa đêm.'),2.6,4.4,{stagger:.028});
     const T=R.el(g,'T sh','<h1 class="a">Ambre</h1><h1 class="b"><i>Minuit</i></h1><p>Hổ phách lúc nửa đêm</p><small>Eau de parfum · 61,8 ml</small>');gsap.set(T,{autoAlpha:0});tl.set(T,{autoAlpha:1},5);
