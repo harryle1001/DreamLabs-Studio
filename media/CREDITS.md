@@ -46,3 +46,15 @@ Cảnh quay thật từ Pexels, giấy phép Pexels (https://www.pexels.com/lice
 | video-du-thuyen | [2711239](https://www.pexels.com/video/2711239/) (flycam du thuyền rẽ sóng) · [16067627](https://www.pexels.com/video/16067627/) (boong tàu) · [5668626](https://www.pexels.com/video/5668626/) (vịnh lúc chiều) · [5664596](https://www.pexels.com/video/5664596/) (du thuyền lúc hoàng hôn) · [8530513](https://www.pexels.com/video/8530513/) (nâng ly) | 3840×2160 (5668626: 4096×2160) | cộng tác viên Pexels |
 
 Nhạc nền sm-video-du-thuyen: tự tổng hợp bằng code (pad hợp âm Rê trưởng, rhodes rải nốt 109 BPM, bass trầm, điểm nhấn đúng nhát cắt), không dùng mẫu âm thanh của bên thứ ba, Dream Labs giữ toàn quyền. Fade 0,262 s vào / 1,11 s ra, chuẩn hóa -16 LUFS.
+
+## video-whisky (thêm 2026-12-02)
+
+Cảnh quay thật từ Pexels (giấy phép Pexels, dùng thương mại miễn phí, không cần ghi công). Không có logo/tên hãng trong khung, không ai nhìn thẳng ống kính.
+Dựng lại: tải nguồn về `<RC_BASE>/src/<mã>.mp4` rồi `RC_BASE=<thư mục> node tools/realcut/whisky.mjs` (libx264/libx265, không cần GPU).
+
+| Phim | Mã Pexels — link | Độ phân giải nguồn | Tác giả |
+|---|---|---|---|
+| video-whisky | [6769786](https://www.pexels.com/video/6769786/) (rót rượu) · [5537824](https://www.pexels.com/video/5537824/) (thùng gỗ sồi) · [9210108](https://www.pexels.com/video/9210108/) (bình pha lê, cottonbro studio) · [6270171](https://www.pexels.com/video/6270171/) (cận ly) · [7122120](https://www.pexels.com/video/7122120/) (khói trên nền đen) | 3840×2160 / 2160×4096 / 4096×2160 (6270171: 1440×2732) | cộng tác viên Pexels |
+
+Nhạc nền sm-video-whisky: tự tổng hợp bằng code (`tools/realcut/whisky-music.mjs` — piano điện, contrabass, chổi trống, pad; lounge jazz chậm cung Rê thứ),
+không dùng bản ghi hay mẫu âm thanh của bên thứ ba → Dream Labs giữ toàn quyền, dùng thương mại tự do. Ô nhịp khớp điểm cắt cảnh; fade 0,262 s vào / 1,11 s ra, chuẩn hóa -16 LUFS.

@@ -100,5 +100,14 @@
     cover: 'img/sm-video-ao-cuoi.webp', kind: 'video',
     src: 'media/sm-video-ao-cuoi.mp4?v=r1', poster: 'media/sm-video-ao-cuoi.webp', ratio: '9:16', duration: 13,
     before: 'img/sm-video-ao-cuoi-before.webp'
+  },
+  {
+    id: 'video-whisky', title: 'Concept Rượu mạnh / whisky — Hổ Phách', industry: 'Rượu mạnh / whisky',
+    desc: 'Reels 9:16 cho rượu whisky, 13 giây từ cảnh quay thật: dòng rượu hổ phách rót vào ly pha lê chuyển sang slow-motion, bàn tay trên thùng gỗ sồi, bình pha lê rót chậm, cận ly dưới ánh nến. Speed ramp, cắt đúng phách nhạc lounge, khói mỏng hòa vào khung, grade hổ phách, chú thích ba khoảnh khắc và thẻ kết. Cảnh quay thật từ thư viện Pexels; dựng, chỉnh màu, chữ và nhạc nền do Dream Labs làm.',
+    tags: ['Reels 9:16', 'Speed ramp', 'Color grading'],
+    pkg: 'Edit Video — Chuyên nghiệp',
+    cover: 'img/sm-video-whisky.webp', kind: 'video',
+    src: 'media/sm-video-whisky.mp4?v=r1', poster: 'media/sm-video-whisky.webp', ratio: '9:16', duration: 13,
+    before: 'img/sm-video-whisky-before.webp'
   }
 ];
