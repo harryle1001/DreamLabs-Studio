@@ -118,5 +118,14 @@
     cover: 'img/sm-video-resort-bien.webp', kind: 'video',
     src: 'media/sm-video-resort-bien.mp4?v=r1', poster: 'media/sm-video-resort-bien.webp', ratio: '16:9', duration: 14,
     before: 'img/sm-video-resort-bien-before.webp'
+  },
+  {
+    id: 'video-spa', title: 'Concept Spa & wellness — Hơi ấm của đá', industry: 'Spa & wellness',
+    desc: 'Reels 9:16 cho spa, 13 giây từ cảnh quay thật: khay đá nóng giữa ánh nến, tinh dầu nhỏ giọt vào đèn xông, tay chuyên viên đặt đá ấm lên lưng, bồn nước và nến thơm. Cắt theo tiếng bát hát, speed ramp ở cảnh đá nóng, grade ấm màu nến, chú thích tiếng Việt và thẻ kết tối giản. Cảnh quay thật từ thư viện Pexels, nhạc nền Dream Labs tự soạn; dựng, chỉnh màu và chữ do Dream Labs làm.',
+    tags: ['Reels 9:16', 'Speed ramp', 'Color grading'],
+    pkg: 'Edit Video — Chuyên nghiệp',
+    cover: 'img/sm-video-spa.webp', kind: 'video',
+    src: 'media/sm-video-spa.mp4?v=r1', poster: 'media/sm-video-spa.webp', ratio: '9:16', duration: 13,
+    before: 'img/sm-video-spa-before.webp'
   }
 ];

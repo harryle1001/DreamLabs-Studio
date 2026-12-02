@@ -107,4 +107,15 @@ export const FILMS = {
       { id: 9717139, ss: 3, d: S, mv: 'in', cap: ['03 — Hoàng hôn', 'Ngắm nắng tắt bên mép sóng.'] },
     ],
   },
+  'video-spa': {
+    W: 1080, H: 1920, brand: 'Concept', line: 'Spa & wellness',
+    title: { eyebrow: 'Concept · Spa & wellness', name: 'Hơi ấm của đá', sub: 'Một giờ cho riêng mình.' },
+    end: { name: 'Hơi ấm của đá', sub: 'Concept · Spa & wellness' }, cover: { t: 2.6, y: 0.5 },
+    shots: [
+      { id: 6629946, ss: 1.5, d: T, mv: 'in', cx: 0.25 },
+      { id: 6768508, ss: 2.4, d: S, mv: 'in', cx: 0.62, cap: ['Tinh dầu', 'Vài giọt thôi, hương dịu lan dần.'] },
+      { id: 6629947, ss: 0.6, d: S, mv: 'out', ramp: 0.618, cap: ['Đá nóng', 'Hơi ấm thấm sâu, cơ chùng xuống.'] },
+      { id: 6811826, ss: 3, d: S, mv: 'in', cx: 0.42, cap: ['Nước & nến', 'Thả lỏng theo từng nhịp thở.'] },
+    ],
+  },
 };
