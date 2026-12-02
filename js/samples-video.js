@@ -145,5 +145,14 @@
     cover: 'img/sm-video-noi-that.webp', kind: 'video',
     src: 'media/sm-video-noi-that.mp4?v=r1', poster: 'media/sm-video-noi-that.webp', ratio: '16:9', duration: 13,
     before: 'img/sm-video-noi-that-before.webp'
+  },
+  {
+    id: 'video-xe-sang', title: 'Concept Xe sang — Lướt đêm', industry: 'Xe sang',
+    desc: 'TVC 16:9 cho xe sang, 13 giây từ cảnh quay thật về đêm: flycam đại lộ lên đèn, cận đèn pha lúc chạng vạng, xe đen lăn bánh rồi chậm dần bên bến cảng, đèn pha xuyên màn sương, thân xe bóng loáng soi bóng trên mặt đường ướt. Speed ramp, chuyển cảnh mềm theo nhịp nhạc, grade tối sang trọng, nhạc nền riêng. Cảnh quay thật từ thư viện Pexels; dựng, chỉnh màu, chữ và nhạc do Dream Labs làm.',
+    tags: ['TVC 16:9', 'Speed ramp', 'Color grading'],
+    pkg: 'Edit Video — Cao cấp',
+    cover: 'img/sm-video-xe-sang.webp', kind: 'video',
+    src: 'media/sm-video-xe-sang.mp4?v=r1', poster: 'media/sm-video-xe-sang.webp', ratio: '16:9', duration: 13,
+    before: 'img/sm-video-xe-sang-before.webp'
   }
 ];

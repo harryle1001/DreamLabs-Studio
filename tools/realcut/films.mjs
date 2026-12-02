@@ -118,4 +118,16 @@ export const FILMS = {
       { id: 6811826, ss: 3, d: S, mv: 'in', cx: 0.42, cap: ['Nước & nến', 'Thả lỏng theo từng nhịp thở.'] },
     ],
   },
+  'video-xe-sang': {
+    W: 1920, H: 1080, brand: 'Concept', line: 'Xe sang',
+    title: { eyebrow: 'Concept · Xe sang', name: 'Lướt đêm', sub: 'Êm như lụa, sáng như phố đêm.' },
+    end: { name: 'Lướt đêm', sub: 'Concept · Xe sang · Lái thử tối thứ Bảy' },
+    shots: [ // nguồn đã qua bước chuẩn bị: speed ramp (4062948, 13643106), làm mờ biển hiệu (13643105) và huy hiệu (9129105)
+      { id: 4062948, ss: 0, d: T, mv: 'in' },
+      { id: 5419070, ss: 4, d: S, mv: 'in', cx: 0.4, cap: ['01 — Đèn pha', 'Một vệt sáng rạch màn đêm.'] },
+      { id: 13643106, ss: 0, d: 1.618, mv: 'right' },
+      { id: 13643105, ss: 1.5, d: 1.618, mv: 'in' },
+      { id: 9129105, ss: 0.2, d: S, mv: 'out', cap: ['02 — Thân xe', 'Phố đêm in trên lớp sơn đen.'] },
+    ],
+  },
 };

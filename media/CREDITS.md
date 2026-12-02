@@ -99,3 +99,16 @@ Cảnh quay thật từ Pexels, giấy phép Pexels (https://www.pexels.com/lice
 | Phòng tắm đá marble | [7578550](https://www.pexels.com/video/luxurious-bedroom-and-bathroom-7578550/) | 3840×2160 | cộng tác viên Pexels |
 
 Nhạc nền: "Nắng Chiều", piano lounge tự tổng hợp bằng code (numpy, không dùng mẫu âm thanh ngoài) — Dream Labs toàn quyền sử dụng. Ô nhịp khớp điểm cắt cảnh; fade vào 0,262 s, fade ra 1,11 s, chuẩn hóa -16 LUFS.
+
+## video-xe-sang (thêm 2026-12-02)
+
+Cảnh quay thật từ Pexels, giấy phép Pexels (dùng thương mại, chỉnh sửa được). Đã xử lý trước khi dựng: speed ramp (4062948, 13643106),
+làm mờ biển hiệu quán ở nền (13643105), cắt khung chỉ lấy thân xe để không lộ huy hiệu hãng (9129105). Không có biển số đọc được.
+
+| Phim | Mã Pexels — link | Độ phân giải nguồn | Tác giả |
+|---|---|---|---|
+| video-xe-sang | [4062948](https://www.pexels.com/video/4062948/) · [5419070](https://www.pexels.com/video/5419070/) · [13643106](https://www.pexels.com/video/13643106/) · [13643105](https://www.pexels.com/video/13643105/) · [9129105](https://www.pexels.com/video/9129105/) | 3840×2160 (9129105: 4096×2160) | cộng tác viên Pexels |
+
+Nhạc nền: tự tổng hợp bằng code (Python/numpy: pad Rê thứ, sub-bass, whoosh và boom đúng điểm cắt cảnh, chuông thẻ kết), do Dream Labs làm,
+không dùng mẫu âm thanh của bên thứ ba — toàn quyền dùng thương mại. Fade 0,262 s vào / 1,11 s ra, chuẩn hóa -16 LUFS.
+Bản dựng trên máy cloud: libx264/libx265 thay NVENC; master 4K không lưu trong repo.
