@@ -16,7 +16,7 @@ Repo: `D:\CLAUDE CODE\DreamLabs-Studio` (github harryle1001/DreamLabs-Studio, ri
 - Sổ ngắn: mỗi mục ≤ 8 dòng. Nghiên cứu web chỉ nhịp TUẦN/THÁNG, tối đa ~5 lượt.
 
 ## Soát website
-- Bảng giá, trang dịch vụ, form liên hệ còn đúng và chạy; ba ngôn ngữ (vi/en/ja) cùng nghĩa; chữ tiếng Việt chuẩn; số đo theo φ. Không có khóa bí mật bị commit.
+- Bảng giá, trang dịch vụ, form liên hệ còn đúng và chạy; ba ngôn ngữ (vi/en/ja) cùng nghĩa; chữ tiếng Việt chuẩn; số đo theo thang token. Không có khóa bí mật bị commit.
 
 ## Doanh thu, lợi nhuận, chiến lược
 - Giữ `docs/giam-doc/chien-luoc.md`: Định hướng 12 tháng · Mục tiêu quý (3, có số đo: số khách, doanh thu, biên lợi nhuận, retainer) · Phương án doanh thu (ai trả, giá, chi phí/giờ công, ước tính kèm giả định, rủi ro, bước đầu tuần này) · Quyết định chờ chủ công ty.

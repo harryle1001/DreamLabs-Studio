@@ -1,6 +1,6 @@
 ---
 name: dreamlabs-web
-description: Dream Labs brand + website rules. Use for ANY work on the Dream Labs site (D:\CLAUDE CODE\DreamLabs-Studio, dreamlabs.vn) — pages, blog posts, landing/website demos, pricing, components — and for any new web/landing/banner made in the Dream Labs style (linen/purple, Playfair Display + Be Vietnam Pro, golden-ratio φ scale). Load together with ui-ux-pro-max and frontend-design.
+description: Dream Labs brand + website rules. Use for ANY work on the Dream Labs site (D:\CLAUDE CODE\DreamLabs-Studio, dreamlabs.vn) — pages, blog posts, landing/website demos, pricing, components — and for any new web/landing/banner made in the Dream Labs style (linen/purple, Playfair Display + Be Vietnam Pro, internal token scale). Load together with ui-ux-pro-max and frontend-design.
 ---
 
 # Dream Labs — web skill
@@ -18,7 +18,7 @@ Skill này nằm trong vault Obsidian (`D:\CLAUDE CODE\notes\skills\dreamlabs-we
 - Ảnh blog: `tools/blogimg-local.js` (ffmpeg; máy không có ImageMagick); ảnh 4K bằng ComfyUI `node scripts/zimage4k.mjs` ở `D:\CLAUDE CODE`.
 
 ## Design system (nguồn: `css/tokens.css`)
-- Quy tắc φ: mọi con số lấy từ thang token; KHÔNG dùng số lẻ ngoài thang.
+- Thang token: mọi con số lấy từ thang token; KHÔNG dùng số lẻ ngoài thang.
 - Màu sáng (linen): bg `#F4EFE6`, paper `#FBF8F3`, ink `#221C2A`, muted `#6C6373`, accent `#5E43A8`, lav `#BCA8E6`, peach `#F2C0A8`, mist `#AACBE0`; `--grad-dream` = lav → peach 61.8% → mist. Tối (đêm tím): bg `#15121C`, paper `#1D1926`, ink `#F1ECE4`, accent `#CDBDF4`. Luôn hỗ trợ cả hai theme (`prefers-color-scheme` + `[data-theme]`).
 - Chữ: tiêu đề Playfair Display, thân Be Vietnam Pro (phông nằm sẵn trong `fonts/`, bộ latin + vietnamese). Thang: 10/13/16/20/26/33/42/53/68/110/178 px; line-height 1.62, chặt 1.08; độ dài dòng 62ch.
 - Khoảng cách `--s0..s8`: 4/6/10/16/26/42/68/110/178. Bo góc `--r0..r5`: 6/10/16/26/42/68.

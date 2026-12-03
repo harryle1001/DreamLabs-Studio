@@ -12,3 +12,7 @@ tools/music/out/
 tools/reel3/_assets/
 .claude/settings.local.json
 tools/blender/out/
+
+# Không đưa lên repo công khai
+.nojekyll
+docs/
