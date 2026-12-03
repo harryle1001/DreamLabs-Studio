@@ -2,6 +2,7 @@
 # File không có front matter được chép nguyên; tắt các plugin tự đổi .md thành trang.
 exclude:
   - tools/
+  - docs/
   - node_modules/
   - dist/
   - CLAUDE.md
