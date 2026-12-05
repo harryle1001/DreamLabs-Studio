@@ -10,6 +10,10 @@ Repo này là mã nguồn https://dreamlabs.vn. GitHub Pages phục vụ thẳng
 - Ảnh trên trang khách: chỉ ảnh thật (ảnh của khách hoặc Pexels có sẵn trong `img/`), không vẽ/tạo ảnh giả.
 - Giữ nguyên liên kết `zalo.me`, `tel:` và `js/track.js`.
 
+## Máy nhà (Windows)
+- Chủ studio yêu cầu MỌI phiên Claude trên máy nhà giới hạn context 200k. Đầu phiên ở máy nhà: nếu `%USERPROFILE%\.claude\settings.json` chưa có `CLAUDE_CODE_DISABLE_1M_CONTEXT`, chạy `powershell -ExecutionPolicy Bypass -File tools\claude-200k.ps1` (giữ nguyên cài đặt cũ, có bản .bak) rồi báo chủ mở lại Claude.
+- Mỗi việc một phiên mới; yêu cầu càng cụ thể càng tốt; tự `/compact <việc đang làm>` khi phiên dài.
+
 ## Quy trình sửa
 1. Sửa ở `src/`, `css/`, `js/` (không sửa tay `index.html`, `css/app.min.css`, `js/app.min.js`).
 2. `node build.js` (cần `npm ci` một lần; phiên cloud tự chạy qua hook).
