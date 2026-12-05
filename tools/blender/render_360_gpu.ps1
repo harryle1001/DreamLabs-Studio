@@ -5,10 +5,10 @@
 param([string[]]$Only)
 $ErrorActionPreference = 'Continue'
 $Root = Resolve-Path (Join-Path $PSScriptRoot '..\..')
-$Blender = @('D:\apps\Blender-5.3\blender.exe', "$env:ProgramFiles\Blender Foundation\Blender 5.3\blender.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1
+$Blender = @('E:\apps\Blender-5.3\blender.exe', 'D:\apps\Blender-5.3\blender.exe', "$env:ProgramFiles\Blender Foundation\Blender 5.3\blender.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1
 if (-not $Blender) { $Blender = (Get-Command blender -ErrorAction SilentlyContinue).Source }
 if (-not $Blender) { Write-Host 'Khong tim thay Blender 5.x'; exit 1 }
-$Py = @('D:\ai-cache\venvs\media\Scripts\python.exe', 'python') | Where-Object { $_ -eq 'python' -or (Test-Path $_) } | Select-Object -First 1
+$Py = @('E:\ai-cache\venvs\media\Scripts\python.exe', 'D:\ai-cache\venvs\media\Scripts\python.exe', 'python') | Where-Object { $_ -eq 'python' -or (Test-Path $_) } | Select-Object -First 1
 $Size = 1600; $Frames = 72
 # ten, script, tham so them, so sample, thu muc dich
 $Jobs = @(

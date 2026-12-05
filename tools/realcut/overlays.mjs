@@ -1,5 +1,5 @@
 /* Lớp chữ cho phim realcut: mỗi khối chữ là một PNG trong suốt kích thước khung (thiết kế ở 1920×1080 / 1080×1920, chụp ×2 → 4K).
-   Chạy: node tools/realcut/overlays.mjs [tên-phim]   (cần playwright ở D:\CLAUDE CODE\node_modules, PLAYWRIGHT_BROWSERS_PATH đặt sẵn) */
+   Chạy: node tools/realcut/overlays.mjs [tên-phim]   (cần playwright ở E:\CLAUDE CODE\node_modules (máy cũ: D:), PLAYWRIGHT_BROWSERS_PATH đặt sẵn) */
 import { createRequire } from 'module';
 import fs from 'fs';
 import path from 'path';
