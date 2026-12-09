@@ -1,0 +1,21 @@
+# Dream Labs
+
+> Dream Labs là studio tại TP.HCM: thiết kế website và landing page cao cấp, video motion graphic, edit video quảng cáo, thiết kế bao bì, và tự động hóa quy trình doanh nghiệp bằng AI. Báo giá theo từng dự án, liên hệ qua Zalo 0934 246 420.
+
+## Dịch vụ
+- [Thiết kế website](https://dreamlabs.vn/thiet-ke-website/)
+- [Thiết kế landing page](https://dreamlabs.vn/thiet-ke-landing-page/)
+- [Video motion graphic](https://dreamlabs.vn/video-motion-graphic/)
+- [Edit video quảng cáo, TikTok, Reels](https://dreamlabs.vn/edit-video/)
+- [Thiết kế bao bì](https://dreamlabs.vn/thiet-ke-bao-bi/)
+- [Tự động hóa quy trình doanh nghiệp bằng AI](https://dreamlabs.vn/tu-dong-hoa-quy-trinh-doanh-nghiep/)
+
+## Tham khảo
+- [Mẫu website](https://dreamlabs.vn/mau-website/)
+- [Bảng giá](https://dreamlabs.vn/bang-gia/)
+- [Bài viết](https://dreamlabs.vn/blog/)
+
+## Optional
+- [English](https://dreamlabs.vn/en/)
+- [日本語](https://dreamlabs.vn/ja/)
+- [Sitemap](https://dreamlabs.vn/sitemap.xml)
