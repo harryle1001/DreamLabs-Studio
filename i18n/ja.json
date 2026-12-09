@@ -1499,7 +1499,7 @@
   ],
   [
    "<h2 id=\"show-h\">Mẫu &amp; giá</h2>",
-   "<div><h2 id=\"show-h\">作品と料金</h2><p class=\"fx-note\">料金はベトナムドン（VND）建て、税抜です。円換算は参考値です（1円 ≈ {rate} VND）。</p></div>"
+   "<div><h2 id=\"show-h\">作品と料金</h2><p class=\"fx-note\">料金はご要望に合わせてお見積もりします。</p></div>"
   ],
   [
    "<a class=\"btn sm\" href=\"bang-gia/\">Bảng giá đầy đủ",
@@ -1511,7 +1511,7 @@
   ],
   [
    "Chọn dịch vụ, xem giá từng gói và mẫu đã làm ngay bên dưới. Giá chưa gồm VAT.",
-   "サービスを選ぶと、各プランの料金と制作例をご覧いただけます。料金はVND建て・税抜、円換算は参考値です（1円 ≈ {rate} VND）。"
+   "サービスを選ぶと、各プランの料金と制作例をご覧いただけます。料金はお問い合わせください。"
   ],
   [
    "aria-label=\"Hạng mục báo giá\"",

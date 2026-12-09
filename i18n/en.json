@@ -1504,7 +1504,7 @@
   ],
   [
    "<h2 id=\"show-h\">Mẫu &amp; giá</h2>",
-   "<div><h2 id=\"show-h\">Work &amp; pricing</h2><p class=\"fx-note\">Prices in Vietnamese dong (VND), excluding VAT. USD figures are for reference only (1 USD ≈ {rate} VND).</p></div>"
+   "<div><h2 id=\"show-h\">Work &amp; pricing</h2><p class=\"fx-note\">Contact us for a quote tailored to your scope.</p></div>"
   ],
   [
    "<a class=\"btn sm\" href=\"bang-gia/\">Bảng giá đầy đủ",
@@ -1516,7 +1516,7 @@
   ],
   [
    "Chọn dịch vụ, xem giá từng gói và mẫu đã làm ngay bên dưới. Giá chưa gồm VAT.",
-   "Choose a service to see every package and the work behind it. Prices in VND, excluding VAT; USD amounts are for reference only (1 USD ≈ {rate} VND)."
+   "Choose a service to see every package and the work behind it. Contact us for a quote."
   ],
   [
    "aria-label=\"Hạng mục báo giá\"",

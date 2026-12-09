@@ -106,15 +106,18 @@
 @media (max-height:686px){.menu-nav a span{font-size:var(--t2h)}}
 
 /* ───────── nút nổi Zalo / liên hệ ───────── */
-.fab{position:fixed;right:max(var(--s3),env(safe-area-inset-right,0px));bottom:max(var(--s3),env(safe-area-inset-bottom,0px));z-index:45;display:flex;align-items:center;gap:var(--s2);
+.fab{position:fixed;left:max(var(--s3),env(safe-area-inset-left,0px));bottom:max(var(--s3),env(safe-area-inset-bottom,0px));z-index:45;display:flex;flex-direction:row-reverse;align-items:center;gap:var(--s2);
   border-radius:50%;transition:transform var(--d3) var(--ease)}
 .fab-z{display:block;width:var(--t3h);height:var(--t3h);border-radius:50%;box-shadow:0 var(--s2) var(--s4) calc(var(--s2)*-1) rgba(0,40,120,.45)}
-.fab::before{content:"";position:absolute;right:0;bottom:0;width:var(--t3h);height:var(--t3h);border-radius:50%;border:2px solid #0068FF;opacity:0;pointer-events:none;animation:fab-ping var(--d6) var(--ease) 3 var(--d5)}
+.fab::before,.fab::after{content:"";position:absolute;left:0;bottom:0;width:var(--t3h);height:var(--t3h);border-radius:50%;border:2px solid #0068FF;opacity:0;pointer-events:none;animation:fab-ping calc(var(--d6) + var(--d5)) var(--ease) infinite var(--d5)}
+.fab::after{animation-delay:calc(var(--d5) + var(--d4))}
+.fab-z{animation:fab-nudge calc(var(--d6)*2 + var(--d4)) var(--ease-io) infinite var(--d6)}
+@keyframes fab-nudge{0%,80%,100%{transform:none}83%{transform:rotate(-12deg) scale(1.1)}86%{transform:rotate(10deg) scale(1.1)}89%{transform:rotate(-6deg) scale(1.06)}92%{transform:rotate(3deg)}95%{transform:none}}
 @keyframes fab-ping{0%{opacity:var(--op-major);transform:scale(1)}100%{opacity:0;transform:scale(1.62)}}
 .fab:hover{transform:translateY(calc(var(--s0)*-1))}
 .fab:focus-visible{outline:2px solid var(--accent);outline-offset:var(--s0)}
 .fab-tip{padding:var(--s1) var(--s3);border-radius:999px;background:var(--paper);color:var(--ink);border:1px solid var(--line);font-size:var(--t0h);white-space:nowrap;
-  box-shadow:0 var(--s2) var(--s4) calc(var(--s2)*-1) var(--shadow);opacity:0;transform:translateX(var(--s2));pointer-events:none;transition:opacity var(--d2) var(--ease),transform var(--d3) var(--ease)}
+  box-shadow:0 var(--s2) var(--s4) calc(var(--s2)*-1) var(--shadow);opacity:0;transform:translateX(calc(var(--s2)*-1));pointer-events:none;transition:opacity var(--d2) var(--ease),transform var(--d3) var(--ease)}
 .fab-tip b{font-weight:600;color:#0068FF}
 @media (hover:hover){.fab:hover .fab-tip,.fab:focus-visible .fab-tip{opacity:1;transform:none}}
 
@@ -490,7 +493,7 @@ form.cf>.btn{grid-column:1/-1;justify-content:center;min-height:var(--t3h)}
 @media (max-width:860px){.foot{padding-top:var(--s6)}.foot-top{grid-template-columns:1fr}.foot-cols{grid-template-columns:1fr 1fr;gap:var(--s4) var(--s3)}.foot-cols a,.foot-cols span{min-height:calc(var(--hit) - var(--s2));display:flex;align-items:center}
   .foot-sp{width:100vw;left:calc(var(--s3)*-1);top:calc(var(--s5)*-1);opacity:var(--op-major)}}
 
-@media (prefers-reduced-motion:reduce){.hero-scroll i,.hero-fb svg{animation:none}.fab::before{display:none}}
+@media (prefers-reduced-motion:reduce){.hero-scroll i,.hero-fb svg{animation:none}.fab::before,.fab::after,.fab-z{animation:none}.fab::before,.fab::after{display:none}}
 /* iOS: vùng chạm tối thiểu 42px cho liên kết chân trang */
 @media (max-width:860px){.foot-cols a{min-height:var(--hit)}}
 /* ===== Tự động hóa quy trình doanh nghiệp (#tu-dong-hoa) ===== */
