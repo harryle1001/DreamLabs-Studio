@@ -595,3 +595,11 @@ form.cf>.btn{grid-column:1/-1;justify-content:center;min-height:var(--t3h)}
 @keyframes heroSnd{0%,100%{box-shadow:0 0 0 0 transparent}50%{box-shadow:0 0 0 8px color-mix(in srgb,var(--accent) 16%,transparent)}}
 @media (max-width:760px){.hero-snd{bottom:auto;top:56%;right:14px;padding:0 12px}.hero-snd span{display:none}}
 @media (prefers-reduced-motion:reduce){.hero-snd{animation:none}}
+
+.wab{position:fixed;right:max(var(--s3),env(safe-area-inset-right,0px));bottom:max(var(--s3),env(safe-area-inset-bottom,0px));z-index:45;display:flex;align-items:center;gap:var(--s2);border-radius:50%;transition:transform var(--d3) var(--ease)}
+.wab-i{display:block;width:var(--t3h);height:var(--t3h);border-radius:50%;box-shadow:0 var(--s2) var(--s4) calc(var(--s2)*-1) rgba(10,110,50,.45)}
+.wab:hover{transform:translateY(calc(var(--s0)*-1))}
+.wab:focus-visible{outline:2px solid var(--accent);outline-offset:var(--s0)}
+.wab .fab-tip b{color:#128C7E}
+@media (hover:hover){.wab:hover .fab-tip,.wab:focus-visible .fab-tip{opacity:1;transform:none}}
+@media (max-width:860px){.wab{right:max(var(--s2),env(safe-area-inset-right,0px));bottom:max(var(--s2),env(safe-area-inset-bottom,0px))}}
