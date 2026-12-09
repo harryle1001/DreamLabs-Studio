@@ -322,3 +322,7 @@ body.bl{overflow-x:clip}
 .wab .fab-tip b{color:#128C7E}
 @media (hover:hover){.wab:hover .fab-tip,.wab:focus-visible .fab-tip{opacity:1;transform:none}}
 @media (max-width:860px){.wab{right:max(var(--s2),env(safe-area-inset-right,0px));bottom:max(var(--s2),env(safe-area-inset-bottom,0px))}}
+
+.mab{bottom:calc(max(var(--s3),env(safe-area-inset-bottom,0px)) + var(--t3h) + var(--s2))}
+.mab .fab-tip b{color:#a033ff}
+@media (max-width:860px){.mab{bottom:calc(max(var(--s2),env(safe-area-inset-bottom,0px)) + var(--t3h) + var(--s2))}}
