@@ -37,7 +37,7 @@ box.innerHTML=rows.map(({c,items},ri)=>{
   return `<div class="srow${ri%2?' flip':''}" id="${VI?'p-':'sr-'}${c.id}" data-cat="${c.id}">
   <div class="wrap srow-h">
     <div class="srow-t"><span class="srow-n">${pad(ri+1)}</span><h3>${esc(sh)}</h3></div>
-    <p class="srow-from">${T('Từ')} <b>${D.pv(min.p)}</b>${min.u&&!D.ask(min.p)?`<small>${esc(min.u)}</small>`:''}${FX(min.p)}</p>
+    <p class="srow-from">${D.ask(min.p)?'':T('Từ')+' '}<b>${D.pv(min.p)}</b>${min.u&&!D.ask(min.p)?`<small>${esc(min.u)}</small>`:''}${FX(min.p)}</p>
     <a class="btn sm srow-go" href="${VI?PAGE[c.id]||'bang-gia/':'#p-'+c.id}">${T('Xem bảng giá')} ${AR}</a>
     <div class="srow-nav"><button class="sn" type="button" data-d="-1" aria-label="${esc(T('Mẫu {c} trước',{c:sh}))}">${CH(-1)}</button><button class="sn" type="button" data-d="1" aria-label="${esc(T('Mẫu {c} tiếp theo',{c:sh}))}">${CH(1)}</button></div>
   </div>

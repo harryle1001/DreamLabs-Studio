@@ -19,7 +19,7 @@
 const fs=require('fs'),path=require('path');
 const S=require('./site.js');
 const {R,SITE,esc,strip,ld,countWords,CATS,cat,vnd,priceText,ZALO,PHONE,priceTable,tierCards,outline,checkLen,org,crumbs,faqLd,page,POSTS,PAGES,HUBS,INDUSTRY,TOPICS,SAMPLE_PAGES,SAMPLES,sampleById,upOf,svcHref,ICON}=S;
-const fromPrice=id=>vnd(Math.min(...cat(id).tiers.map(t=>t.p)));
+const fromP=id=>Math.min(...cat(id).tiers.map(t=>t.p)),fromPrice=id=>vnd(fromP(id)),fromLabel=id=>S.ask(fromP(id))?'Giá liên hệ':'Giá từ '+fromPrice(id);
 /* ô liên kết: [href, tiêu đề, dòng phụ] */
 const links=(up,list)=>`<ul class="sv-links">${list.map(([h,b,t])=>`<li><a href="${h.startsWith('#')?up+h:h.startsWith('http')?h:up+h}"><b>${esc(b)}</b><span>${esc(t)}</span>${ICON.arrow}</a></li>`).join('')}</ul>`;
 const sub=m=>!!(m.industry_id||m.topic||m.sample_id);
@@ -60,11 +60,11 @@ const fill=s=>s
 function estimator(){
   const D=CATS.map(c=>({n:c.name,t:c.tiers.map(t=>[t.n,t.p,t.u||''])}));
   return `<div class="tg" id="tinh-gia">
- <div class="tg-rows">${CATS.map((c,ci)=>`<fieldset class="tg-row"><legend>${esc(c.name)}</legend><div class="tg-seg"><label><input type="radio" name="tg${ci}" value="-1" checked><span>Không</span></label>${c.tiers.map((t,i)=>`<label><input type="radio" name="tg${ci}" value="${i}"><span>${esc(t.n)}<small>${+t.p>20e6?'Liên hệ':vnd(t.p)+esc(t.u||'')}</small></span></label>`).join('')}</div></fieldset>`).join('')}</div>
+ <div class="tg-rows">${CATS.map((c,ci)=>`<fieldset class="tg-row"><legend>${esc(c.name)}</legend><div class="tg-seg"><label><input type="radio" name="tg${ci}" value="-1" checked><span>Không</span></label>${c.tiers.map((t,i)=>`<label><input type="radio" name="tg${ci}" value="${i}"><span>${esc(t.n)}<small>${+t.p>-1?'Liên hệ':vnd(t.p)+esc(t.u||'')}</small></span></label>`).join('')}</div></fieldset>`).join('')}</div>
  <aside class="tg-sum" aria-live="polite"><small>Tổng dự kiến</small><b class="tg-total">0đ</b><ul class="tg-lines"><li>Chưa chọn dịch vụ nào</li></ul><p class="tg-save">Chọn từ 3 dịch vụ: giảm 10%</p>
   <a class="btn primary tg-go" href="../#lien-he">Gửi cấu hình này ${ICON.arrow}</a><p class="tg-note">Giá tham khảo, chưa gồm VAT.</p></aside>
 </div>
-<script>(function(){var D=${JSON.stringify(D)},r=document.getElementById('tinh-gia');if(!r)return;var f=function(n){return Math.round(n).toLocaleString('vi-VN')+'đ'},A=20e6;
+<script>(function(){var D=${JSON.stringify(D)},r=document.getElementById('tinh-gia');if(!r)return;var f=function(n){return Math.round(n).toLocaleString('vi-VN')+'đ'},A=-1;
 function up(){var L=[],s=0;D.forEach(function(c,i){var x=r.querySelector('input[name="tg'+i+'"]:checked'),v=x?+x.value:-1;r.querySelectorAll('.tg-row')[i].classList.toggle('on',v>=0);if(v>=0){var t=c.t[v];s+=t[1];L.push([c.n+' — '+t[0],t[1]>A?'Liên hệ':f(t[1])+t[2],t[1]>A])}});
 var ak=L.some(function(l){return l[2]}),d=L.length>=3&&!ak?Math.round(s*.1):0;r.querySelector('.tg-total').textContent=ak||s-d>A?'Liên hệ':f(s-d);r.querySelector('.tg-lines').innerHTML=L.length?L.map(function(l){return '<li><span>'+l[0]+'</span><b>'+l[1]+'</b></li>'}).join('')+(d?'<li class="d"><span>Giảm combo 10%</span><b>−'+f(d)+'</b></li>':''):'<li>Chưa chọn dịch vụ nào</li>';
 r.querySelector('.tg-save').classList.toggle('on',!!d);var g=r.querySelector('.tg-go');g.href='../'+(L.length?'?cau-hinh='+encodeURIComponent(L.map(function(l){return l[0]+' ('+l[1]+')'}).join('; ')+(d?'; tổng sau giảm 10%: '+f(s-d):'')):'')+'#lien-he'}
@@ -92,8 +92,8 @@ function lint(m,words){
 }
 const service=(c,url)=>({'@type':'Service','@id':url+'#'+c.id,name:c.name,serviceType:c.name,description:c.desc,url,
   provider:{'@id':SITE+'#org'},areaServed:{'@type':'Country',name:'Việt Nam'},
-  offers:c.tiers.map(t=>({'@type':'Offer',name:c.name+' — Gói '+t.n,...(t.p>20e6?{}:{price:t.p,priceCurrency:'VND'}),url,
-    ...(t.p<=20e6&&(t.plus||t.u)?{priceSpecification:{'@type':'UnitPriceSpecification',price:t.p,priceCurrency:'VND',...(t.plus?{minPrice:t.p}:{}),...(t.u?{unitText:t.u.replace('/','')}:{})}}:{}),
+  offers:c.tiers.map(t=>({'@type':'Offer',name:c.name+' — Gói '+t.n,...(t.p>-1?{}:{price:t.p,priceCurrency:'VND'}),url,
+    ...(t.p<=-1&&(t.plus||t.u)?{priceSpecification:{'@type':'UnitPriceSpecification',price:t.p,priceCurrency:'VND',...(t.plus?{minPrice:t.p}:{}),...(t.u?{unitText:t.u.replace('/','')}:{})}}:{}),
     description:t.f.filter(f=>typeof f==='string').join('; ')}))});
 
 const built=[];let bad=0;
@@ -126,7 +126,7 @@ for(const m of PAGES){
   <p class="eyebrow">${esc(m.eyebrow||'Dịch vụ')}</p>
   <h1>${m.h1html||esc(m.h1)}</h1>
   <p class="bl-lead">${esc(m.lead||m.description)}</p>
-  ${c?`<ul class="sv-facts" aria-label="Tóm tắt"><li><small>Giá từ</small><b>${vnd(from)}</b></li><li><small>Thời gian từ</small><b>${esc(fast)}</b></li><li><small>Số gói</small><b>${c.tiers.length} gói</b></li></ul>`:''}
+  ${c?`<ul class="sv-facts" aria-label="Tóm tắt"><li><small>${S.ask(from)?'Giá':'Giá từ'}</small><b>${S.ask(from)?'Liên hệ':vnd(from)}</b></li><li><small>Thời gian từ</small><b>${esc(fast)}</b></li><li><small>Số gói</small><b>${c.tiers.length} gói</b></li></ul>`:''}
   <div class="bl-cta-act sv-act">${act}</div>
  </header>
  <figure class="bl-wrap bl-hero"><img src="${up}${m.image}" width="1280" height="791" alt="${esc(m.imageAlt)}" fetchpriority="high" decoding="async"><figcaption>${esc(m.imageCaption||m.imageAlt)}</figcaption></figure>
@@ -143,8 +143,8 @@ ${body.trim()}
   </div>
  </div>
 </article>
-${otherSamples.length?`<section class="bl-wrap bl-more" aria-labelledby="sv-oth-h"><h2 id="sv-oth-h">Mẫu khác cùng loại</h2>${links(up,otherSamples.map(p=>[p.slug+'/',p.short||p.h1,sampleById(p.sample_id)?sampleById(p.sample_id).industry:'']))}</section>\n`:''}${needs.length?`<section class="bl-wrap bl-more" aria-labelledby="sv-need-h"><h2 id="sv-need-h">${esc(c.name)} ${m.topic?'cho nhu cầu khác':'theo nhu cầu'}</h2>${links(up,needs.map(p=>[p.slug+'/',p.topic,p.short||p.h1]))}</section>\n`:''}${indOfTopic.length?`<section class="bl-wrap bl-more" aria-labelledby="sv-ind-h"><h2 id="sv-ind-h">${esc(c.name)} theo ngành</h2>${links(up,indOfTopic.map(p=>[p.slug+'/',p.industry,p.short||p.h1]))}</section>\n`:''}${children.length?`<section class="bl-wrap bl-more" aria-labelledby="sv-ind-h"><h2 id="sv-ind-h">${esc(c.name)} theo ngành</h2>${links(up,children.map(p=>[p.slug+'/',p.industry,p.short||p.h1]))}</section>\n`:''}${sameInd.length?`<section class="bl-wrap bl-more" aria-labelledby="sv-same-h"><h2 id="sv-same-h">Dịch vụ khác cho ngành ${esc(m.industry.toLowerCase())}</h2>${links(up,sameInd.map(p=>[p.slug+'/',p.short||p.h1,'Giá từ '+fromPrice(p.cat_id)]))}</section>\n`:''}${siblings.length?`<section class="bl-wrap bl-more" aria-labelledby="sv-sib-h"><h2 id="sv-sib-h">${esc(c.name)} cho ngành khác</h2>${links(up,siblings.map(p=>[p.slug+'/',p.industry,p.short||p.h1]))}</section>\n`:''}<section class="bl-wrap bl-more" aria-labelledby="sv-more-h"><h2 id="sv-more-h">${m.industry_id?'Các dịch vụ của Dream Labs':'Dịch vụ khác của Dream Labs'}</h2>
- ${links(up,[...CATS.filter(x=>x.id!==m.cat_id||sub(m)).map(x=>[hubLink(x.id)[0],hubLink(x.id)[1],'Giá từ '+fromPrice(x.id)]),...HUBS.filter(p=>!p.cat_id&&p!==m).map(p=>[p.slug+'/',p.short||p.h1,'Giá của cả 6 dịch vụ'])])}
+${otherSamples.length?`<section class="bl-wrap bl-more" aria-labelledby="sv-oth-h"><h2 id="sv-oth-h">Mẫu khác cùng loại</h2>${links(up,otherSamples.map(p=>[p.slug+'/',p.short||p.h1,sampleById(p.sample_id)?sampleById(p.sample_id).industry:'']))}</section>\n`:''}${needs.length?`<section class="bl-wrap bl-more" aria-labelledby="sv-need-h"><h2 id="sv-need-h">${esc(c.name)} ${m.topic?'cho nhu cầu khác':'theo nhu cầu'}</h2>${links(up,needs.map(p=>[p.slug+'/',p.topic,p.short||p.h1]))}</section>\n`:''}${indOfTopic.length?`<section class="bl-wrap bl-more" aria-labelledby="sv-ind-h"><h2 id="sv-ind-h">${esc(c.name)} theo ngành</h2>${links(up,indOfTopic.map(p=>[p.slug+'/',p.industry,p.short||p.h1]))}</section>\n`:''}${children.length?`<section class="bl-wrap bl-more" aria-labelledby="sv-ind-h"><h2 id="sv-ind-h">${esc(c.name)} theo ngành</h2>${links(up,children.map(p=>[p.slug+'/',p.industry,p.short||p.h1]))}</section>\n`:''}${sameInd.length?`<section class="bl-wrap bl-more" aria-labelledby="sv-same-h"><h2 id="sv-same-h">Dịch vụ khác cho ngành ${esc(m.industry.toLowerCase())}</h2>${links(up,sameInd.map(p=>[p.slug+'/',p.short||p.h1,fromLabel(p.cat_id)]))}</section>\n`:''}${siblings.length?`<section class="bl-wrap bl-more" aria-labelledby="sv-sib-h"><h2 id="sv-sib-h">${esc(c.name)} cho ngành khác</h2>${links(up,siblings.map(p=>[p.slug+'/',p.industry,p.short||p.h1]))}</section>\n`:''}<section class="bl-wrap bl-more" aria-labelledby="sv-more-h"><h2 id="sv-more-h">${m.industry_id?'Các dịch vụ của Dream Labs':'Dịch vụ khác của Dream Labs'}</h2>
+ ${links(up,[...CATS.filter(x=>x.id!==m.cat_id||sub(m)).map(x=>[hubLink(x.id)[0],hubLink(x.id)[1],fromLabel(x.id)]),...HUBS.filter(p=>!p.cat_id&&p!==m).map(p=>[p.slug+'/',p.short||p.h1,'Giá của cả 6 dịch vụ'])])}
 </section>
 ${related.length?`<section class="bl-wrap bl-more sv-posts" aria-labelledby="sv-posts-h"><h2 id="sv-posts-h">Bài viết nên đọc</h2><div class="bl-cards">${related.map(p=>`<article class="bl-card"><a href="${up}blog/${p.slug}/"><span class="bl-card-img"><img src="${up}${p.image||`img/blog/${p.slug}/cover-1280.webp`}" width="1280" height="791" alt="${esc(p.imageAlt)}" loading="lazy" decoding="async"></span>
  <span class="bl-card-t"><small>${esc(p.cat)}</small><h3>${esc(p.h1)}</h3><span class="bl-card-d">${esc(p.description)}</span></span></a></article>`).join('')}</div></section>`:''}`;
@@ -166,7 +166,7 @@ ${related.length?`<section class="bl-wrap bl-more sv-posts" aria-labelledby="sv-
 <section class="bl-wrap bl-post-h sv-h"><p class="eyebrow">${groups.length} ngành · ${INDUSTRY.length} trang</p><h1>Giải pháp <em>theo ngành</em></h1>
  <p class="bl-lead">Chọn ngành của bạn để xem doanh nghiệp được gì từ từng dịch vụ, kèm giá từng gói.</p></section>
 <div class="bl-wrap ind-list">
-${groups.map(ps=>`<section class="bl-more ind-g" aria-labelledby="ng-${ps[0].industry_id}"><h2 id="ng-${ps[0].industry_id}">${esc(ps[0].industry)}</h2>${links(up,ps.map(p=>[p.slug+'/',SV[p.cat_id]||cat(p.cat_id).name,'Giá từ '+fromPrice(p.cat_id)]))}</section>`).join('\n')}
+${groups.map(ps=>`<section class="bl-more ind-g" aria-labelledby="ng-${ps[0].industry_id}"><h2 id="ng-${ps[0].industry_id}">${esc(ps[0].industry)}</h2>${links(up,ps.map(p=>[p.slug+'/',SV[p.cat_id]||cat(p.cat_id).name,fromLabel(p.cat_id)]))}</section>`).join('\n')}
 </div>`;
   const graph=[org,{'@type':'CollectionPage','@id':url+'#trang',url,name:title,description:desc,inLanguage:'vi',isPartOf:{'@type':'WebSite','@id':SITE+'#web'}},
     {'@type':'ItemList',itemListElement:INDUSTRY.map((p,i)=>({'@type':'ListItem',position:i+1,url:SITE+p.slug+'/',name:p.short||p.h1}))},crumbs([['Trang chủ',SITE],['Giải pháp theo ngành',url]])];

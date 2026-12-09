@@ -171,7 +171,7 @@
 
 /* nút Zalo nổi trên điện thoại: tròn nhỏ, chừa vùng an toàn, ẩn khi đang cuộn xuống */
 @media (max-width:860px){
-  .fab{right:max(var(--s2),env(safe-area-inset-right,0px));bottom:max(var(--s2),env(safe-area-inset-bottom,0px))}
+  .fab{left:max(var(--s2),env(safe-area-inset-left,0px));bottom:max(var(--s2),env(safe-area-inset-bottom,0px))}
   .foot-bot{padding-right:64px}
 }
 

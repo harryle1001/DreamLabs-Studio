@@ -13,6 +13,7 @@
   function gtag(){w.dataLayer.push(arguments)}
   if(GOOGLE_TAGS.length){
     w.gtag=gtag;gtag('js',new Date());
+    w.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'}); /* thiếu dòng này GTM không bắn trigger "All Pages" */
     for(var i=0;i<GOOGLE_TAGS.length;i++){var t=d.createElement('script');t.async=true;t.src='https://www.googletagmanager.com/gtm.js?id='+GOOGLE_TAGS[i];d.head.appendChild(t)}
   }
   if(/^G-/.test(TAG_ID)){
