@@ -314,3 +314,11 @@ body.bl{overflow-x:clip}
 @media (hover:hover){.fab:hover .fab-tip,.fab:focus-visible .fab-tip{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.fab::before,.fab::after,.fab-z{animation:none}.fab::before,.fab::after{display:none}}
 @media (max-width:860px){.fab{left:max(var(--s2),env(safe-area-inset-left,0px));bottom:max(var(--s2),env(safe-area-inset-bottom,0px))}}
+
+.wab{position:fixed;right:max(var(--s3),env(safe-area-inset-right,0px));bottom:max(var(--s3),env(safe-area-inset-bottom,0px));z-index:45;display:flex;align-items:center;gap:var(--s2);border-radius:50%;transition:transform var(--d3) var(--ease)}
+.wab-i{display:block;width:var(--t3h);height:var(--t3h);border-radius:50%;box-shadow:0 var(--s2) var(--s4) calc(var(--s2)*-1) rgba(10,110,50,.45)}
+.wab:hover{transform:translateY(calc(var(--s0)*-1))}
+.wab:focus-visible{outline:2px solid var(--accent);outline-offset:var(--s0)}
+.wab .fab-tip b{color:#128C7E}
+@media (hover:hover){.wab:hover .fab-tip,.wab:focus-visible .fab-tip{opacity:1;transform:none}}
+@media (max-width:860px){.wab{right:max(var(--s2),env(safe-area-inset-right,0px));bottom:max(var(--s2),env(safe-area-inset-bottom,0px))}}
