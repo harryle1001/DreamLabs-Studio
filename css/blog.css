@@ -326,3 +326,4 @@ body.bl{overflow-x:clip}
 .mab{bottom:calc(max(var(--s3),env(safe-area-inset-bottom,0px)) + var(--t3h) + var(--s2))}
 .mab .fab-tip b{color:#a033ff}
 @media (max-width:860px){.mab{bottom:calc(max(var(--s2),env(safe-area-inset-bottom,0px)) + var(--t3h) + var(--s2))}}
+.wab{text-decoration:none}
