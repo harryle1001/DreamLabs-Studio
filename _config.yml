@@ -3,6 +3,7 @@
 exclude:
   - tools/
   - docs/
+  - graphify-out/
   - node_modules/
   - dist/
   - CLAUDE.md
