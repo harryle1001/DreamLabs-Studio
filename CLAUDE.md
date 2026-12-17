@@ -24,3 +24,8 @@ Repo này là mã nguồn https://dreamlabs.vn. GitHub Pages phục vụ thẳng
 - Không có GPU, không có ComfyUI/ffmpeg máy nhà: KHÔNG làm ảnh mới bằng AI. Cần ảnh mới thì ghi rõ cho người dùng là việc đó làm ở máy nhà.
 - Hook `.claude/hooks/cloud-setup.sh` tự `npm ci` khi mở phiên cloud.
 - Nếu môi trường cloud chặn đẩy thẳng `main`, đẩy nhánh riêng + mở PR nháp và nói người dùng bấm Merge.
+
+# Tìm mã nguồn mở trước khi tự viết (anh chốt 17/12/2026, mọi phiên)
+For unfamiliar or complex features, research existing open-source projects on GitHub before implementing. Compare their approaches, architecture, licenses, and trade-offs. Choose the most suitable solution for the current project instead of reinventing the wheel.
+- Tính năng lạ/phức tạp: tìm 2–3 dự án GitHub, so cách làm, giấy phép (ưu tiên MIT/Apache/BSD), độ mới, số sao; chọn cái hợp nhất rồi mới viết.
+- Đọc mã trước khi cài/chép; nguồn đáng ngờ thì hỏi anh. Ghi nguồn + giấy phép trong commit/PR.
