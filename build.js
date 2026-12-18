@@ -92,6 +92,10 @@ function langPage(L){
     .replace('<meta property="og:locale" content="vi_VN">',`<meta property="og:locale" content="${L==='ja'?'ja_JP':'en_US'}">\n<meta property="og:locale:alternate" content="vi_VN">`)
     .replace('</head>',()=>'<script>window.DL_I18N='+JSON.stringify(I).replace(/</g,'\\u003c')+'</script>\n</head>');
 }
+/* Đưa title + meta description/keywords/robots từ <body> lên <head> (head.html nằm trong frag, dùng chung cho bản Artifact). */
+const HOIST=html=>{const b=html.indexOf('<body');if(b<0)return html;let head=html.slice(0,b),body=html.slice(b);const got=[];
+  for(const re of [/<title>[\s\S]*?<\/title>\n?/,/<meta name="description"[^>]*>\n?/,/<meta name="keywords"[^>]*>\n?/,/<meta name="robots"[^>]*>\n?/]){const m=body.match(re);if(m){got.push(m[0].trim());body=body.replace(m[0],'')}}
+  return got.length?head.replace('</head>',got.join('\n')+'\n</head>')+body:html};
 const tag=process.argv[2];
 if(tag){fs.writeFileSync(path.join(R,`_${tag}.html`),full);console.log(`_${tag}.html`,parts.length,'partials')}
-else{fs.writeFileSync(path.join(R,'index.html'),full.replace('<head>\n','<head>\n'+LANG_REDIRECT));fs.mkdirSync(path.join(R,'lab'),{recursive:true});fs.writeFileSync(path.join(R,'lab/index.html'),lab);fs.writeFileSync(path.join(R,'artifact.html'),frag);for(const L of ['en','ja']){fs.mkdirSync(path.join(R,L),{recursive:true});fs.writeFileSync(path.join(R,L,'index.html'),langPage(L))}if(langMiss.length){console.warn('Bản dịch: chuỗi gốc không còn khớp (sửa i18n/*.json):\n  '+langMiss.join('\n  '));process.exitCode=1}console.log('index.html (bản host) + artifact.html (bản Claude Artifact)',parts.length,'partials',css.length,'css',js.length,'js')}
+else{fs.writeFileSync(path.join(R,'index.html'),HOIST(full).replace('<head>\n','<head>\n'+LANG_REDIRECT));fs.mkdirSync(path.join(R,'lab'),{recursive:true});fs.writeFileSync(path.join(R,'lab/index.html'),HOIST(lab));fs.writeFileSync(path.join(R,'artifact.html'),frag);for(const L of ['en','ja']){fs.mkdirSync(path.join(R,L),{recursive:true});fs.writeFileSync(path.join(R,L,'index.html'),HOIST(langPage(L)))}if(langMiss.length){console.warn('Bản dịch: chuỗi gốc không còn khớp (sửa i18n/*.json):\n  '+langMiss.join('\n  '));process.exitCode=1}console.log('index.html (bản host) + artifact.html (bản Claude Artifact)',parts.length,'partials',css.length,'css',js.length,'js')}
