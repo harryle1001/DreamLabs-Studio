@@ -16,3 +16,6 @@ tools/blender/out/
 # Không đưa lên repo công khai
 .nojekyll
 docs/
+
+# bản chạy của game (tools/dreamgames.js chép vào): phải lên web đủ
+!dreamgames/rubikschool/dist/
