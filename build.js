@@ -11,6 +11,7 @@ const js=['vendor/gsap.min.js','vendor/ScrollTrigger.min.js','vendor/SplitText.m
 try{require('./tools/blog.js')}catch(e){console.warn('Blog lỗi:',e.message)}
 /* trang dịch vụ: <slug>/index.html từ src/pages/ (tools/pages.js) */
 try{require('./tools/pages.js')}catch(e){console.warn('Trang dịch vụ lỗi:',e.message)}
+try{require('./tools/dreamgames-trang.js')}catch(e){console.warn('Trang chọn game lỗi:',e.message)}
 const pdir=path.join(R,'src/partials');
 const part=f=>`<!-- ${path.basename(f)} -->\n`+fs.readFileSync(path.join(R,f),'utf8').trim();
 const parts=fs.readdirSync(pdir).filter(f=>f.endsWith('.html')).sort().map(f=>part('src/partials/'+f));
