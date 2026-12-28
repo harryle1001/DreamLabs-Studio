@@ -1,0 +1,1 @@
+import{a as b}from"./c-INKP7EYT.js";import"./c-Z4AT5OTG.js";import"./c-HZJTICYT.js";import"./c-6DTYEKNN.js";import{Qb as a}from"./c-2GBRIQZD.js";import"./c-FDCU4Z4A.js";import"./c-VJTIOQ2J.js";export{a as THREE,b as createArch};
